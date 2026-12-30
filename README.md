@@ -1,3 +1,67 @@
-# OpalinDefenseGuess
+# contract-surprise
 
-the project is currently downloading one day of the Pentagon's contract announcements
+Do US defense contract announcements move defense stocks? And if so, do prices move
+before the announcement, right after it, or slowly over the following days?
+
+**Status:** Phase 1 of 5, collecting data. There are no results yet.
+
+## Data
+
+| What | Source |
+|---|---|
+| Contract announcements, July 2014 to December 2026 | Pentagon daily contract pages, from copies saved by the Wayback Machine |
+| Daily adjusted prices | Tiingo (not included here; you need your own free key) |
+| Annual revenue | SEC 10-K filings, with the date each figure was published |
+
+Stocks: LMT, RTX, NOC, GD, HII, KTOS, AVAV. Benchmarks: ITA and SPY.
+
+## Method
+
+- **Surprise score:** contract value divided by the latest annual revenue already published.
+- **Abnormal return:** stock return minus ITA return, repeated with SPY.
+- **Day 0:** announcements come out around 5 p.m. ET, after the close, so day 0 is the next
+  trading day.
+- **Windows:** before [-5,-1], reaction [0], after [+1,+20].
+- **Holdout:** the latest 2 years stay untouched until the final phase.
+
+The full rules will be written in `METHODOLOGY.md` before any returns are computed.
+
+## Setup
+
+Requires Python 3.11+ and [uv](https://docs.astral.sh/uv/). Create a `.env` file (ignored by git):
+
+```
+TIINGO_API_KEY=your-key
+SEC_CONTACT=Your Name your@email
+```
+
+Then run:
+
+```
+uv sync
+uv run python -m contract_surprise.index     # list the archived pages
+uv run python -m contract_surprise.fetch     # download them (about 4 hours, can be resumed)
+uv run python -m contract_surprise.parse     # pages -> data/contracts.csv
+uv run python -m contract_surprise.match     # companies -> tickers, data/matched.csv
+uv run python -m contract_surprise.revenue
+uv run python -m contract_surprise.prices
+uv run pytest
+```
+
+## Files you can edit
+
+- `config/subsidiaries.csv`: which company names belong to which ticker, and from what date.
+- `config/stale_revenue.csv`: periods after big mergers when published revenue is out of date.
+
+Unmatched company names are listed in `data/unmatched_names.csv`, never guessed.
+Pages and paragraphs that could not be used are logged in `data/logs/parse_dropped.csv`.
+
+## Plan
+
+1. Collect the data (Python)
+2. Write the rules before seeing any results
+3. Baseline event study and permutation test (Python)
+4. Same analysis in a fast C++20 engine, checked against Python
+5. Backtest with trading costs, then one run on the holdout
+
+This is a research project, not investment advice.
