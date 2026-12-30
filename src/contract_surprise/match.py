@@ -1,0 +1,70 @@
+"""Attach tickers to awards using config/subsidiaries.csv. Exact names only, no guessing."""
+import re
+
+import pandas as pd
+
+END_WORDS = {"inc", "incorporated", "llc", "corp", "corporation", "co", "company", "lp", "llp", "ltd"}
+# Names containing these words but missing from the mapping file are listed for review.
+HINTS = re.compile(
+    r"lockheed|sikorsky|raytheon|rtx|pratt|whitney|collins|goodrich|hamilton sund|united tech|"
+    r"northrop|grumman|orbital|alliant tech|general dynamics|gulfstream|electric boat|bath iron|"
+    r"nassco|csra|bluehalo|blue halo|huntington|ingalls|newport news ship|alion|kratos|"
+    r"aerovironment|arcturus", re.I)
+
+
+def normalize(name):
+    """Lower case, no punctuation, no trailing Inc/Corp/etc."""
+    words = re.sub(r"[^a-z0-9&/ ]", "", name.lower().replace("-", " ")).split()
+    while words and words[-1] in END_WORDS:
+        words.pop()
+    return " ".join(words)
+
+
+def load_mapping(path="config/subsidiaries.csv"):
+    m = pd.read_csv(path, dtype=str, keep_default_na=False)
+    m["key"] = m["name"].map(normalize)
+    return m
+
+
+def lookup(mapping, name, day):
+    """Return the ticker owning this name on that date, or None. Dates are inclusive."""
+    hits = mapping[(mapping.key == normalize(name))
+                   & ((mapping.start == "") | (mapping.start <= day))
+                   & ((mapping.end == "") | (day <= mapping.end))]
+    if len(hits) > 1:
+        raise ValueError(f"{name} on {day} matches several mapping rows")
+    return hits.iloc[0].ticker if len(hits) else None
+
+
+def one_row_per_company(awards):
+    rows = []
+    for a in awards.to_dict("records"):
+        names, values = a["company"].split(" | "), str(a["own_values"]).split(" | ")
+        if len(values) != len(names):
+            values = [""] * len(names)
+        for name, own in zip(names, values):
+            rows.append({**a, "company": name, "own_value": own})
+    return pd.DataFrame(rows)
+
+
+def main():
+    awards = pd.read_csv("data/contracts.csv", dtype=str, keep_default_na=False)
+    mapping = load_mapping()
+    df = one_row_per_company(awards)
+    df["ticker"] = [lookup(mapping, n, d) for n, d in zip(df.company, df.date)]
+    known = df[df.ticker.notna()]
+    known[known.ticker != "NONE"].drop(columns="own_values").to_csv("data/matched.csv", index=False)
+
+    rest = df[df.ticker.isna()].copy()
+    rest["key"] = rest.company.map(normalize)
+    names = rest.groupby("key").agg(example=("company", "first"), awards=("key", "size"),
+                                    first=("date", "min"), last=("date", "max"))
+    names["looks_related"] = [bool(HINTS.search(e)) for e in names.example]
+    names.sort_values(["looks_related", "awards"], ascending=False).to_csv("data/unmatched_names.csv")
+    print(f"{len(df)} company-award rows")
+    print(known.ticker.value_counts().to_string())
+    print(f"{len(names)} unmatched names, {names.looks_related.sum()} look related")
+
+
+if __name__ == "__main__":
+    main()

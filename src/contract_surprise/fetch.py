@@ -11,7 +11,7 @@ import requests
 from .index import UA
 
 RAW = Path("data/raw")
-DELAY = 4.0
+DELAY = 2.7
 MAX_FAILS_IN_A_ROW = 5
 
 
