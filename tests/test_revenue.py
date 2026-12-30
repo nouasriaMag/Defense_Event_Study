@@ -1,3 +1,5 @@
+import pandas as pd
+
 from contract_surprise.revenue import annual_revenue, known_revenue
 
 
@@ -23,3 +25,12 @@ def test_no_future_revenue():
 def test_first_published_figure_wins_over_later_restatement():
     t = annual_revenue(FACTS)
     assert t[t.period_end == "2018-12-31"].revenue.tolist() == [100]
+
+
+def test_saved_revenue_covers_every_year_and_is_filed_after_period_end():
+    d = pd.read_csv("data/revenue.csv", parse_dates=["period_end", "filed"])
+    assert d.ticker.nunique() == 7
+    assert (d.filed > d.period_end).all()
+    for _, g in d[d.period_end >= "2012-06-01"].groupby("ticker"):
+        gaps = g.period_end.sort_values().diff().dropna().dt.days
+        assert gaps.between(350, 380).all()
