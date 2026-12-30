@@ -64,4 +64,6 @@ Pages and paragraphs that could not be used are logged in `data/logs/parse_dropp
 4. Same analysis in a fast C++20 engine, checked against Python
 5. Backtest with trading costs, then one run on the holdout
 
+## Important :
+
 This is a research project, not investment advice.
