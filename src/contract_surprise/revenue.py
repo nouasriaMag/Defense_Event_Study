@@ -1,9 +1,10 @@
 """Annual revenue from SEC filings, with the date each figure became public."""
-import os
 import time
 
 import pandas as pd
 import requests
+
+from .settings import setting
 
 CIK = {"LMT": 936468, "RTX": 101829, "NOC": 1133421, "GD": 40533,
        "HII": 1501585, "KTOS": 1069258, "AVAV": 1368622}
@@ -35,9 +36,7 @@ def known_revenue(table, day):
 
 
 def main():
-    contact = os.environ.get("SEC_CONTACT")
-    if not contact:
-        raise SystemExit("Set SEC_CONTACT='Your Name you@example.com' (the SEC requires it)")
+    contact = setting("SEC_CONTACT", "Use 'Your Name you@example.com': the SEC asks for it.")
     tables = []
     for ticker, cik in CIK.items():
         r = requests.get(f"https://data.sec.gov/api/xbrl/companyfacts/CIK{cik:010d}.json",
