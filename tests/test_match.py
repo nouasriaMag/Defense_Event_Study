@@ -1,7 +1,7 @@
 import pandas as pd
 import pytest
 
-from contract_surprise.match import load_mapping, lookup, normalize, one_row_per_company
+from contract_surprise.match import is_stale, load_mapping, lookup, normalize, one_row_per_company
 
 
 @pytest.fixture
@@ -37,3 +37,16 @@ def test_shipped_mapping_has_no_overlaps():
         for day in set(g.start) | set(g.end) | {"2014-07-01", "2026-12-23"}:
             if day:
                 lookup(m, key, day)
+
+
+def test_stale_period_ends_when_new_revenue_becomes_usable():
+    periods = pd.read_csv("config/stale_revenue.csv", dtype=str)
+    revenue = pd.read_csv("data/revenue.csv", dtype=str)
+    for p in periods.itertuples():
+        filed = revenue[(revenue.ticker == p.ticker) & (revenue.filed > p.start)].filed
+        later = sorted(filed)
+        assert p.end in later
+        assert is_stale(periods, p.ticker, p.start) and is_stale(periods, p.ticker, p.end)
+        day_after = str((pd.Timestamp(p.end) + pd.Timedelta(days=1)).date())
+        assert not is_stale(periods, p.ticker, day_after)
+    assert not is_stale(periods, "LMT", "2020-06-01")

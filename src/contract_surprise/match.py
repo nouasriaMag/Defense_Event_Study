@@ -36,6 +36,11 @@ def lookup(mapping, name, day):
     return hits.iloc[0].ticker if len(hits) else None
 
 
+def is_stale(periods, ticker, day):
+    """True if a merger made the latest published revenue misleading. Dates are inclusive."""
+    return bool(((periods.ticker == ticker) & (periods.start <= day) & (day <= periods.end)).any())
+
+
 def one_row_per_company(awards):
     rows = []
     for a in awards.to_dict("records"):
@@ -52,6 +57,8 @@ def main():
     mapping = load_mapping()
     df = one_row_per_company(awards)
     df["ticker"] = [lookup(mapping, n, d) for n, d in zip(df.company, df.date)]
+    periods = pd.read_csv("config/stale_revenue.csv", dtype=str)
+    df["stale_revenue"] = [is_stale(periods, t, d) for t, d in zip(df.ticker, df.date)]
     known = df[df.ticker.notna()]
     known[known.ticker != "NONE"].drop(columns="own_values").to_csv("data/matched.csv", index=False)
 
@@ -63,6 +70,7 @@ def main():
     names.sort_values(["looks_related", "awards"], ascending=False).to_csv("data/unmatched_names.csv")
     print(f"{len(df)} company-award rows")
     print(known.ticker.value_counts().to_string())
+    print(f"{known.stale_revenue.sum()} rows flagged stale_revenue (kept, not dropped)")
     print(f"{len(names)} unmatched names, {names.looks_related.sum()} look related")
 
 
