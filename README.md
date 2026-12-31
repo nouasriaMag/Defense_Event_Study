@@ -3,7 +3,7 @@
 Do US defense contract announcements move defense stocks? And if so, do prices move
 before the announcement, right after it, or slowly over the following days?
 
-**Status:** Phase 1 of 5, collecting data. There are no results yet.
+**Status:** Phase 2 of 5, rules written. There are no results yet.
 
 ## Data
 
@@ -24,7 +24,7 @@ Stocks: LMT, RTX, NOC, GD, HII, KTOS, AVAV. Benchmarks: ITA and SPY.
 - **Windows:** before [-5,-1], reaction [0], after [+1,+20].
 - **Holdout:** the latest 2 years stay untouched until the final phase.
 
-The full rules will be written in `METHODOLOGY.md` before any returns are computed.
+The full rules are in [METHODOLOGY.md](METHODOLOGY.md), written before any returns were computed.
 
 ## Setup
 
@@ -46,6 +46,7 @@ uv run python -m contract_surprise.match     # companies -> tickers, data/matche
 uv run python -m contract_surprise.revenue
 uv run python -m contract_surprise.surprise   # surprise scores and event counts, no prices
 uv run python -m contract_surprise.prices
+uv run python -m contract_surprise.events     # event list and overlap counts, no prices
 uv run pytest
 ```
 
