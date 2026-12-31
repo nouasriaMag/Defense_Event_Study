@@ -116,7 +116,8 @@ None of these can change a verdict, and all are reported whatever they show:
 
 - It starts on **2024-12-31** and covers every event whose day 0 is on or after that date.
 - Nobody looks at holdout returns until Phase 5. Then it is run once and reported whatever it shows.
-- The price loader refuses holdout dates unless it is explicitly unlocked, and a test checks this.
+- From Phase 3, the code that reads prices must refuse holdout dates unless explicitly unlocked, with
+  a test for it.
 - Event counts and contract texts from the period were seen while checking the data. Returns were not.
 
 ## Backtest (Phase 5)
@@ -128,8 +129,8 @@ None of these can change a verdict, and all are reported whatever they show:
 
 ## Limitations
 
-- **Award dates before the announcement.** About 500 of our 8,170 rows, before subsidiaries were
-  added, state an award date, typically 3 days earlier. Companies may also publish their own news
+- **Award dates before the announcement.** 500 of our 8,239 rows state an award date,
+  typically 3 days earlier. Companies may also publish their own news
   first. Early movement does not show who knew what.
 - **Stale revenue.** After a merger, the last published revenue can be wrong for months. RTX
   (2020-04-03 to 2021-02-08) and AVAV (2025-05-01 to 2026-06-29) are flagged. Smaller purchases
