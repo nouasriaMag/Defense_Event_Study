@@ -175,8 +175,9 @@ def contract_number(text, chunk="", opens_contract=False):
     if closing:
         wanted = "D" if opens_contract else "F"
         return next((n for n in closing if number_type(n) == wanted), closing[0])
-    odd = ODD_CONTRACT.search(text[end:]) if end >= 0 else None
-    return odd[0] if odd else (numbers(text) or [""])[0]
+    odd = ODD_CONTRACT.findall(text[end:]) if end >= 0 else []
+    odd = [n for n in odd if number_type(n) not in SOLICITATION]
+    return (odd or numbers(text) or [""])[0]
 
 
 def is_order_under_d(text, number):
