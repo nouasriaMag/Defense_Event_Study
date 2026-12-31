@@ -50,3 +50,8 @@ def test_stale_period_ends_when_new_revenue_becomes_usable():
         day_after = str((pd.Timestamp(p.end) + pd.Timedelta(days=1)).date())
         assert not is_stale(periods, p.ticker, day_after)
     assert not is_stale(periods, "LMT", "2020-06-01")
+
+
+def test_every_purchase_date_has_a_source():
+    m = pd.read_csv("config/subsidiaries.csv", dtype=str, keep_default_na=False)
+    assert (m[(m.start != "") & (m.ticker != "NONE")].source.str.startswith("https://")).all()

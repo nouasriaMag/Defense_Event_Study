@@ -59,7 +59,6 @@ austal usa,Austal USA,81,2014-10-09,2026-11-06,False
 epsilon systems solutions,Epsilon Systems Solutions Inc.,81,2014-08-19,2026-10-07,False
 whiting turner contracting,Whiting-Turner Contracting Co.,80,2014-08-18,2026-12-10,False
 bae systems san diego ship repair,BAE Systems San Diego Ship Repair,79,2014-07-09,2025-08-08,False
-progeny systems,Progeny Systems Corp.,79,2014-09-15,2025-09-30,False
 rq construction,"RQ Construction, LLC",78,2014-09-16,2026-11-03,False
 am general,"AM General, LLC",76,2014-10-30,2026-09-22,False
 caci inc federal,CACI Inc.-Federal,75,2014-07-10,2026-12-11,False
@@ -398,7 +397,6 @@ curtin maritime,Curtin Maritime,17,2017-08-17,2026-09-29,False
 drs systems,DRS Systems Inc.,17,2016-03-10,2026-11-23,False
 federal contracting,Federal Contracting Inc.,17,2014-07-24,2026-08-18,False
 goodwill industries of south florida,Goodwill Industries of South Florida Inc.,17,2016-10-27,2026-07-15,False
-hydroid,Hydroid Inc.,17,2014-09-26,2021-04-21,False
 iron bow technologies,Iron Bow Technologies LLC,17,2015-06-11,2026-06-25,False
 kilgore flares,Kilgore Flares Co.,17,2014-11-03,2025-12-22,False
 leading technology composites,Leading Technology Composites,17,2015-05-29,2026-03-26,False
@@ -491,7 +489,6 @@ woolpert,"Woolpert, Inc.",15,2014-12-23,2026-03-12,False
 9,$9,14,2017-09-29,2026-07-16,False
 balfour beatty construction,Balfour Beatty Construction LLC,14,2014-11-17,2026-11-03,False
 bfbc,BFBC,14,2019-05-08,2025-12-09,False
-camber,Camber Corp.,14,2014-07-25,2018-08-20,False
 cems engineering,CEMS Engineering Inc.,14,2015-09-03,2026-05-15,False
 cj mahan construction,C.J. Mahan Construction Co. LLC,14,2018-05-11,2026-02-12,False
 contrack watts,Contrack Watts Inc.,14,2016-09-19,2026-09-30,False
@@ -674,7 +671,6 @@ aar supply chain,AAR Supply Chain Inc.,11,2017-03-24,2025-05-05,False
 abacus technology,Abacus Technology Corp.,11,2014-09-10,2024-08-02,False
 airbus helicopters,Airbus Helicopters Inc.,11,2016-12-19,2026-08-14,False
 american water military services,American Water Military Services LLC,11,2018-09-28,2024-07-10,False
-amsec,AMSEC LLC,11,2014-07-25,2018-09-14,False
 analytic services,Analytic Services Inc.,11,2014-07-01,2025-04-30,False
 asm research,"ASM Research, Inc.",11,2014-08-04,2024-02-20,False
 assurance technology,Assurance Technology Corp.,11,2015-07-16,2026-06-17,False
@@ -825,7 +821,6 @@ kunj construction,Kunj Construction Corp.,10,2018-05-30,2026-09-14,False
 mare island dry dock,Mare Island Dry Dock LLC,10,2015-12-18,2022-11-22,False
 massa products,Massa Products Corp.,10,2015-05-19,2026-09-23,False
 massman construction,Massman Construction Co.,10,2014-09-23,2025-05-13,False
-metro machine,Metro Machine,10,2015-10-09,2025-09-02,False
 morrish wallace construction,Morrish-Wallace Construction Co.,10,2014-07-29,2026-08-03,False
 native american services,Native American Services Corp.,10,2019-01-30,2025-03-31,False
 oceanetics,Oceanetics Inc.,10,2020-06-02,2026-01-23,False
@@ -1262,7 +1257,6 @@ exbon development,"Exbon Development, Inc.",7,2014-10-27,2019-06-27,False
 fargo pacific,Fargo Pacific Inc.,7,2015-11-23,2024-08-05,False
 federal contracts,Federal Contracts Corp.,7,2019-05-07,2025-12-08,False
 fpm remediations,FPM Remediations Inc.,7,2016-04-21,2024-09-25,False
-fulcrum it services,Fulcrum IT Services LLC,7,2016-06-03,2019-09-18,False
 galois,Galois Inc.,7,2015-09-15,2024-10-16,False
 gannett fleming,Gannett Fleming Inc.,7,2018-09-17,2024-07-15,False
 general dynamic information technology,General Dynamic Information Technology,7,2018-11-19,2026-01-28,False
@@ -1815,7 +1809,6 @@ cmc building,CMC Building Inc.,5,2017-01-31,2025-07-16,False
 cnf technologies,CNF Technologies Corp.,5,2018-04-12,2026-08-13,False
 coastal defense,Coastal Defense Inc.,5,2016-08-08,2024-09-09,False
 cobham advanced electronic solutions,Cobham Advanced Electronic Solutions Inc.,5,2016-08-02,2024-08-07,False
-composite engineering,Composite Engineering Inc.,5,2014-12-10,2017-12-28,False
 confluence,Confluence Corp.,5,2018-09-07,2024-12-11,False
 continental maritime san diego,Continental Maritime San Diego,5,2021-11-30,2023-12-06,False
 contract modification,The contract modification,5,2015-10-02,2026-09-01,False
@@ -1987,7 +1980,6 @@ metis solutions,METIS Solutions LLC,5,2015-05-07,2020-07-31,False
 metrostar systems,MetroStar Systems Inc.,5,2018-09-25,2024-07-30,False
 mge engineering,MGE Engineering Inc.,5,2019-05-16,2026-10-30,False
 mgs construction services,MGS Construction Services Inc.,5,2019-12-16,2025-06-17,False
-micro systems,Micro Systems Inc.,5,2018-02-15,2024-04-17,False
 microhealth,MicroHealth LLC,5,2017-11-01,2026-09-14,False
 mid atlantic engineering technical services,Mid Atlantic Engineering Technical Services Inc.,5,2018-03-22,2026-03-20,False
 mik construction,"MIK Construction, Inc",5,2019-06-28,2025-09-17,False
@@ -2424,8 +2416,6 @@ flatter,Flatter Inc.,4,2019-08-19,2024-09-30,False
 flight safety international,Flight Safety International Inc.,4,2015-09-29,2023-07-05,False
 flightsafety defense,FlightSafety Defense Corp.,4,2022-07-29,2026-08-12,False
 florida ordnance,Florida Ordnance Corp.,4,2017-07-20,2025-03-14,False
-florida turbine technologies,"Florida Turbine Technologies, Inc.",4,2014-09-11,2026-12-09,False
-forcepoint federal,ForcePoint Federal LLC,4,2018-08-17,2022-05-09,False
 four,Four LLC,4,2015-02-11,2020-08-31,False
 four tribes construction services,Four Tribes Construction Services,4,2015-09-30,2018-09-13,False
 frequency electronics,Frequency Electronics Inc.,4,2018-04-03,2026-11-19,False
@@ -3030,7 +3020,6 @@ blacksky geospatial solutions,Blacksky Geospatial Solutions Inc.,3,2017-08-17,20
 blackwatch international,Blackwatch International,3,2016-09-16,2023-08-21,False
 blinderman construction,Blinderman Construction Co. Inc.,3,2020-09-24,2021-09-28,False
 blue air training,Blue Air Training LLC,3,2016-09-26,2024-09-09,False
-blue canyon technologies,Blue Canyon Technologies Inc.,3,2020-06-10,2025-04-30,False
 blueforce,BlueForce Inc.,3,2019-03-27,2020-12-04,False
 bluehawk,Bluehawk LLC,3,2017-03-23,2020-03-06,False
 bluestone environmental group,Bluestone Environmental Group Inc.,3,2022-11-30,2026-07-10,False
@@ -5361,7 +5350,6 @@ kestrelx,"KestrelX, LLC",2,2026-09-10,2026-10-16,False
 keystone prepositioning services,Keystone Prepositioning Services,2,2014-09-24,2015-09-22,False
 kfs,KFS LLC,2,2019-01-22,2024-05-29,False
 kgn support services,KGN Support Services LLC,2,2023-06-02,2025-06-17,False
-kidde technologies,Kidde Technologies Inc.,2,2018-03-05,2020-11-10,False
 kimley hanson bergmann jv,Kimley-Hanson-Bergmann JV,2,2022-05-04,2026-06-30,False
 kinder brothers excavating,Kinder Brothers Excavating Inc.,2,2019-08-01,2024-04-02,False
 kinetic protection,Kinetic Protection LLC,2,2022-09-02,2022-09-20,False
@@ -5981,7 +5969,6 @@ reliant energy retail services,Reliant Energy Retail Services LLC,2,2018-12-19,2
 relief enterprise,Relief Enterprise Inc.,2,2021-11-24,2025-09-03,False
 relx,RELX Inc.,2,2022-03-30,2023-03-23,False
 remcom,Remcom Inc.,2,2018-12-13,2025-03-17,False
-remotec,Remotec Inc.,2,2014-07-29,2020-08-10,False
 remy battery,Remy Battery Co. Inc.,2,2019-05-21,2023-05-17,False
 renda/j bros jv,Renda/J Bros. JV,2,2014-09-23,2015-05-13,False
 renew group,The Renew Group Inc.,2,2015-06-26,2016-06-07,False
@@ -6291,7 +6278,6 @@ tc chemicals,TC Chemicals LLC,2,2021-11-02,2025-01-15,False
 tc technology solutions,TC Technology Solutions LLC.,2,2025-01-24,2025-09-30,False
 technical and management resources,Technical and Management Resources,2,2016-12-22,2021-03-02,False
 technical data analysis,Technical Data Analysis Inc.,2,2019-06-13,2024-08-08,False
-technical directions,Technical Directions Inc.,2,2026-11-20,2026-12-09,False
 technical systems integration,Technical Systems Integration Inc.,2,2018-08-23,2024-03-07,False
 technique solutions,"Technique Solutions, Inc.",2,2014-09-12,2016-12-22,False
 technology and management international,Technology and Management International LLC,2,2018-06-06,2018-10-18,False
@@ -8620,7 +8606,6 @@ competdac srl,Competdac SRL,1,2024-12-20,2024-12-20,False
 complete concrete,Complete Concrete Inc.,1,2015-08-06,2015-08-06,False
 complete packaging shipping supplies,Complete Packaging Shipping Supplies Inc.,1,2019-05-15,2019-05-15,False
 compliance,Compliance Corp.,1,2019-05-28,2019-05-28,False
-composite engineering inc unmanned systems div,Composite Engineering Inc.  - Unmanned Systems Div.,1,2016-07-08,2016-07-08,False
 composite health care system,Composite Health Care System,1,2017-10-03,2017-10-03,False
 compound eye,Compound Eye Inc.,1,2023-09-06,2023-09-06,False
 comprehensive consulting solutions,Comprehensive Consulting Solutions LLC,1,2017-11-01,2017-11-01,False
@@ -9085,8 +9070,6 @@ dependable american hospital services,Dependable American Hospital Services,1,20
 deployed global solutions,Deployed Global Solutions LLC,1,2024-12-20,2024-12-20,False
 depth logistics pty,Depth Logistics Pty. Ltd.,1,2024-05-16,2024-05-16,False
 depuy synthes sales,DePuy Synthes Sales Inc.,1,2017-09-22,2017-09-22,False
-derco,Derco,1,2025-12-23,2025-12-23,False
-derco aerospace,Derco Aerospace Inc.,1,2025-08-06,2025-08-06,False
 derecktor florida,Derecktor Florida Inc.,1,2026-07-01,2026-07-01,False
 derecktor fort pierce,Derecktor Fort Pierce LLC,1,2026-12-21,2026-12-21,False
 derektor shipyards,Derektor Shipyards,1,2026-12-21,2026-12-21,False
@@ -13013,6 +12996,7 @@ professional environmental engineers,Professional Environmental Engineers Inc.,1
 professional performance development group,Professional Performance Development Group,1,2015-11-24,2015-11-24,False
 professional service industries,Professional Service Industries Inc.,1,2021-02-11,2021-02-11,False
 professional solutions delivered,Professional Solutions Delivered LLC,1,2024-11-06,2024-11-06,False
+progeny systems,Progeny Systems Corp.,1,2022-07-25,2022-07-25,False
 progressive construction services,Progressive Construction Services,1,2019-02-06,2019-02-06,False
 progressive expert consulting,Progressive Expert Consulting Inc.,1,2024-07-19,2024-07-19,False
 project management services,Project Management Services Inc.,1,2017-07-06,2017-07-06,False
