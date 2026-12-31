@@ -45,8 +45,8 @@ STATED = re.compile(
 DASH = r"[\s\-\u2010-\u2015\u2212]{0,3}"
 CONTRACT = re.compile(rf"\b([A-Z][A-Z0-9]{{5}}){DASH}(\d{{2}}){DASH}([A-Z]){DASH}([A-Z0-9]{{4}})"
                       rf"(?:[\-\u2010-\u2015\u2212/]([A-Z0-9]{{4}}))?\b")
-# Numbers with a typo or a digit as type (W9124P-19-9-0001). Used only after "contracting activity".
-ODD_CONTRACT = re.compile(rf"\b([A-Z][A-Z0-9\-]{{4,7}}?){DASH}(\d{{2}})-([A-Z0-9])-?([A-Z0-9\-]{{3,6}})()\b")
+# Numbers with a typo or a digit as type (W9124P-19-9-0001), kept as printed.
+ODD_CONTRACT = re.compile(r"\b[A-Z][A-Z0-9]{0,6}-?(?=[A-Z0-9\-]*\d)[A-Z0-9]{1,6}-[A-Z0-9\-]{4,12}\b")
 SOLICITATION = set("BQRST")
 FUNDED_BY_ORDER = re.compile(r"\bfund\w*\b[^.]{0,60}\bdetermined with each (?:\w+ ){0,2}order\b", re.I)
 GOVERNMENT_SHARE = re.compile(
@@ -147,27 +147,36 @@ def parse_value(after_verb, is_modification=False):
     return amount(MONEY.search(stated[0])) if stated else None
 
 
-def numbers(text, pattern=CONTRACT):
+def numbers(text):
     """Contract numbers in the text, written the standard way. Solicitation numbers are skipped."""
-    found = [m.groups() for m in pattern.finditer(text) if m[3] not in SOLICITATION]
+    found = [m.groups() for m in CONTRACT.finditer(text) if m[3] not in SOLICITATION]
     return ["-".join(p for p in parts if p) for parts in found]
 
 
 def number_type(number):
     """'W91CRB-24-D-0011' -> 'D', 'W91CRB-14-D-0011-0003' -> 'F' (an order), '' if unknown."""
     m = CONTRACT.fullmatch(number)
-    return "" if not m else "F" if m[3] == "D" and m[5] else m[3]
+    if not m:
+        m = re.search(r"-\d{2}-([A-Z])-", number)
+        return m[1] if m else ""
+    return "F" if m[3] == "D" and m[5] else m[3]
 
 
-def contract_number(text, chunk=""):
+def contract_number(text, chunk="", opens_contract=False):
     """The award's own number, else ''. For a modification this is the contract being modified.
 
-    Looked for beside the company name, then after "contracting activity", then anywhere. If an order and
-    its parent contract are given together, the order is the award."""
+    Looked for beside the company name, then after "contracting activity", then anywhere. If the closing
+    brackets give an order and its parent, the award is the order, unless the text opens a new contract."""
+    beside = numbers(chunk)
+    if beside:
+        return beside[0]
     end = text.lower().rfind("contracting activity")
-    closing = text[end:] if end >= 0 else ""
-    found = numbers(chunk) or numbers(closing) or numbers(closing, ODD_CONTRACT) or numbers(text)
-    return next((n for n in found if number_type(n) == "F"), found[0] if found else "")
+    closing = numbers(text[end:]) if end >= 0 else []
+    if closing:
+        wanted = "D" if opens_contract else "F"
+        return next((n for n in closing if number_type(n) == wanted), closing[0])
+    odd = ODD_CONTRACT.search(text[end:]) if end >= 0 else None
+    return odd[0] if odd else (numbers(text) or [""])[0]
 
 
 def is_order_under_d(text, number):
@@ -242,8 +251,8 @@ def parse_award(text):
     value = parse_value(after, is_modification)
     if not is_modification:  # modifications give running totals, not their own split
         value = government_share(after, value)
-    own_numbers = [contract_number(text, c) for c in chunks]
-    order_under_d = any(is_order_under_d(text, n) for n in own_numbers)
+    own_numbers = [contract_number(text, c, is_ceiling(sentence)) for c in chunks]
+    order_under_d = all(is_order_under_d(text, n) for n in own_numbers)
     existing = not is_modification and (is_existing_contract(text, sentence) or order_under_d)
     new_d = not is_modification and not existing and any(number_type(n) == "D" for n in own_numbers)
     ceiling = is_ceiling(sentence) or new_d or bool(FUNDED_BY_ORDER.search(text) and not order_under_d)

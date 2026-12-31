@@ -54,6 +54,8 @@ def one_row_per_company(awards):
         numbers = a["contract_number"].split(" | ")
         if len(values) != len(names):
             values = [""] * len(names)
+        if len(numbers) != len(names):
+            numbers = numbers[:1] * len(names)
         for name, own, number in zip(names, values, numbers):
             rows.append({**a, "company": name, "own_value": own, "contract_number": number})
     return pd.DataFrame(rows)
