@@ -6,8 +6,8 @@ import sys
 
 import pandas as pd
 
-FIELDS = ["ticker", "company", "place", "agency", "value", "own_value",
-          "is_modification", "is_ceiling", "is_shared", "is_notice", "stale_revenue"]
+FIELDS = ["ticker", "company", "place", "agency", "value", "own_value", "ceiling_value", "awarded_date",
+          "is_modification", "is_existing_contract", "is_ceiling", "not_to_exceed", "is_shared", "is_notice", "stale_revenue"]
 
 
 def sample(df, round_number):

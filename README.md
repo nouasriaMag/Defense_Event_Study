@@ -44,6 +44,7 @@ uv run python -m contract_surprise.fetch     # download them (about 4 hours, can
 uv run python -m contract_surprise.parse     # pages -> data/contracts.csv
 uv run python -m contract_surprise.match     # companies -> tickers, data/matched.csv
 uv run python -m contract_surprise.revenue
+uv run python -m contract_surprise.surprise   # surprise scores and event counts, no prices
 uv run python -m contract_surprise.prices
 uv run pytest
 ```
