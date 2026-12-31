@@ -117,3 +117,13 @@ def test_modification_flag_from_hand_check():
     increase = parse_award("Raytheon Missiles & Defense, Tucson, Arizona, has been awarded a $75,000,000 "
                            "ceiling increase to previously awarded contract FA8672-19-D-0001.")
     assert not order["is_modification"] and increase["is_modification"]
+
+
+def test_real_awards_are_not_called_ceilings():
+    start = "Acme LLC, Reston, Virginia, is awarded a "
+    for rest in ("$15,166,056 modification to a previously awarded indefinite-delivery/indefinite-quantity contract.",
+                 "not-to-exceed $30,833,156 undefinitized contract for engineering."):
+        assert not parse_award(start + rest)["is_ceiling"]
+    for rest in ("$75,000,000 ceiling increase to a previously awarded contract.",
+                 "$12,805,321 not to exceed, indefinite-delivery/indefinite-quantity contract."):
+        assert parse_award(start + rest)["is_ceiling"]

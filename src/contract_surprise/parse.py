@@ -15,7 +15,9 @@ AWARD = re.compile(
 NUMBER = r"\$\s?(\d{1,3}\s?,\s?\d{3}(?:,\d{3})*(?:\.\d+)?|\d+(?:\.\d+)?)(?!,?\d)"
 MONEY = re.compile(NUMBER + r"(?:\s*(million|billion))?", re.I)
 MODIFICATION = re.compile(r"\bmodifications?\b|\bbeing modified\b|\bceiling increase\b", re.I)
-CEILING = re.compile(r"indefinite.delivery|ceiling|\bmaximum\b|umbrella|not.to.exceed", re.I)
+CEILING = re.compile(r"\bceiling\b|\bmaximum\b|\bumbrella\b", re.I)
+OPEN_ENDED = re.compile(r"indefinite.delivery", re.I)
+ORDER = re.compile(r"\b(?:delivery|task) order\b", re.I)
 MIN_PLAUSIBLE = 1_000_000  # announcements start at millions, so smaller amounts are typos
 # "The value of this contract modification is $500,615,405"
 STATED = re.compile(
@@ -114,6 +116,15 @@ def parse_value(after_verb, is_modification=False):
     return amount(MONEY.search(stated[0])) if stated else None
 
 
+def is_ceiling(sentence):
+    """True if the amount is an upper limit for future orders, not an order itself.
+
+    A modification or order under an older open-ended contract is a real award."""
+    new_open_ended = (OPEN_ENDED.search(sentence) and not MODIFICATION.search(sentence)
+                      and not ORDER.search(sentence))
+    return bool(CEILING.search(sentence) or new_open_ended)
+
+
 def own_value(chunk):
     """Amount given for one awardee inside its brackets, else ''."""
     m = re.search(r"\([^)]*" + NUMBER + r"[^)]*\)", chunk)
@@ -140,7 +151,7 @@ def parse_award(text):
         "value": parse_value(after, is_modification),
         "own_values": " | ".join(own_value(c) for c in chunks),
         "is_modification": is_modification,
-        "is_ceiling": bool(CEILING.search(first_sentence(after))),
+        "is_ceiling": is_ceiling(first_sentence(after)),
         "is_shared": len(names) > 1 or bool(re.search(r"joint venture", text, re.I)),
         "is_notice": notice,
         "text": text,
