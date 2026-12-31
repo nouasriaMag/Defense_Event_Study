@@ -33,8 +33,8 @@ def test_explode_keeps_own_values():
 
 def test_shipped_mapping_has_no_overlaps():
     m = load_mapping()
-    for key, g in m.groupby("key"):
-        for day in set(g.start) | set(g.end) | {"2014-07-01", "2026-12-23"}:
+    for key, rows in m.items():
+        for day in {r["start"] for r in rows} | {r["end"] for r in rows} | {"2014-07-01", "2026-12-23"}:
             if day:
                 lookup(m, key, day)
 

@@ -1,18 +1,5 @@
 reason,date,article_id,para,text
-no awards found,2015-04-16,606829,,
-no awards found,2015-10-23,625803,,
-no awards found,2017-03-10,1110160,,
 no awards found,2018-11-23,1697378,,
-no awards found,2019-02-13,1757113,,
-no awards found,2019-02-15,1759513,,
-no awards found,2019-04-01,1802502,,
-no awards found,2019-04-02,1803657,,
-no awards found,2019-04-03,1804981,,
-no awards found,2019-04-04,1806140,,
-no awards found,2019-04-09,1809986,,
-no awards found,2019-04-11,1812233,,
-no awards found,2019-05-15,1848882,,
-no awards found,2019-05-16,1850304,,
 no awards found,2023-02-06,3289924,,
 no award wording,2014-07-01,605968,17,*Small business
 no award wording,2014-07-03,605970,10,*Small business
@@ -37,9 +24,9 @@ no award wording,2014-07-28,605986,18,*Small business
 no award wording,2014-07-29,605987,23,*Small business **Woman-owned small business
 no award wording,2014-07-30,605988,26,*Small business
 no award wording,2014-07-31,605989,33,*Small business
-no award wording,2014-08-01,605990,16,*Small business
+no award wording,2014-08-01,605990,17,*Small business
 no award wording,2014-08-04,605991,15,*Small Business
-no award wording,2014-08-06,605993,15,*Small business
+no award wording,2014-08-06,605993,16,*Small business
 no award wording,2014-08-07,605994,16,*Small business
 no award wording,2014-08-08,605995,17,*Small business
 no award wording,2014-08-12,605997,4,"CORRECTION: The contract announced on Aug. 5, 2014, for Parker Hannifin Corp., Irvine, California (SPE4AX-14-D-9413), for a $238,050,000 firm-fixed-price contract in support of multiple aviation weapon systems, was announced with an incorrect award date. The correct award date is Aug. 11, 2014."
@@ -49,7 +36,7 @@ no award wording,2014-08-13,605998,19,*Small business
 no award wording,2014-08-14,605999,18,*Small business
 no award wording,2014-08-15,606000,30,*Small business
 no award wording,2014-08-19,606002,15,*Small business
-no award wording,2014-08-20,606003,9,*Small business
+no award wording,2014-08-20,606003,21,*Small business
 no award wording,2014-08-21,606004,22,*Small business
 no award wording,2014-08-25,606006,16,*Small business
 no award wording,2014-08-26,606007,20,*Small business **Woman-owned small business
@@ -59,7 +46,7 @@ no award wording,2014-08-29,606010,41,*Small business **Woman-owned small busine
 no award wording,2014-09-02,606011,20,*Small business
 no award wording,2014-09-03,606012,19,*Small business
 no award wording,2014-09-04,606013,11,*Small business
-no award wording,2014-09-05,606014,22,*Small business
+no award wording,2014-09-05,606014,23,*Small business
 no award wording,2014-09-08,606015,14,*Small business
 no award wording,2014-09-09,606016,21,*Small business
 no award wording,2014-09-10,606017,21,*Small business
@@ -70,16 +57,16 @@ no award wording,2014-09-15,606020,31,*Small business
 no award wording,2014-09-16,606021,27,*Small business
 no award wording,2014-09-17,606022,24,*Small business
 no award wording,2014-09-18,606023,35,*Small business
-no award wording,2014-09-19,606024,34,*Small business
+no award wording,2014-09-19,606024,35,*Small business
 no award wording,2014-09-22,606025,36,*Small business **In HubZone
 no award wording,2014-09-23,606026,46,*Small business
 no award wording,2014-09-24,606693,50,*Small business
-no award wording,2014-09-25,606694,60,*Small business
-no award wording,2014-09-26,606695,76,"*Small business **Service-disabled, veteran-owned"
+no award wording,2014-09-25,606694,62,*Small business
+no award wording,2014-09-26,606695,78,"*Small business **Service-disabled, veteran-owned"
 no award wording,2014-09-29,606696,94,"CORRECTION: The contract announced on Sept. 23, 2014, for US Foods, Inc., La Mirada, California (SPE300-14-D-3043), for $10,200,000 fixed-price with economic-price-adjustment contract for prime vendor food and beverage support, was announced with an incorrect award date and dollar amount. The correct dollar amount is $10,650,000, and the correct award date is Sept. 29, 2014."
 no award wording,2014-09-29,606696,95,"CORRECTION: The contract announced on Sept. 23, 2014, for Sysco Hampton Roads, Suffolk, Virginia (SPE300-15-D-3100), for $7,500,000 fixed-price with economic-price-adjustment contract for prime vendor food and beverage support, was announced with an incorrect award date and dollar amount. The correct dollar amount is $7,950,000, and the correct award date is Sept. 29, 2014."
 no award wording,2014-09-29,606696,105,*Small business **Woman-owned small business
-no award wording,2014-09-30,606697,100,*Small business
+no award wording,2014-09-30,606697,101,*Small business
 no award wording,2014-10-01,606698,29,DEPARTMENT OF DEFENSE EDUCATION ACTIVITY (DoDEA)
 no award wording,2014-10-01,606698,31,*Small business
 no award wording,2014-10-03,606700,18,*Small business
@@ -102,15 +89,15 @@ no award wording,2014-11-06,606723,15,*Small business
 no award wording,2014-11-12,606726,10,*Small business
 no award wording,2014-11-13,606727,20,*Small business **Woman-owned small business
 no award wording,2014-11-14,606728,14,*Small business
-no award wording,2014-11-18,606730,8,*In HubZone Small Business **Small business
+no award wording,2014-11-18,606730,9,*In HubZone Small Business **Small business
 no award wording,2014-11-19,606731,10,*Small business
 no award wording,2014-11-20,606732,11,*Small business
-no award wording,2014-11-21,606733,25,*Small business **Service-Disabled Veteran-owned small business ***Woman-owned small business
+no award wording,2014-11-21,606733,26,*Small business **Service-Disabled Veteran-owned small business ***Woman-owned small business
 no award wording,2014-11-24,606734,28,*Small business
 no award wording,2014-11-25,606735,29,*Small business ** Service-disabled veteran-owned small business
-no award wording,2014-11-26,606736,18,*Small business
+no award wording,2014-11-26,606736,19,*Small business
 no award wording,2014-11-28,606737,11,*Small business
-no award wording,2014-12-01,606738,18,"*Small business **In HubZone *** In HubZone, woman-owned small business **** Small disadvantaged business"
+no award wording,2014-12-01,606738,22,"*Small business **In HubZone *** In HubZone, woman-owned small business **** Small disadvantaged business"
 no award wording,2014-12-02,606739,10,*woman-owned small business
 no award wording,2014-12-03,606740,11,*Service-disabled veteran-owned small business
 no award wording,2014-12-05,606742,21,*Small business
@@ -118,14 +105,14 @@ no award wording,2014-12-09,606744,12,*Small business
 no award wording,2014-12-10,606745,26,*Small business
 no award wording,2014-12-11,606746,16,*Small business
 no award wording,2014-12-12,606747,23,*Small Business
-no award wording,2014-12-15,606748,16,*Small business
+no award wording,2014-12-15,606748,17,*Small business
 no award wording,2014-12-16,606749,16,*Small business
 no award wording,2014-12-17,606750,7,CORRECTION: The contract announced yesterday to Lockheed Martin Missile and Fire Control included an incorrect contract number. The correct contract number is W58RGZ-11-C-0120.
 no award wording,2014-12-17,606750,23,"CORRECTION: The contract announced on Nov. 25, 3014 for Sysco Hampton Roads, Suffolk, Virginia (SPE300-15-D-3119) for $238,000,000 was announced with an incorrect award date. The correct award date is Dec. 17, 2014."
 no award wording,2014-12-17,606750,24,"*Small business **Small, in HubZone business"
 no award wording,2014-12-18,606751,5,"CORRECTION: An award to American Material Handling Inc., Watkinsville, Georgia, was made on Nov. 21, 2014. The contract number of SPE8EC-15-D-0002 was incorrect; the correct contract number is SPE8EC-15-D-0006."
 no award wording,2014-12-18,606751,33,*Small business
-no award wording,2014-12-19,606752,32,*Small business
+no award wording,2014-12-19,606752,35,*Small business
 no award wording,2014-12-22,606753,25,*Small business
 no award wording,2014-12-23,606754,34,*Small business
 no award wording,2014-12-29,606756,28,*Small business
@@ -138,33 +125,33 @@ no award wording,2015-01-12,606765,12,*Small Business
 no award wording,2015-01-13,606766,15,*Small Business
 no award wording,2015-01-15,606768,9,*Small Business
 no award wording,2015-01-16,606769,9,*Small Business
-no award wording,2015-01-21,606771,6,* Small business
+no award wording,2015-01-21,606771,7,* Small business
 no award wording,2015-01-22,606772,17,* Small business
 no award wording,2015-01-26,606774,14,*Small business
 no award wording,2015-01-27,606775,13,*Small business **Service-disabled veteran owned small business
 no award wording,2015-01-30,606778,24,"*Small business **Small disadvantaged business, in HubZone"
-no award wording,2015-02-02,606779,8,*Small business
+no award wording,2015-02-02,606779,9,*Small business
 no award wording,2015-02-03,606780,10,*Small business
-no award wording,2015-02-04,606781,14,*Small business
-no award wording,2015-02-05,606782,17,*Small business
+no award wording,2015-02-04,606781,15,*Small business
+no award wording,2015-02-05,606782,18,*Small business
 no award wording,2015-02-06,606783,15,*Small business
 no award wording,2015-02-09,606784,11,*Small business
 no award wording,2015-02-10,606785,7,"*In Hubzone, woman-owned small business"
 no award wording,2015-02-11,606786,9,*Small business
-no award wording,2015-02-12,606787,18,*Small business **Service disabled veteran owned small business
+no award wording,2015-02-12,606787,19,*Small business **Service disabled veteran owned small business
 no award wording,2015-02-13,606788,18,*Small business
 no award wording,2015-02-18,606789,22,* Small Business
 no award wording,2015-02-19,606790,17,*Small business
 no award wording,2015-02-20,606791,14,*Small business
 no award wording,2015-02-23,606792,11,*Small business
-no award wording,2015-02-24,606793,17,*Small business
+no award wording,2015-02-24,606793,19,*Small business
 no award wording,2015-02-25,606794,18,*Small business **Veteran-owned small business
 no award wording,2015-02-26,606795,21,*Small business
-no award wording,2015-02-27,606796,26,*Small business
+no award wording,2015-02-27,606796,33,*Small business
 no award wording,2015-03-02,606797,15,*Small business
 no award wording,2015-03-03,606798,13,*Small business
 no award wording,2015-03-04,606799,21,*Small business
-no award wording,2015-03-06,606800,27,*Small In HubZone Business **Small business
+no award wording,2015-03-06,606800,28,*Small In HubZone Business **Small business
 no award wording,2015-03-09,606801,6,*Small business
 no award wording,2015-03-11,606803,12,*Small business
 no award wording,2015-03-12,606804,16,*Small business **Small in HUBZone business
@@ -178,7 +165,7 @@ no award wording,2015-03-20,606810,14,*Small business
 no award wording,2015-03-23,606811,25,*Small business
 no award wording,2015-03-25,606813,24,*Small Business
 no award wording,2015-03-26,606814,22,"*Small business **Service-disabled, veteran-owned small business"
-no award wording,2015-03-27,606815,32,*Small business
+no award wording,2015-03-27,606815,33,*Small business
 no award wording,2015-03-30,606816,32,*Small business
 no award wording,2015-03-31,606817,5,"UPDATE: Accenture Federal Services, Arlington, Virginia (FA8732-15-D-0001); BAE Systems Engineering, McLean Virginia (FA8732-15-D-0002); Booz Allen Hamilton, McLean Virginia (FA8732-15-D-0003); Computer Sciences Corp., Falls Church Virginia (FA8732-15-D-0004); Dynamics Research Corp., Andover, Massachusetts (FA8732-15-D-0005); Harris IT Services Corp., Herndon, Virginia (FA8732-13-D-0005); Hewlett Packard Enterprise Services, Herndon,"
 no award wording,2015-03-31,606817,7,"by April 1, 2025. This award is the result of a competitive acquisition with 21 offers received. Fiscal year 2013, 2014 and 2015 operations and maintenance funds in the amount of $2,500 are being obligated to each contractor at the time of award. Air Force Life Cycle Management Center, Maxwell Air Force Base-Gunter Annex, Alabama, is the contracting activity."
@@ -192,7 +179,7 @@ no award wording,2015-04-03,606820,17,*Small business
 no award wording,2015-04-06,606821,11,*Small business
 no award wording,2015-04-07,606822,16,*Small business
 no award wording,2015-04-08,606823,12,*Small business
-no award wording,2015-04-09,606824,17,*Small business
+no award wording,2015-04-09,606824,18,*Small business
 no award wording,2015-04-10,606825,14,*Small business
 no award wording,2015-04-13,606826,14,*Small business
 no award wording,2015-04-14,606827,13,*Small business
@@ -224,7 +211,7 @@ no award wording,2015-05-22,606855,9,*Small business
 no award wording,2015-05-26,606856,16,*Small business
 no award wording,2015-05-27,606857,14,*Small business
 no award wording,2015-05-28,606858,35,*Small business **Service disabled veteran-owned small business ***Disadvantaged and veteran-owned small business
-no award wording,2015-05-29,606859,34,*Small business
+no award wording,2015-05-29,606859,35,*Small business
 no award wording,2015-06-02,606861,16,*Small business
 no award wording,2015-06-03,606862,20,*Small business
 no award wording,2015-06-04,606863,16,*Small business
@@ -234,10 +221,10 @@ no award wording,2015-06-09,606866,8,*Small business
 no award wording,2015-06-10,606867,16,*Small business
 no award wording,2015-06-11,606868,23,*Small business
 no award wording,2015-06-12,606869,22,*Small business
-no award wording,2015-06-15,606870,21,*Small business
+no award wording,2015-06-15,606870,22,*Small business
 no award wording,2015-06-16,606871,11,*Small business
 no award wording,2015-06-17,606872,15,*Small business
-no award wording,2015-06-18,606873,22,*Small business
+no award wording,2015-06-18,606873,23,*Small business
 no award wording,2015-06-19,606874,22,*Small business **Woman-owned small business
 no award wording,2015-06-22,606875,14,*Small business
 no award wording,2015-06-23,606876,15,"A contract modification was executed June 23, 2015, under a sole-source, non-competitive, firm-fixed-price contract, HC1047-09-C-4000, to Qwest Government Services Inc., doing business as CenturyLink QGS. The scope of the modification is to enhance and replace the existing Defense Information System Network CORE 10G Corestream optical transport networks with a 100G 6500 Packet-Over Transport Network (P-OTN). The face dollar value of this modification is $10,232,058. The action is funded by fiscal 2015 Department of Defense procurement appropriations and Defense Information Systems Agency defense working capital funds. The total cumulative face value of the contract is following this modification is $198,602,764. Performance is to take place between bases in Texas, New Mexico and Colorado. A notice of intent to execute the modification on contract HC1047-09-C-4000 was posted to FedBizOpps Dec. 12, 2014, and no capability statements were received. The contracting officer will post the justification and approval to FedBizOpps within 14 days of the effective date of the contact action in accordance with Federal Acquisition Regulations 6.305(a). The period of performance of the contract is one-year base period with nine one-year option periods. Six options have been exercised, as of the date of this contract modification. The current period of performance expires Nov. 29, 2015. The Defense Information Technology Contracting Organization-National Capital Region (DITCO-NCR) is the contracting activity."
@@ -252,12 +239,12 @@ no award wording,2015-07-02,606883,20,*Small business
 no award wording,2015-07-06,612884,12,*Small business
 no award wording,2015-07-07,612885,10,*Small business
 no award wording,2015-07-08,612886,12,*Small business
-no award wording,2015-07-09,612887,20,*Small business
+no award wording,2015-07-09,612887,21,*Small business
 no award wording,2015-07-13,612889,16,*Small business
 no award wording,2015-07-14,612890,11,*Small business
-no award wording,2015-07-15,612891,18,*Small business
+no award wording,2015-07-15,612891,19,*Small business
 no award wording,2015-07-16,612892,17,*Small business
-no award wording,2015-07-17,612893,17,*Small business
+no award wording,2015-07-17,612893,18,*Small business
 no award wording,2015-07-20,612894,11,*Small business
 no award wording,2015-07-21,612895,11,*Small business
 no award wording,2015-07-22,612896,23,*Small business
@@ -275,7 +262,7 @@ no award wording,2015-08-06,612907,14,*Small business
 no award wording,2015-08-07,612908,13,*Small business
 no award wording,2015-08-10,613350,12,*Small business
 no award wording,2015-08-11,613351,12,*Small business
-no award wording,2015-08-12,613467,14,*Small business
+no award wording,2015-08-12,613467,16,*Small business
 no award wording,2015-08-13,613680,19,*Small business
 no award wording,2015-08-18,613977,16,*Small business
 no award wording,2015-08-19,614133,17,*Small business
@@ -943,7 +930,6 @@ no award wording,2018-04-13,1493281,22,*Small Business
 no award wording,2018-04-13,1493281,23,**Mandatory source
 no award wording,2018-04-16,1494756,17,*Small Business
 no award wording,2018-04-17,1495974,16,*Small Business
-no award wording,2018-04-18,1497461,2,"Lockheed Martin Corp., Lockheed Martin Space, Huntsville, Alabama, is the successful offeror of a $928,000,000 ceiling indefinite-delivery/indefinite-quantity contract for the hypersonic conventional strike weapon. This contract provides for the design, development, engineering, systems integration, test, logistics planning, and aircraft integration support of all the elements of a hypersonic, conventional, air-launched, stand-off weapon. Work will be performed in Huntsville, Alabama. This award is the result of a competitive acquisition and three offers were received. Fiscal 2018 research, development, test and evaluation funds will be obligated at the time of award on the first task order. Air Force Life Cycle Management, Eglin Air Force Base, Florida, is the contracting activity (FA8682-18-D-0003)."
 no award wording,2018-04-18,1497461,19,*Small Business
 no award wording,2018-04-18,1497461,20,**Small disadvantaged business
 no award wording,2018-04-19,1498891,16,*Small Business
@@ -1015,7 +1001,7 @@ no award wording,2018-07-19,1579527,16,*Small Business
 no award wording,2018-07-20,1580691,17,*Small Business
 no award wording,2018-07-23,1581925,14,*Small Business
 no award wording,2018-07-24,1583211,15,*Small Business
-no award wording,2018-07-26,1585779,16,*Small business
+no award wording,2018-07-26,1585779,18,*Small business
 no award wording,2018-07-27,1586909,26,*Small business
 no award wording,2018-07-30,1588257,32,*Small business
 no award wording,2018-07-31,1589564,17,"Atlantic Diving Supply Inc., doing business as ADS,* Virginia Beach, Virginia (SPE8EH-18-D-0007); W.S. Darley & Co.,* Itasca, Illinois (SPE8EH-18-D-0008); Unifire Inc.,* Spokane, Washington (SPE8EH-18-D-0009); Mallory Safety and Supply,* Longview, Washington (SPE8EH-18-D-0010); Federal Resources Supply Co.,* Stevensville, Maryland (SPE8EH-18-D-0011); and L.N. Curtis and Sons,* Oakland, California (SPE8EH-18-D-0012), are sharing a maximum $90,000,000 bridge contract under solicitation SPM8EH-12-R-0009 for fire and emergency services equipment. These are firm-fixed-price, indefinite-delivery/indefinite-quantity, 90-day bridge contracts. These were sole-source acquisitions using justification 10 U.S. Code 2304 (c)(1), as stated in Federal Acquisition Regulation 6.302-1. Locations of performance are California, Illinois, Maryland, Virginia and Washington, with an Oct. 29, 2018, performance completion date. Using military services are Army, Navy, Air Force, Marine Corps and Coast Guard. Type of appropriation is fiscal 2018 defense working capital funds. The contracting activity is the Defense Logistics Agency Troop Support, Philadelphia, Pennsylvania."
@@ -1137,6 +1123,7 @@ no award wording,2018-11-16,1693147,32,**Mandatory source
 no award wording,2018-11-19,1694434,26,*Small business
 no award wording,2018-11-20,1695728,11,*Small business
 no award wording,2018-11-21,1696664,19,*Small business
+no award wording,2018-11-23,1697378,0,The Department of Defense has no contract awards to announce today.
 no award wording,2018-11-26,1698166,17,*Small business
 no award wording,2018-11-27,1699233,11,*Small business
 no award wording,2018-11-28,1700404,17,*Small business
@@ -1170,7 +1157,7 @@ no award wording,2019-01-08,1726571,2,*Small business
 no award wording,2019-01-09,1727817,13,*Woman-owned small business
 no award wording,2019-01-09,1727817,14,**Mandatory Source
 no award wording,2019-01-09,1727817,15,"***Service-disabled, veteran-owned small business"
-no award wording,2019-01-10,1729037,14,*Small business
+no award wording,2019-01-10,1729037,15,*Small business
 no award wording,2019-01-11,1730557,12,*Small business
 no award wording,2019-01-15,1732604,20,*Small business
 no award wording,2019-01-16,1733689,10,* Small Business
@@ -1227,17 +1214,18 @@ no award wording,2019-03-27,1797925,34,*Small business
 no award wording,2019-03-28,1799365,9,"CORRECTION: A $1,135,410,156 contract modification announced on March 27, 2019, for Lockheed Martin Missiles and Fire Control, Grand Prairie, Texas (P00010) to contract W31P4Q-18-C-0049, stated that it was a Foreign Military Sales (Poland, Bahrain and Romania) contract, however the contract also includes domestic procurement supporting the Army and Marine Corps. All other information in the announcement is correct."
 no award wording,2019-03-28,1799365,31,*Small business
 no award wording,2019-03-29,1800834,53,*Small business **Mandatory source
+no award wording,2019-04-02,1803657,13,"CORRECTION: A $9,446,385 contract modification announced on March 28, 2019, for Korean Airlines Co. Ltd., Seoul, Republic of Korea (P00003) to contract W91QVN-17-D-0003, incorrectly identified the contracting activity and its location. The contracting activity is the 411th Contracting Support Brigade, Camp Humphreys, Republic of Korea. All other information in the announcement is correct. *Small business"
 no award wording,2019-04-05,1807039,15,*Small business
 no award wording,2019-04-08,1808622,12,*Small business **Mandatory source
 no award wording,2019-04-10,1811209,14,*Small business **Mandatory source
 no award wording,2019-04-12,1813270,9,"Kellogg Brown & Root Services Inc., Houston, Texas (W52P1J-19-D-0044); Vectrus Systems Corp., Colorado Springs, Colorado (W52P1J-19-D-0045); Fluor Intercontinental Inc., Greenville, South Carolina (W52P1J-19-D-0046); and PAE-Parsons Global Logistics Services LLC, Arlington, Virginia (W52P1J-19-D-0047), competed for orders totaling $43,927,926 on hybrid (cost-plus-fixed-fee and firm-fixed-price) contract for services in support of the geographical combatant commands under the Logistics Civil Augmentation Program (LOGCAP) V. Bids were solicited via the internet with six received. Work location and funding will be determined with each order, with an estimated completion date of April 11, 2029. U.S. Army Contracting Command, Rock Island Arsenal, Illinois, is the contracting activity."
-no award wording,2019-04-12,1813270,18,*Small business ** Woman-owned small business
+no award wording,2019-04-12,1813270,19,*Small business ** Woman-owned small business
 no award wording,2019-04-15,1814812,16,*Small business
 no award wording,2019-04-16,1815651,17,*Small business
-no award wording,2019-04-17,1817054,11,*Small business
+no award wording,2019-04-17,1817054,12,*Small business
 no award wording,2019-04-18,1818371,14,*Small business
 no award wording,2019-04-19,1819675,18,*Small business **Woman-owned small business in historically underutilized business zones
-no award wording,2019-04-22,1820777,13,*Small business
+no award wording,2019-04-22,1820777,14,*Small business
 no award wording,2019-04-23,1822016,13,*Small business
 no award wording,2019-04-24,1823187,14,*Small business
 no award wording,2019-04-25,1824510,16,*Small business
@@ -1388,8 +1376,8 @@ no award wording,2019-10-16,1990450,11,*Small Business
 no award wording,2019-10-17,1991710,10,*Small Business
 no award wording,2019-10-18,1993010,10,*Small Business
 no award wording,2019-10-21,1994358,12,*Small Business
-no award wording,2019-10-22,1995731,10,"UPDATE: The U.S. Army Corps of Engineers, Fort Worth District, announces six additional awards against a June 26, 2019, multiple award task order contract for horizontal construction services in support of the Department of Homeland Security Rio Grande Valley, Laredo, Del Rio, Big Bend and El Paso Border Patrol sectors; and the U.S. Army Corps of Engineers Southwestern Division and South Pacific Division. No additional funding is being added to the $5,000,000,000 contract. The six additional awardees are APC Construction LLC, Harvey, Louisiana (W9126G20D0006); Fisher Sand & Gravel Co., doing business as Fisher Industries, Dickinson, North Dakota (W9126G20D0007); LGC Global Inc., Detroit, Michigan (W9126G20D0008); Southern Border Constructors (Posillico Coastal JV), Farmingdale, New York (W9126G20D0009); Martin Brothers Construction Inc., Sacramento, California (W9126G20D0010); and Walga Ross Group JV, Topeka, Kansas (W9126G20D0011)."
-no award wording,2019-10-22,1995731,11,*Small Business
+no award wording,2019-10-22,1995731,11,"UPDATE: The U.S. Army Corps of Engineers, Fort Worth District, announces six additional awards against a June 26, 2019, multiple award task order contract for horizontal construction services in support of the Department of Homeland Security Rio Grande Valley, Laredo, Del Rio, Big Bend and El Paso Border Patrol sectors; and the U.S. Army Corps of Engineers Southwestern Division and South Pacific Division. No additional funding is being added to the $5,000,000,000 contract. The six additional awardees are APC Construction LLC, Harvey, Louisiana (W9126G20D0006); Fisher Sand & Gravel Co., doing business as Fisher Industries, Dickinson, North Dakota (W9126G20D0007); LGC Global Inc., Detroit, Michigan (W9126G20D0008); Southern Border Constructors (Posillico Coastal JV), Farmingdale, New York (W9126G20D0009); Martin Brothers Construction Inc., Sacramento, California (W9126G20D0010); and Walga Ross Group JV, Topeka, Kansas (W9126G20D0011)."
+no award wording,2019-10-22,1995731,12,*Small Business
 no award wording,2019-10-23,1997010,9,*Small Business
 no award wording,2019-10-24,1998102,9,"Bristol Design Build Services LLC,* Anchorage, Alaska, is a $14,435,000 firm-fixed-price task order N62473-20-F-4013 under a multiple award construction contract for the design and construction at Repair Building 618 at Naval Amphibious Base, Naval Base, Coronado, California. The work to be performed provides for a three-story unaccompanied housing facility and is being utilized for enlisted program sailors. Repair work includes addressing deteriorated exterior and interior facility systems and components such as fatigued concrete floors, walls and hallways, damaged ceiling tiles, rusted out doors and door casings, cracked concrete stairs, damaged/aging electrical systems and components, mechanical heating, ventilation and air conditioning system, lighting and faulty wet utility/plumbing systems. Work will be performed in Coronado, California, and is expected to be completed by May 2021. Fiscal 2020 operations and maintenance (Navy) contract funds in the amount of $14,435,000 are obligated on this award and will expire at the end of the current fiscal year. Four proposals were received for this task order. Naval Facilities Engineering Command Southwest, San Diego, California, is the contracting activity (N62473-17-D-4636)."
 no award wording,2019-10-24,1998102,12,*Small Business
@@ -1415,9 +1403,9 @@ no award wording,2019-11-21,2023490,27,*Small Business
 no award wording,2019-11-22,2024886,17,*Small Business
 no award wording,2019-11-25,2026407,20,*Small Business
 no award wording,2019-11-26,2027618,28,*Small Business
-no award wording,2019-11-27,2028834,13,*Small Business **Woman-Owned Small Business
+no award wording,2019-11-27,2028834,15,*Small Business **Woman-Owned Small Business
 no award wording,2019-12-02,2030017,15,*Small Business
-no award wording,2019-12-03,2030883,10,*Small Business
+no award wording,2019-12-03,2030883,11,*Small Business
 no award wording,2019-12-04,2032038,2,"CORRECTION: The contract announced on Nov. 25, 2019, for Navistar Defense LLC, Lisle, Illinois (W56HZV-20-D-0016), for two commercial Medium Tactical Vehicle Variants and spare parts contained an incorrect award amount. The correct amount is $24,529,450."
 no award wording,2019-12-04,2032038,7,*Small Business
 no award wording,2019-12-05,2033316,17,*Small Business
@@ -1494,13 +1482,13 @@ no award wording,2020-04-20,2157205,13,*Small business
 no award wording,2020-04-21,2158770,14,*Small business
 no award wording,2020-04-30,2171906,48,*Small business
 no award wording,2020-05-04,2175622,12,*Small business
-no award wording,2020-05-05,2177362,20,*Small business
+no award wording,2020-05-05,2177362,21,*Small business
 no award wording,2020-05-06,2178741,4,"CORRECTION: The contract announced on April 29, 2020, for Raytheon Co., Andover, Massachusetts (SPRRA2-20-C-0023), for $13,688,190 was announced with an incorrect award date. The correct award date is May 4, 2020."
 no award wording,2020-05-06,2178741,17,*Small business
 no award wording,2020-05-08,2181939,16,*Small business
 no award wording,2020-05-11,2183554,11,*Small business
 no award wording,2020-05-13,2185990,19,*Small business
-no award wording,2020-05-14,2187605,18,*Small business
+no award wording,2020-05-14,2187605,19,*Small business
 no award wording,2020-05-15,2188998,27,*Small business
 no award wording,2020-05-18,2190758,15,"CORRECTION: The contract announced on May 8, 2020, for S&L Aerospace Metals LLC,* Flushing, New York (SPRRA1-20-D-0043), for $24,386,400, was announced with an incorrect award date. The correct award date is May 15, 2020."
 no award wording,2020-05-19,2192036,15,*Small business
@@ -1511,17 +1499,17 @@ no award wording,2020-06-04,2208735,17,"Middle Atlantic Wholesale Lumber Inc.,* 
 no award wording,2020-06-04,2208735,18,*Small business
 no award wording,2020-06-08,2212180,12,"CORRECTION: The modification (P00005) announced May 7, 2020, for Extra Packaging LLC,* Boca Raton, Florida (SPE2DS-19-D-0082), for $7,562,500 was announced with an incorrect award and performance completion date. The correct award date is June 8, 2020, and correct performance completion date is Feb. 8, 2022."
 no award wording,2020-06-08,2212180,15,*Small Business
-no award wording,2020-06-09,2213629,13,*Small Business
+no award wording,2020-06-09,2213629,14,*Small Business
 no award wording,2020-06-10,2215443,12,"UPDATE: An indefinite-delivery/indefinite-quantity, multiple award design-build/design-bid-build construction contract announced on Jan. 31, 2020, with a combined value of $990,000,000, has added HHM Laulima Constructors JV, Honolulu, Hawaii (N62478-20-D-4013); Nan Inc., Honolulu, Hawaii (N62478-20-D-4014); and TNT Constructors, Bremerton, Washington (N62478-20-D-4015), as three of 10 awardees to design-build and design-bid-build construction projects located within the Naval Facilities Engineering Command Hawaii area of operations."
 no award wording,2020-06-10,2215443,17,*Small Business
 no award wording,2020-06-12,2218996,27,*Small Business
-no award wording,2020-06-15,2220903,20,*Small Business
+no award wording,2020-06-15,2220903,22,*Small Business
 no award wording,2020-06-16,2222335,19,*Small Business **Small Disadvantaged Business in Historically Underutilized Business Zone
 no award wording,2020-06-18,2225212,11,"CORRECTION: The contract announced on June 16, 2020, for Pentaq Manufacturing Corp., Sabana Grande, Puerto Rico (SPE1C1-20-D-1258), for $33,645,750 was announced with an incorrect award date. The correct award date is June 17, 2020."
 no award wording,2020-06-18,2225212,12,"CORRECTION: The delivery order (SPRRA2-20-F-0087) announced on May 27, 2020, for Raytheon Co., Andover, Massachusetts (SPRBL1-15-D-0017), for $14,494,050 was announced with an incorrect dollar amount. The correct dollar amount is $14,971,905."
 no award wording,2020-06-18,2225212,15,*Small Business
-no award wording,2020-06-19,2226670,22,*Small Business
-no award wording,2020-06-22,2228273,19,"CORRECTION: A $7,985,880 contract modification announced on June 18, 2020, to DRS Sustainment Systems Inc., St. Louis, Missouri (W56HZV-16-C-0028), for seven Joint Assault Bridge Systems, incorrectly included an estimated completion date of May 11, 2024. The estimated completion date is actually Dec. 30, 2021. *Small Business"
+no award wording,2020-06-19,2226670,26,*Small Business
+no award wording,2020-06-22,2228273,20,"CORRECTION: A $7,985,880 contract modification announced on June 18, 2020, to DRS Sustainment Systems Inc., St. Louis, Missouri (W56HZV-16-C-0028), for seven Joint Assault Bridge Systems, incorrectly included an estimated completion date of May 11, 2024. The estimated completion date is actually Dec. 30, 2021. *Small Business"
 no award wording,2020-06-23,2229945,16,"CORRECTION: The following contract numbers were omitted from a June 19, 2020, announcement of a multiple-award contract to provide equipment, training and product support to approximately 3,500 Air Force Special Warfare operators, as well as authorized users in support of Special Warfare mission requirements: Federal Resources, Stevensville, Maryland (FA8629-20-D-5003); W.S. Darley & Co., Itasca, Illinois (FA8629-20-D-5052); US21 Inc., Fairfax, Virginia (FA8629-20-D-5053); Atlantic Diving Supply Inc., Virginia Beach, Virginia (FA8629-20-D-5054); and Tactical & Survival Specialties Inc., Harrisonburg, Virginia (FA8629-20-D-5055). *Small Business"
 no award wording,2020-06-24,2231349,21,"CORRECTION: The contract announced on June 11, 2020, for Oshkosh Defense LLC, Oshkosh, Wisconsin (SPRDL1-20-D0065) for $10,836,726 was announced with an incorrect award date. The correct award date is June 23, 2020. *Small Business"
 no award wording,2020-06-29,2241727,24,"CORRECTION: The contract announced on June 26, 2020, to Arcticom LLC, Anchorage, Alaska (H92240-20-C-0004), for $18,772,155, was announced with an incorrect award date. The correct award date is June 29, 2020."
@@ -1629,7 +1617,7 @@ no award wording,2020-12-10,2443378,26,*Small business
 no award wording,2020-12-11,2444963,27,*Small business
 no award wording,2020-12-14,2446305,17,*Small business
 no award wording,2020-12-15,2447883,13,*Small business **Service-disabled veteran-owned small business
-no award wording,2020-12-16,2449367,18,*Small business
+no award wording,2020-12-16,2449367,19,*Small business
 no award wording,2020-12-17,2450931,25,*Small business
 no award wording,2020-12-18,2452534,30,*Small business
 no award wording,2020-12-21,2454191,28,*Small business
@@ -1675,7 +1663,7 @@ no award wording,2021-02-12,2503055,21,*Small business
 no award wording,2021-02-16,2504777,10,*Small business
 no award wording,2021-02-17,2506415,8,*Small business
 no award wording,2021-02-18,2507866,11,*Small business
-no award wording,2021-02-19,2509592,27,*Small business
+no award wording,2021-02-19,2509592,28,*Small business
 no award wording,2021-02-23,2512857,16,*Small business **Mandatory source
 no award wording,2021-02-24,2514470,8,*Small business
 no award wording,2021-02-25,2516375,33,"CORRECTION: The Feb. 23, 2021, announcement of an award to ASRC Federal Field Services LLC,* Beltsville, Maryland (FA3002-21-C-0003), for Vance Air Force Base, Oklahoma, base operation support included the incorrect amount of money being obligated at the time of award. Fiscal 2021 operation and maintenance funds in the amount of $21,654,522 are being obligated at the time of award."
@@ -1769,7 +1757,7 @@ no award wording,2021-06-22,2667164,15,*Small business
 no award wording,2021-06-23,2669117,14,*Small business
 no award wording,2021-06-24,2670768,17,*Small business
 no award wording,2021-06-25,2672658,17,*Small business
-no award wording,2021-06-28,2674228,20,*Small business
+no award wording,2021-06-28,2674228,21,*Small business
 no award wording,2021-06-29,2676201,19,*Small business
 no award wording,2021-06-30,2678227,44,*Small business
 no award wording,2021-07-01,2680485,38,*Small business
@@ -1935,9 +1923,9 @@ no award wording,2022-02-22,2942863,9,"UPDATE: The contract modification announc
 no award wording,2022-02-22,2942863,10,*Small business
 no award wording,2022-02-23,2944164,15,*Small business
 no award wording,2022-02-24,2945663,15,*Small business
-no award wording,2022-02-25,2947283,19,*Small business
-no award wording,2022-02-28,2949169,27,*Small business ** Mandatory source
-no award wording,2022-03-01,2950986,21,*Small business
+no award wording,2022-02-25,2947283,20,*Small business
+no award wording,2022-02-28,2949169,30,*Small business ** Mandatory source
+no award wording,2022-03-01,2950986,22,*Small business
 no award wording,2022-03-02,2952403,15,*Small business
 no award wording,2022-03-07,2958125,10,*Small business
 no award wording,2022-03-08,2960068,11,*Small business
@@ -2017,7 +2005,7 @@ no award wording,2022-06-24,3073993,24,*Small business **Veteran-owned small bus
 no award wording,2022-06-27,3075854,20,*Small business
 no award wording,2022-06-28,3077698,22,*Small business
 no award wording,2022-06-29,3079272,19,*Small business
-no award wording,2022-06-30,3081211,45,*Small business
+no award wording,2022-06-30,3081211,46,*Small business
 no award wording,2022-07-01,3082010,23,*Small business **Service-disabled veteran-owned small business
 no award wording,2022-07-05,3083589,14,*Small business
 no award wording,2022-07-06,3084852,12,*Small business
@@ -2061,7 +2049,7 @@ no award wording,2022-08-18,3132888,17,*Small business
 no award wording,2022-08-19,3134553,27,*Small business
 no award wording,2022-08-22,3136011,20,*Small business **Small-disadvantaged business
 no award wording,2022-08-23,3137139,17,*Small business
-no award wording,2022-08-24,3138645,15,*Small business
+no award wording,2022-08-24,3138645,16,*Small business
 no award wording,2022-08-25,3140102,8,*Small business
 no award wording,2022-08-26,3141819,34,*Small business
 no award wording,2022-08-29,3143335,27,*Small business
@@ -2071,7 +2059,7 @@ no award wording,2022-08-31,3146093,22,*Small business
 no award wording,2022-09-01,3147781,15,"CORRECTION: The contract announced on Aug. 30, 2022, for Moog Inc., Blacksburg, Virginia (SPRDL1-22-C-0053), for $10,762,830 was announced with an incorrect award date. The correct award date is Aug. 31, 2022."
 no award wording,2022-09-01,3147781,16,*Small business
 no award wording,2022-09-02,3148681,24,*Small business
-no award wording,2022-09-06,3150041,15,*Small business
+no award wording,2022-09-06,3150041,18,*Small business
 no award wording,2022-09-07,3151585,19,*Small business
 no award wording,2022-09-08,3153056,20,*Small business
 no award wording,2022-09-09,3154083,25,*Small business
@@ -2089,11 +2077,11 @@ no award wording,2022-09-23,3169379,32,"CORRECTION: The Sept. 22, 2022, announce
 no award wording,2022-09-23,3169379,43,*Small business
 no award wording,2022-09-26,3170895,57,"CORRECTION: The Sept. 22, 2022, announcement of an $8,662,667 contract modification (P00015) to Erickson Helicopters Inc., Portland, Oregon (HTC7111-8-D-R023), for continued dedicated fixed-wing and rotary-wing air services for the Department of Defense included an incorrect period of performance, which is actually from Sept. 28, 2022, to Dec. 27, 2022. All other information in the announcement is correct."
 no award wording,2022-09-26,3170895,62,*Small business
-no award wording,2022-09-27,3172203,64,*Small business **Mandatory source
-no award wording,2022-09-28,3173663,40,"Forest Products Distributors, Inc.,* Rapid City, South Dakota, (SPE8E6-22-D-0041); S&S Forest Products, LLC,* Boerne, Texas, (SPE8E6-22-D-0042); Sylvan Forest Products, Inc.,* Portland, Oregon, (SPE8E6-22-D-0043) and Middle Atlantic Wholesale Lumber, Inc.,* Baltimore, Maryland, (SPE8E6-22-D-0044); are sharing a maximum $43,000,000 firm-fixed-price, indefinite-delivery/indefinite-quantity contract under solicitation SPE8E6-21-R-0002 for all items under the classification of lumber, millwork and plywood. This was a competitive acquisition with seven responses received. These are two-year base contracts with three one-year option periods. The performance completion date is Sept. 27, 2024. Using customers are Army, Navy, Marine Corps, Air Force and Coast Guard. Type of appropriation is fiscal 2022 through 2024 defense working capital funds. The contracting activity is the Defense Logistics Agency Troop Support, Philadelphia, Pennsylvania."
-no award wording,2022-09-28,3173663,44,*Small business **Mandatory source
-no award wording,2022-09-29,3175072,67,"Correction: Duke Energy Progress award for a $22,053,189 firm-fixed-price task order (N4008522F9953) for the design and construction of the Camp Johnson microgrid and implementation of energy conservation measures at Marine Corps Base Camp Lejeune, North Carolina, was announced with the wrong contract number (N40085-22-F-9953). The contract number is GS-00P-14-BSD-1055."
-no award wording,2022-09-29,3175072,68,*Small business **Mandatory source ***Small business in historically underutilized business zones
+no award wording,2022-09-27,3172203,65,*Small business **Mandatory source
+no award wording,2022-09-28,3173663,61,"Forest Products Distributors, Inc.,* Rapid City, South Dakota, (SPE8E6-22-D-0041); S&S Forest Products, LLC,* Boerne, Texas, (SPE8E6-22-D-0042); Sylvan Forest Products, Inc.,* Portland, Oregon, (SPE8E6-22-D-0043) and Middle Atlantic Wholesale Lumber, Inc.,* Baltimore, Maryland, (SPE8E6-22-D-0044); are sharing a maximum $43,000,000 firm-fixed-price, indefinite-delivery/indefinite-quantity contract under solicitation SPE8E6-21-R-0002 for all items under the classification of lumber, millwork and plywood. This was a competitive acquisition with seven responses received. These are two-year base contracts with three one-year option periods. The performance completion date is Sept. 27, 2024. Using customers are Army, Navy, Marine Corps, Air Force and Coast Guard. Type of appropriation is fiscal 2022 through 2024 defense working capital funds. The contracting activity is the Defense Logistics Agency Troop Support, Philadelphia, Pennsylvania."
+no award wording,2022-09-28,3173663,65,*Small business **Mandatory source
+no award wording,2022-09-29,3175072,85,"Correction: Duke Energy Progress award for a $22,053,189 firm-fixed-price task order (N4008522F9953) for the design and construction of the Camp Johnson microgrid and implementation of energy conservation measures at Marine Corps Base Camp Lejeune, North Carolina, was announced with the wrong contract number (N40085-22-F-9953). The contract number is GS-00P-14-BSD-1055."
+no award wording,2022-09-29,3175072,86,*Small business **Mandatory source ***Small business in historically underutilized business zones
 no award wording,2022-09-30,3176568,86,*Small business **Mandatory source
 no award wording,2022-10-03,3178203,0,Navy
 no award wording,2022-10-03,3178203,6,Defense Health Agency
@@ -2101,8 +2089,8 @@ no award wording,2022-10-03,3178203,10,U.S. Special Operations Command
 no award wording,2022-10-03,3178203,12,Air Force
 no award wording,2022-10-03,3178203,24,*Small business **Mandatory source
 no award wording,2022-10-04,3179685,0,Army
-no award wording,2022-10-04,3179685,2,Navy
-no award wording,2022-10-04,3179685,6,Defense Logistics Agency
+no award wording,2022-10-04,3179685,3,Navy
+no award wording,2022-10-04,3179685,7,Defense Logistics Agency
 no award wording,2022-10-05,3181029,8,*Small business
 no award wording,2022-10-06,3182145,4,"CORRECTION: The Prestige Development Services Inc., award (Sept. 27) for a firm-fixed-price, indefinite-delivery/indefinite-quantity contract in the amount of $19,010,000 to procure heavy and civil construction on the Pentagon Reservation for up to 10 years was announced in the wrong contract number. The correct contract number is HQ003422D0026."
 no award wording,2022-10-06,3182145,5,"CORRECTION: The Empire Landscape LLC award (Sept. 27) for a firm-fixed-price, indefinite-delivery/indefinite-quantity contract in the amount of $19,010,000 to procure heavy and civil construction on the Pentagon Reservation for up to 10 years was announced in the wrong contract number. The correct contract number is HQ003422D0025."
@@ -2218,7 +2206,7 @@ no award wording,2023-04-10,3357685,13,*Small business
 no award wording,2023-04-12,3360682,12,*Small business
 no award wording,2023-04-13,3362281,17,*Small business
 no award wording,2023-04-14,3363641,21,*Small business
-no award wording,2023-04-17,3365279,16,*Small business
+no award wording,2023-04-17,3365279,17,*Small business
 no award wording,2023-04-18,3367013,15,*Small business **Small business in historically underutilized business zones
 no award wording,2023-04-19,3368381,14,*Small business
 no award wording,2023-04-20,3369582,15,*Small business
@@ -2231,7 +2219,7 @@ no award wording,2023-04-27,3376850,19,*Small business
 no award wording,2023-04-28,3378570,33,*Small business
 no award wording,2023-05-03,3383916,12,*Small business
 no award wording,2023-05-04,3385366,21,"CORRECTION: The contract announced on March 28, 2022, for Ontic Engineering and Manufacturing, Inc., Chatsworth, California (SPE4A5-22-D-0002) for $17,624,558 was announced with an incorrect dollar amount. The correct dollar amount is $132,184,182. *Small business"
-no award wording,2023-05-08,3388644,14,*Small business
+no award wording,2023-05-08,3388644,15,*Small business
 no award wording,2023-05-10,3391634,14,*Small business **Service-disabled veteran-owned small business
 no award wording,2023-05-11,3393333,1,"DBISP LLC,** Indianapolis, Indiana (SP7000-23-D-0010); Intelli-Tech,*** La Verne, California (SP7000-23-D-0011); Federal Merchants Corp.,** Indianapolis, Indiana (SP7000-23-D-0012); JTF Business Systems Corp.,* Springfield, Virginia (SP7000-23-D-0013); Netsync Network Solutions,**** Houston, Texas (SP7000-23-D-0014); OMNI Business Systems,* Alexandria, Virginia (SP7000-23-D-0015); and Paragon One Group LLC,*** Gaithersburg, Maryland (SP7000-23-D-0016), are sharing a maximum $17,100,000 firm-fixed-price, indefinite-delivery/indefinite-quantity contract under solicitation SP7000-22-R-1003 for A4 desktop multifunctional devices, desktop printers, flatbed scanners and accessories. This was a competitive acquisition with eight responses received. These are five-year contracts with no option periods. Locations of performance are throughout the continental U.S., Guam and Puerto Rico, with a May 10, 2028, performance completion date. Using customer is Defense Logistics Agency. Type of appropriation is fiscal 2023 through 2028 defense working capital funds. The contracting activity is the Defense Logistics Agency Contracting Services Office, New Cumberland, Pennsylvania."
 no award wording,2023-05-11,3393333,22,*Small business **Small-disadvantaged business ***Woman-owned small business ****Small-disadvantaged woman-owned small business
@@ -2242,17 +2230,17 @@ no award wording,2023-05-17,3398772,6,*Small business
 no award wording,2023-05-18,3400382,21,*Small business
 no award wording,2023-05-19,3401810,8,*Small business
 no award wording,2023-05-22,3403461,18,*Small Business **Small-disadvantaged business ***Mandatory source
-no award wording,2023-05-24,3406522,18,* Small business **Mandatory source
+no award wording,2023-05-24,3406522,25,* Small business **Mandatory source
 no award wording,2023-05-25,3408221,16,* Small business **Woman-owned small business ***Small-disadvantaged business in historically underutilized business zones
-no award wording,2023-05-26,3409027,15,* Small business
-no award wording,2023-05-30,3410580,15,* Small business
-no award wording,2023-05-31,3412353,20,*Small business
-no award wording,2023-06-01,3413747,29,* Small business **Mandatory source ***Woman-owned small business in historically underutilized business zones
+no award wording,2023-05-26,3409027,16,* Small business
+no award wording,2023-05-30,3410580,22,* Small business
+no award wording,2023-05-31,3412353,27,*Small business
+no award wording,2023-06-01,3413747,30,* Small business **Mandatory source ***Woman-owned small business in historically underutilized business zones
 no award wording,2023-06-05,3417409,12,"CORRECTION: The contract announced on May 31, 2023, for Rio Grande Electric Cooperative Inc., Brackettville, Texas (SP0600-09-C-8258/P00102), for $8,780,760 was announced with an incorrect award date. The correct award date is June 1, 2023."
 no award wording,2023-06-05,3417409,13,* Small business
 no award wording,2023-06-06,3419157,6,* Small business
 no award wording,2023-06-07,3420757,10,* Small business
-no award wording,2023-06-08,3422251,22,* Small business **Mandatory source
+no award wording,2023-06-08,3422251,24,* Small business **Mandatory source
 no award wording,2023-06-09,3423366,17,* Small business
 no award wording,2023-06-12,3425505,21,* Small business
 no award wording,2023-06-13,3427024,20,* Small business
@@ -2292,14 +2280,14 @@ no award wording,2023-07-24,3469104,15,*Small business
 no award wording,2023-07-25,3470600,15,*Small business
 no award wording,2023-07-26,3472359,2,"$950,000,000 to compete for future efforts associated with the maturation, demonstration, and proliferation of capability across platforms and domains, leveraging open systems design, modern software and algorithm development to enable Joint All Domain Command and Control. These contracts provide for the development and operation of systems as a unified force across all domains (air, land, space, sea, cyber, and electromagnetic spectrum) in an open architecture family of systems that enables capabilities via multiple integrated platforms. The locations of performance are to be determined at the contract directed order level and are expected to be complete by May 28, 2025. These awards are the result of fair and open competition. Air Force Life Cycle Management, Wright-Patterson Air Force Base, Ohio, is the contracting activity."
 no award wording,2023-07-26,3472359,20,*Small business
-no award wording,2023-07-27,3473809,19,*Small business
+no award wording,2023-07-27,3473809,25,*Small business
 no award wording,2023-07-31,3477441,23,*Small business
 no award wording,2023-08-01,3479250,18,*Small business
 no award wording,2023-08-02,3480934,14,*Small business
-no award wording,2023-08-03,3482689,7,*Small business
+no award wording,2023-08-03,3482689,8,*Small business
 no award wording,2023-08-04,3484130,12,*Small business
 no award wording,2023-08-07,3486121,11,*Small business
-no award wording,2023-08-08,3487405,10,*Small business
+no award wording,2023-08-08,3487405,11,*Small business
 no award wording,2023-08-09,3488896,7,*Small business
 no award wording,2023-08-10,3490188,20,*Small business **Mandatory source
 no award wording,2023-08-11,3491276,24,*Small business
@@ -2316,15 +2304,15 @@ no award wording,2023-08-25,3506131,7,"CORRECTION: Contract W56JSR-23-C-0010, wh
 no award wording,2023-08-25,3506131,20,*Small business
 no award wording,2023-08-28,3507646,6,"Noble Supply & Logistics,* Boston, Massachusetts (SPE8E3-19-D-0011/P00010); SupplyCore Inc.,* Rockford, Illinois (SPE8E3-19-D-0012/P00010); and TWI USA LLC,* Virginia Beach, Virginia (SPE8E3-19-D-0013/P00011), are sharing a maximum $100,000,000 modification, exercising the second one-year option period of a three-year base contract with two one-year option periods under solicitation SPE8E3-18-R-0010 for commercial maintenance, repair, and operations products. These are firm-fixed-price, indefinite-delivery/indefinite-quantity contracts. The ordering period end date is Oct. 1, 2024. Using military services are Army, Navy, Air Force, and Marine Corps. Type of appropriation is fiscal 2023 through 2025 defense working capital funds. The contracting activity is the Defense Logistics Agency Troop Support, Philadelphia, Pennsylvania."
 no award wording,2023-08-28,3507646,15,*Small business
-no award wording,2023-08-29,3509464,8,"CORRECTION: G1/ESA South JV LLC,* Atlanta, Georgia, was added as an awardee to the $495,000,000 firm-fixed-price contract (W91248-23-D-3017) announced on June 30, 2023, for construction services."
-no award wording,2023-08-29,3509464,16,*Small business
+no award wording,2023-08-29,3509464,9,"CORRECTION: G1/ESA South JV LLC,* Atlanta, Georgia, was added as an awardee to the $495,000,000 firm-fixed-price contract (W91248-23-D-3017) announced on June 30, 2023, for construction services."
+no award wording,2023-08-29,3509464,17,*Small business
 no award wording,2023-08-30,3511311,20,*Small business
 no award wording,2023-08-31,3513182,48,*Small business
-no award wording,2023-09-01,3514316,19,*Small business
+no award wording,2023-09-01,3514316,20,*Small business
 no award wording,2023-09-05,3515896,16,*Small business
 no award wording,2023-09-06,3517358,16,*Small business
 no award wording,2023-09-07,3519441,23,*Small business
-no award wording,2023-09-08,3520839,27,*Small business **Mandatory Source
+no award wording,2023-09-08,3520839,35,*Small business **Mandatory Source
 no award wording,2023-09-11,3522331,25,*Small business
 no award wording,2023-09-12,3523820,35,*Small business
 no award wording,2023-09-13,3525097,16,"Middle Atlantic Wholesale Lumber Inc.,* Baltimore, Maryland (SPE8E6-23-D-0001); S&S Forest Products LLC,* Boerne, Texas (SPE8E6-23-D-0002); Progressive Services Corp.,* Beaverton, Oregon (SPE8E6-23-D-0003); and Forest Products Distributors Inc.,* Rapid City, South Dakota (SPE8E6-23-D-0004), are sharing a maximum $40,000,000 firm-fixed-price, indefinite-delivery/indefinite-quantity contract under solicitation SPE8E6-23-R-0001 for all items under the classification of lumber, millwork and plywood for the Wood Products Tailored Logistics Support Program. This was a competitive acquisition with six responses received. These are two-year base contracts with three one-year option periods. The ordering period end date is Sept. 12, 2025. Using customers are Army, Navy, Marine Corps, Air Force, and Coast Guard. Type of appropriation is fiscal 2023 through 2025 defense working capital funds. The contracting activity is the Defense Logistics Agency Troop Support, Philadelphia, Pennsylvania."
@@ -2336,11 +2324,11 @@ no award wording,2023-09-18,3529558,9,"CORRECTION: Signature Renovations LLC,* C
 no award wording,2023-09-18,3529558,24,*Small business
 no award wording,2023-09-19,3531190,24,*Small business
 no award wording,2023-09-20,3532475,8,"CORRECTION: InteliTrac Inc., Fort Worth, Texas, (FA4890-23-D-0021); and Rubicon Rex Inc., Melbourne Beach, Florida (FA489023D0022), were added as awardees to the combined, not-to-exceed $960,000,000 multiple award, indefinite-delivery/indefinite-quantity contract for the Counter-Narcotics and Global Threats, Operations, Logistics and Training Support program announced on March 15, 2023. These awardees were added to the overall contract on Sept. 18, 2023."
-no award wording,2023-09-20,3532475,33,*Small business
+no award wording,2023-09-20,3532475,34,*Small business
 no award wording,2023-09-22,3535498,39,*Small business
-no award wording,2023-09-25,3537202,52,*Small business
-no award wording,2023-09-26,3538923,33,*Small business **Mandatory source ***Veteran-owned small-disadvantaged business
-no award wording,2023-09-27,3540301,85,*Small business
+no award wording,2023-09-25,3537202,56,*Small business
+no award wording,2023-09-26,3538923,37,*Small business **Mandatory source ***Veteran-owned small-disadvantaged business
+no award wording,2023-09-27,3540301,87,*Small business
 no award wording,2023-09-28,3541876,115,*Small business
 no award wording,2023-09-29,3543791,94,"JTF Business Systems Corp.,* Springfield, Virginia (SP7000-23-D-0021); and Trident E&P LLC,* Pottstown, Pennsylvania (SP7000-23-D-0022), are sharing a maximum $42,492,749 firm-fixed-price, indefinite-delivery/indefinite-quantity contract under solicitation SP7000-22-R-1006 for leases of A3 multifunctional devices, accessories and office document devices and services. These were competitive acquisitions with six proposals received. These are three-year contracts with no option periods. Locations of performance are Germany, Portugal, Italy, United Kingdom, Belgium, The Netherlands, Luxembourg, Romania, Greece, Poland, Bulgaria, Djibouti, Oman, Bahrain, and Kuwait, with a Sept. 28, 2026, ordering period end date. Using customers are Air Force, Marine Corps, Army, Navy, Coast Guard, and federal civilian agencies. Type of appropriation is fiscal 2023 through 2026 defense working capital funds. The contracting activity is the Defense Logistics Agency Contracting Services Office, New Cumberland, Pennsylvania."
 no award wording,2023-09-29,3543791,111,*Small business
@@ -2372,24 +2360,23 @@ no award wording,2023-11-07,3582924,17,*Small Business **Service-disabled vetera
 no award wording,2023-11-08,3584273,9,*Small Business
 no award wording,2023-11-09,3585521,22,*Small Business
 no award wording,2023-11-13,3587261,15,*Small Business **Mandatory source
-no award wording,2023-11-14,3588619,8,*Small Business
+no award wording,2023-11-14,3588619,9,*Small Business
 no award wording,2023-11-15,3590147,27,*Small Business **Woman-Owned Small Business
 no award wording,2023-11-16,3591600,23,*Small Business
-no award wording,2023-11-17,3593062,23,*Small Business
+no award wording,2023-11-17,3593062,25,*Small Business
 no award wording,2023-11-20,3594514,10,*Small Business
 no award wording,2023-11-21,3596298,10,*Small Business
 no award wording,2023-11-22,3597319,10,*Small Business
 no award wording,2023-11-24,3597706,6,*Small Business
 no award wording,2023-11-27,3598902,14,*Small Business
-no award wording,2023-11-28,3600074,11,"CORRECTION: The contract announced on November 20, 2023, for Valiant Integrated Services LLC, Herndon, Virginia (SPE300-24-D-4002), for $530,000,000 was announced with an incorrect award date. The correct award date is Nov. 22, 2023."
-no award wording,2023-11-28,3600074,12,*Small Business **Woman-owned small business in historically underutilized business zones
-no award wording,2023-11-29,3601384,12,*Small Business
+no award wording,2023-11-28,3600074,12,"CORRECTION: The contract announced on November 20, 2023, for Valiant Integrated Services LLC, Herndon, Virginia (SPE300-24-D-4002), for $530,000,000 was announced with an incorrect award date. The correct award date is Nov. 22, 2023."
+no award wording,2023-11-28,3600074,13,*Small Business **Woman-owned small business in historically underutilized business zones
+no award wording,2023-11-29,3601384,13,*Small Business
 no award wording,2023-11-30,3602901,18,*Small Business *8(a) small business
 no award wording,2023-12-01,3604389,18,*Small Business
 no award wording,2023-12-04,3606232,15,*Small Business
 no award wording,2023-12-05,3607807,12,*Small Business
 no award wording,2023-12-06,3609448,16,"*Small Business **Small, disadvantaged business"
-no award wording,2023-12-07,3610970,7,"Lockheed Martin Aeronautics Co., Fort Worth, Texas, was award an undefinitized contract action with a not-to-exceed price of $32,253,699 for F-16 Systems Program Office Foreign Military Sales support. This contract provides for FMS support to Poland for the F-16 Multifunction Information Distribution System-Joint Tactical Radio System Integration. Work will be performed at Fort Worth, Texas; and Poland, and is expected to be completed by Dec. 31, 2029. This contract involves foreign military sales to Poland. This contract was a sole source acquisition. Foreign Military Sales funds in the amount of $4,000,000 are being obligated at time of award. The Air Force Life Cycle Management Center, Hill Air Force Base, Utah, is the contracting activity (FA8232-24-F-0066)."
 no award wording,2023-12-07,3610970,10,*Small business
 no award wording,2023-12-08,3612272,19,*Small business
 no award wording,2023-12-11,3613984,14,*Small business
@@ -2427,9 +2414,9 @@ no award wording,2024-01-24,3655142,11,*Small Business
 no award wording,2024-01-25,3656651,11,*Small Business
 no award wording,2024-01-26,3658212,19,*Small Business
 no award wording,2024-01-29,3659456,16,*Small Business **Small-disadvantaged business in historically underutilized business zones
-no award wording,2024-01-30,3661176,17,*Small Business **Mandatory Source
+no award wording,2024-01-30,3661176,18,*Small Business **Mandatory Source
 no award wording,2024-01-31,3662152,18,*Small Business
-no award wording,2024-02-01,3663674,21,*Small Business **Mandatory source
+no award wording,2024-02-01,3663674,22,*Small Business **Mandatory source
 no award wording,2024-02-02,3665263,15,*Small Business
 no award wording,2024-02-05,3666139,10,*Small Business
 no award wording,2024-02-06,3667847,11,"UPDATE: The following firms were added as awardees on Jan. 31, 2024, to the global multiple award, indefinite-delivery/indefinite-quantity total small business set-aside contract with a $2.4 billion ceiling value announced on June 30, 2023, to provide support for non-personal standardized enterprise information technology support services to Defense Health Agency medical treatment facilities and other lines of business: RDBow LLC, Baltimore, Maryland (HT0015-24-D-0008); Syneren Technologies Corp., Vienna, Virginia (HT0015-24-D-0009); Synergist JV2 LLC, McLean, Virginia (HT0015-24-D-0010); Alpha Communications Services LLC, Fairfax Station, Virginia (HT0015-24-D-0011); American Tech Solutions LLC, Reston, Virginia (HT0015-24-D-0012); Creek-DDC JV LLC, Beavercreek, Ohio (HT0015-24-D-0013); CVTEK LLC, McLean, Virginia (HT0015-24-D-0014); INTEROP-ISHPI JV LLC, doing business as IOIJV, Virginia Beach, Virginia (HT0015-24-D-0015); Koniag Technology Solutions Inc., Anchorage, Alaska (HT0015-24-D-0016); RSC2 Inc., Baltimore, Maryland (HT0015-24-D-0017); Seneca Strategic Partners LLC, Salamanca, New York (HT0015-24-D-0018); Systems Plus Inc., Rockville, Maryland (HT0015-24-D-0019); T and T Consulting Services Inc., Falls Church, Virginia (HT0015-24-D-0020); Techwerks LLC, Arlington Heights, Illinois (HT0015-24-D-0021); 2Tech JV LLC; Woodbridge, Virginia (HT0015-24-D-0022); MicroTechnologies LLC, doing business as MicroTech, Vienna, Virginia (HT0015-24-D-0023); Galapagos-IntelliDyne Solutions LLC, doing business as G&I Solutions, Kihei, Hawaii (HT0015-24-D-0024); Echelon Services LLC, Manassas, Virginia (HT0015-24-D-0025); Strategic Data Systems Inc, Keller, Texas (HT0015-24-D-0026); AccelGov LLC, Bethesda, Maryland (HT0015-24-D-0027); CompTech Computer Technologies Inc., Dayton, Ohio (HT0015-24-D-0028); Envision Unlimited Solutions LLC, Vienna, Virginia (HT0015-24-D-0029); ASG CQS JV LLC, Frederick, Maryland (HT0015-24-D-0030); Trillion ERP Next Generation LLC, Reston, Virginia (HT0015-24-D-0031); VTPM Government Solutions LLC, Towson, Maryland (HT0015-24-D-0032); KL3 LLC, Apex, North Carolina (HT0015-24-D-0033); Cherokee Nation Operational Solutions LLC, Tulsa, Oklahoma (HT0015-24-D-0034); and Alesig Consulting LLC, Falls Church, Virginia (HT0015-24-D-0035)."
@@ -2445,7 +2432,7 @@ no award wording,2024-02-14,3677390,9,*Small Business
 no award wording,2024-02-15,3678731,18,*Small Business
 no award wording,2024-02-16,3679800,12,*Small Business
 no award wording,2024-02-20,3681801,14,*Small Business **Mandatory source
-no award wording,2024-02-21,3683245,16,*Small Business
+no award wording,2024-02-21,3683245,17,*Small Business
 no award wording,2024-02-22,3684339,15,*Small Business ** Mandatory source
 no award wording,2024-02-23,3685947,14,*Small Business
 no award wording,2024-02-27,3688629,11,*Small Business
@@ -2454,7 +2441,7 @@ no award wording,2024-02-29,3691213,21,"CORRECTION: The Feb. 28. 2024, announcem
 no award wording,2024-02-29,3691213,29,"CORRECTION: The Feb. 26, 2024, announcement of a $7,567,018 contract modification (P00004) to Axiom Resource Management Inc., Falls Church, Virginia (HT001123F0015), for program management support services included an incorrect period of performance. The modification's actual period of performance is from Feb. 28, 2024, to Feb. 27, 2025. The announcement also included an incorrect amount of obligated funds. This was a competitive acquisition on GSA Alliant 2, and fiscal 2024 Defense Health Agency operations and maintenance funds in the amount of $29,042,273 are being obligated at time of award."
 no award wording,2024-02-29,3691213,30,*Small Business
 no award wording,2024-03-04,3694370,20,*Small Business
-no award wording,2024-03-05,3696684,12,*Small Business **Small business in historically underutilized business zones
+no award wording,2024-03-05,3696684,13,*Small Business **Small business in historically underutilized business zones
 no award wording,2024-03-06,3698100,18,*Small Business
 no award wording,2024-03-07,3700201,11,*Small Business **Service Disabled Veteran Owned Small Business
 no award wording,2024-03-08,3701831,21,*Small Business
@@ -2537,10 +2524,10 @@ no award wording,2024-06-10,3802086,18,*Small business **Woman-owned small busin
 no award wording,2024-06-11,3803321,2,"CORRECTION: The contract announced on May 31, 2024, for Vincorion LLC,* El Paso, Texas (SPRBL1-24-D-0009), for $33,900,000 was announced with an incorrect award date. The correct award date is June 7, 2024."
 no award wording,2024-06-11,3803321,10,*Small business
 no award wording,2024-06-12,3804866,17,*Small business
-no award wording,2024-06-13,3806586,14,*Small business
+no award wording,2024-06-13,3806586,16,*Small business
 no award wording,2024-06-14,3808062,14,"AMR Supply LLC,* Bradenton, Florida (SPE8E6-24-D-0006); and CJ Connolly LLC,* Baltimore, Maryland (SPE8E6-24-D-0007), are sharing a maximum $19,380,313 fixed-price with economic-price-adjustment, indefinite-delivery/indefinite-quantity contract under solicitation SPE8E6-23-R-0006 for polypropylene and cotton duck sandbags. This was a competitive acquisition with three responses received. These are two-year base contracts with three one-year option periods. The ordering period end date is June 14, 2026. Using military services are Army, Navy, Air Force, and Marine Corps. Type of appropriation is fiscal 2024 through 2026 defense working capital funds. The contracting activity is the Defense Logistics Agency Troop Support, Philadelphia, Pennsylvania."
 no award wording,2024-06-14,3808062,19,*Small business
-no award wording,2024-06-17,3809606,13,*Small business
+no award wording,2024-06-17,3809606,14,*Small business
 no award wording,2024-06-18,3811149,16,*Small business **Mandatory source
 no award wording,2024-06-20,3812687,18,*Small business
 no award wording,2024-06-21,3814112,20,*Small business
@@ -2555,7 +2542,7 @@ no award wording,2024-07-03,3827133,14,"CORRECTON: The contract announced on Jun
 no award wording,2024-07-03,3827133,15,*Small business
 no award wording,2024-07-05,3828195,11,*Small business
 no award wording,2024-07-08,3830162,10,*Small business
-no award wording,2024-07-09,3833125,20,"*Small business **Minority-owned, self-certified small-disadvantaged, native American-owned small-business *** Woman-Owned Small Business"
+no award wording,2024-07-09,3833125,21,"*Small business **Minority-owned, self-certified small-disadvantaged, native American-owned small-business *** Woman-Owned Small Business"
 no award wording,2024-07-10,3834762,16,*Small business
 no award wording,2024-07-11,3836166,11,*Small business
 no award wording,2024-07-12,3837552,22,*Small business
@@ -2622,16 +2609,16 @@ no award wording,2024-09-16,3907463,37,*Small business
 no award wording,2024-09-17,3909038,1,"S2i2 Inc.,** Oakton, Virginia (SP4709-24-D-0003); Echelon Xcelerate JV LLC,** Manassas, Virginia (SP4709-24-D-0004); Dobbs Defense Solutions LLC,** College Park, Maryland (SP4709-24-D-0005); Barex Technologies II LLC,** Chantilly, Virginia (SP4709-24-D-0007); OCH-Sawdey JV,** Leesburg, Virginia (SP4709-24-D-0008); Electrosoft Services Inc.,** Reston, Virginia (SP4709-24-D-0009); Wits Solutions Inc.,** Ashburn, Virginia (SP4709-24-D-0011); Nisga'a Tek LLC,** Chantilly, Virginia (SP4709-24-D-0012); Diné Source LLC,** Scottsdale, Arizona (SP4709-24-D-0013); ITfrastructure LLC,** Fairfax, Virginia (SP4709-24-D-0014); Northern Technologies Group Inc.,** Tampa, Florida (SP4709-24-D-0015); C2 United LLC,** Columbia, Maryland (SP4709-24-D-0016); Basecamp Consulting and Solutions LLC,** Reston, Virginia (SP4709-24-D-0017); Autonomic Enterprise Inc.,** Gaithersburg, Maryland (SP4709-24-D-0018); B.E.A.T. LLC,* doing business as Business Enabled Acquisition & Technology, San Antonio, Texas (SP4709-24-D-0019); FedWriters Inc.,** Fairfax, Virginia (SP4709-24-D-0020); Credence Dynamo Technologies LLC,** Vienna, Virginia (SP4709-24-D-0021); DayCom LLC,** Dayton, Ohio (SP4709-24-D-0022); Cardinal Technology Systems Corp.,** Leesburg, Virginia (SP4709-24-D-0023); TA Federal LLC,** Vienna, Virginia (SP4709-24-D-0024); RCHP LLC,** Leesburg, Virginia (SP4709-24-D-0025); AccelGov LLC,** Bethesda, Maryland (SP4709-24-D-0026); Enterprise Solutions & Management Corp.,* Springfield, Virginia (SP4709-24-D-0027); AIX Tech LLC,** Brambleton, Virginia (SP4709-24-D-0028); Soft Tech Consulting Inc.,* Chantilly, Virginia (SP4709-24-D-0029); AGE Solutions LLC,* Alexandria, Virginia (SP4709-24-D-0030); TRI-COR Industries Inc.,* Reston, Virginia (SP4709-24-D-0031); Pioneer Technologies Inc.,* Fairfax, Virginia, (SP4709-24-D-0032); Diligent Consulting Inc.,* San Antonio, Texas (SP4709-24-D-0033); Zantech-Calibre Solutions JV LLC,* Vienna, Virginia (SP4709-24-D-0034); LOGC2 Inc.,* doing business as Connected Logistics, Decatur, Alabama (SP4709-24-D-0035); Emagine IT Inc.,* North Bethesda, Maryland (SP4709-24-D-0036); NexGen Data Systems Inc.,* Goose Creek, South Carolina (SP4709-24-D-0037); Technatomy Corp.,* Fairfax, Virginia (SP4709-24-D-0038); iP-Plus Consulting Inc.,* Washington, D.C. (SP4709-24-D-0040); Horizon Industries Ltd.,* Vienna, Virginia (SP4709-24-D-0041); Silotech Group Inc.,* San Antonio, Texas (SP4709-24-D-0042); Tryfacta Inc.,* Pleasanton, California (SP4709-24-D-0043); Clear Vantage Point Solutions II,* Fairfax, Virginia (SP4709-24-D-0044); CompTech Computer Technologies Inc.,* Dayton, Ohio (SP4709-24-D-0045); Ardent Technologies Inc.,* Dayton, Ohio (SP4709-24-D-0046); Beshenich Muir & Associates LLC,* Huntsville, Alabama (SP4709-24-D-0047); Tuba Group Inc.,* Vienna, Virginia (SP4709-24-D-0048); EDC Consulting LLC,* McLean, Virginia (SP4709-24-D-0049); Phoenix Data Security Inc.,* doing business as Phoenix Cyber, Scottsdale, Arizona (SP4709-24-D-0050); Unity Technologies Corp.,* Myersville, Maryland (SP4709-24-D-0051); BridgePhase LLC,* Mount Jackson, Virginia (SP4709-24-D-0052); MicroSystems Automation Group,* Falls Church, Virginia (SP4709-24-D-0053); New River Systems,* Ashburn, Virginia (SP4709-24-D-0054); Autonomic Integra LLC,* Gaithersburg, Maryland (SP4709-24-D-0055); OneGlobe LLC,* Reston, Virginia (SP4709-24-D-0056); MANDEX Inc.,* Fairfax, Virginia (SP4709-24-D-0057); Yahya Technologies LLC,* Upper Marlboro, Maryland (SP4709-24-D-0058); Information Technology Strategies LLC,* Sterling, Virginia (SP4709-24-D-0059); NetVision Resources Inc.,* Chantilly, Virginia (SP4709-24-D-0060); T and T Consulting Services LLC,* Falls Church, Virginia (SP4709-24-D-0061); CAN Softtech Inc.,* Herndon, Virginia (SP4709-24-D-0062); SolutionPoint Innovations LLC,* Huntsville, Alabama (SP4709-24-D-0063); Leidos Inc., Reston, Virginia (SP4709-24-D-0064); CACI Inc. - FEDERAL, Chantilly, Virginia (SP4709-24-D-0065); Sawdey Solution Services Inc., Beavercreek, Ohio (SP4709-24-D-0066); Celerity Government Solutions LLC, doing business as Xcelerate Solutions, McLean, Virginia (SP4709-24-D-0067); Amyx Inc., Reston, Virginia (SP4709-24-D-0068); TekSynap Corp., Reston, Virginia (SP4709-24-D-0069); Peraton Inc, Herndon, Virginia (SP4709-24-D-0070); Vertex Aerospace LLC, Colorado Springs, Colorado (SP4709-24-D-0071); Booz Allen Hamilton, McLean, Virginia (SP4709-24-D-0072); CollabraLink Technologies Inc., doing business as Groundswell, McLean, Virginia (SP4709-24-D-0073); General Dynamics Information Technology Inc., Falls Church, Virginia (SP4709-24-D-0074); Credence Management Solutions LLC, McLean, Virginia (SP4709-24-D-0075); Synergy Business Innovation & Solutions Inc., Reston, Virginia (SP4709-24-D-0076); KPMG LLP, McLean, Virginia (SP4709-24-D-0077); By Light Professional IT Services LLC, McLean, Virginia (SP4709-24-D-0078); Accenture Federal Services LLC, Arlington, Virginia (SP4709-24-D-0079); ITility LLC, Chantilly, Virginia (SP4709-24-D-0080); Tantus Technologies Inc., Arlington, Virginia (SP4709-24-D-0081); Trace Systems Inc., Vienna, Virginia (SP4709-24-D-0082); iGov Technologies Inc., Reston, Virginia (SP4709-24-D-0083); MetroStar Systems LLC, Reston, Virginia (SP4709-24-D-0084); Business Integra Technology Solutions Inc., Bethesda, Maryland (SP4709-24-D-0085); Alamo City Engineering Services Inc., Spring Branch, Texas (SP4709-24-D-0086); CompQsoft, Leesburg, Virginia (SP4709-24-D-0087); 22nd Century Technologies Inc., McLean, Virginia (SP4709-24-D-0088); Harmonia Holdings Group LLC, Blacksburg, Virginia (SP4709-24-D-0089); and BCF Solutions Inc., Chantilly, Virginia (SP4709-24-D-0090), are sharing an estimated $11,930,670,028 indefinite-delivery/indefinite-quantity contract under solicitation SP4709-23-R-0001 for J6 Enterprise Technology Services 2.0. This was a competitive acquisition with 259 responses received. These are five-year base contracts with one five-year option period. The estimated dollar amount is for the life of the contract; however, no money has been obligated. Money will be obligated when task orders are placed. Locations of performance are inside and outside the continental United States, with an Oct. 20, 2029, performance completion date. Using customers are Defense Logistics Agency and Defense Department activities requiring information technology support services. Type of appropriation is fiscal 2024 through 2030 defense working capital funds. The contracting activity is the Defense Logistics Agency Contracting Services Office, Philadelphia, Pennsylvania."
 no award wording,2024-09-17,3909038,23,*Small business **Small-disadvantaged business
 no award wording,2024-09-18,3910169,28,*Small business
-no award wording,2024-09-19,3911782,35,*Small business **8(a) Native American Small Business
-no award wording,2024-09-20,3913138,58,*Small business **Mandatory source
-no award wording,2024-09-23,3914743,36,*Small business
+no award wording,2024-09-19,3911782,36,*Small business **8(a) Native American Small Business
+no award wording,2024-09-20,3913138,59,*Small business **Mandatory source
+no award wording,2024-09-23,3914743,45,*Small business
 no award wording,2024-09-24,3916067,39,*Small business
 no award wording,2024-09-25,3917690,43,*Small business
 no award wording,2024-09-26,3918594,44,"CORRECTION: The contract announced on Sept. 16, 2024, for Sikorsky Aircraft Corp., Stratford, Connecticut (SPE4A1-22-G-0005/SPRRA1-24-F-0029), for $20,472,096 was announced with an incorrect award date. The correct award date is Sept. 25, 2024."
-no award wording,2024-09-26,3918594,84,*Small business **AbilityOne non-profit contractor
-no award wording,2024-09-27,3919852,93,"CORRECTION: The $20,763,286 contract announced Sept. 24, 2024, to Raytheon Co., Indianapolis, Indiana, for engineering, management, technical, and acquisition support for the development of software corrections to address the capability defect packages for the V-22 avionics and flight control systems included the wrong delivery order number. The correct number is N0001924F2582."
-no award wording,2024-09-27,3919852,104,*Small business **Service-disabled veteran-owned small business ***Small-disadvantaged business
-no award wording,2024-09-30,3921460,85,*Small business
+no award wording,2024-09-26,3918594,85,*Small business **AbilityOne non-profit contractor
+no award wording,2024-09-27,3919852,94,"CORRECTION: The $20,763,286 contract announced Sept. 24, 2024, to Raytheon Co., Indianapolis, Indiana, for engineering, management, technical, and acquisition support for the development of software corrections to address the capability defect packages for the V-22 avionics and flight control systems included the wrong delivery order number. The correct number is N0001924F2582."
+no award wording,2024-09-27,3919852,105,*Small business **Service-disabled veteran-owned small business ***Small-disadvantaged business
+no award wording,2024-09-30,3921460,86,*Small business
 no award wording,2024-10-01,3922974,20,"CORRECTION: The Sept. 30, 2024, announcement of a contract modification to Lockheed Martin Rotary and Mission Systems, Moorestown, New Jersey, to provide additional scope on their existing contract for Aegis BMD Weapon Systems (HQ027619C0001), was initially posted with the wrong funding amount. That announcement has been updated to include the correct funding amount of $25,562,574, increasing the value of the contract from $321,618,351 to $347,180,924."
 no award wording,2024-10-01,3922974,21,*Small business
 no award wording,2024-10-02,3924600,7,"CORRECTION: The modification number for the $117,483,511 contract (W52P1J-20-9-3036) announced on Sept. 27, 2024, for Systems Innovation Engineering, Mullica Hill, New Jersey, to improve directed energy supplier resiliency is P00016, and funds in the amount of $58,939 were obligated at the time of the award."
@@ -2669,8 +2656,8 @@ no award wording,2024-11-12,3962730,12,*Small business
 no award wording,2024-11-13,3964063,13,*Small business
 no award wording,2024-11-14,3965187,6,"Air Training to produce aviators and flight officers in sufficient quantity to support Naval Air Forces tasking. Work will be performed in Wichita, Kansas (99%); and Corpus Christi, Texas (1%), and is expected to be completed in September 2026. Fiscal 2025 aircraft procurement (Navy) funds in the amount of $276, 760,900 will be obligated at the time if award, none of which will expire at the end of the current fiscal year. The contract being modified was competed on a full and open basis with one offer received. Naval Air Systems Command, Patuxent River, Maryland, is the contracting activity."
 no award wording,2024-11-14,3965187,17,*Small business
-no award wording,2024-11-18,3968153,15,*Small business
-no award wording,2024-11-19,3971887,12,*Small business **Mandatory source
+no award wording,2024-11-18,3968153,16,*Small business
+no award wording,2024-11-19,3971887,13,*Small business **Mandatory source
 no award wording,2024-11-20,3973445,11,*Small business **Women-owned small business
 no award wording,2024-11-21,3974996,28,*Small business
 no award wording,2024-11-22,3976306,25,*Small business **Mandatory source
@@ -2692,10 +2679,10 @@ no award wording,2024-12-11,3997747,15,*Small business
 no award wording,2024-12-12,3999652,18,*Small business
 no award wording,2024-12-13,4001063,30,"CORRECTION: The contract announced on Dec. 12, 2024, for RGAS LLC,* Houston, Texas (SPE4A2-25-C-0001), for $11,297,026 was announced with an incorrect contract number. The correct contract number is SPE4A2-25-C-0002. The contracting activity is the Defense Logistics Agency Aviation, Richmond, Virginia."
 no award wording,2024-12-13,4001063,31,*Small business
-no award wording,2024-12-16,4005907,15,*Small business
-no award wording,2024-12-17,4008415,23,*Small business
-no award wording,2024-12-18,4011154,22,*Small business **Small-disadvantaged business in historically underutilized business zone
-no award wording,2024-12-19,4013440,32,*Small business
+no award wording,2024-12-16,4005907,18,*Small business
+no award wording,2024-12-17,4008415,27,*Small business
+no award wording,2024-12-18,4011154,23,*Small business **Small-disadvantaged business in historically underutilized business zone
+no award wording,2024-12-19,4013440,35,*Small business
 no award wording,2024-12-20,4015078,45,*Small business
 no award wording,2024-12-23,4016173,25,"SupplyCore LLC,* Rockford, Illinois (SPE8E4-21-D-0001/P00006); I-Solutions Direct Inc., Fort Washington, Pennsylvania (SPE8E4-21-D-0002/P00005); and TW Metals Inc., Carol Stream, Illinois (SPE8E4-21-D-0003/P00005), are sharing an estimated $219,000,000 in firm-fixed-price, indefinite-delivery/indefinite-quantity modifications exercising the second 18-month option periods of two-year base contracts with two 18-month option periods under solicitation SPE8E4-21-R-0001 for commercial metal products. The ordering period end date is July 22, 2026. Using military services are Army, Navy, Air Force and Marine Corps. Type of appropriation is fiscal 2025 through 2026 defense working capital funds. The contracting activity is the Defense Logistics Agency Troop Support, Philadelphia, Pennsylvania."
 no award wording,2024-12-23,4016173,31,*Small business **Mandatory source
@@ -2703,7 +2690,7 @@ no award wording,2024-12-26,4016808,7,*Small business **Mandatory source
 no award wording,2024-12-27,4017322,16,*Small business **Small-disadvantaged business
 no award wording,2024-12-30,4018295,14,*Small business **Mandatory Source
 no award wording,2024-12-31,4019929,4,*Small business
-no award wording,2025-01-02,4020626,2,*Small business
+no award wording,2025-01-02,4020626,3,*Small business
 no award wording,2025-01-03,4021349,2,*Small business
 no award wording,2025-01-13,4027837,2,*Small-disadvantaged business in historically underutilized business zones **Women-owned small-disadvantaged business in historically underutilized business zones
 no award wording,2025-01-15,4030756,9,*Small business **Small-disadvantaged business ***Mandatory source
@@ -2712,20 +2699,20 @@ no award wording,2025-01-17,4033640,16,*Small business
 no award wording,2025-01-21,4035485,9,*Small business
 no award wording,2025-01-22,4037103,10,*Small business
 no award wording,2025-01-23,4039547,9,*Small business
-no award wording,2025-01-24,4040498,4,"HQE Systems Inc.,* Temecula, California (SP4703-25-D-0002); and C4I Engineering Services LLC,* San Diego, California (SP4703-25-D-0003), are sharing a $64,000,000 firm-fixed-price, indefinite-delivery/indefinite-quantity contract under solicitation SP4703-24-R-0004 for electronic security and electronic key control systems. This was a competitive acquisition with three responses received. These are one-year base contracts with four one-year option periods. Locations of performance are inside and outside the continental U.S. The performance completion date is April 30, 2030. Using customer is Defense Logistics Agency. Type of appropriation is fiscal 2025 through 2029 defense working capital funds. The contracting activity is the Defense Logistics Agency Contracting Services Office, Richmond, Virginia."
-no award wording,2025-01-24,4040498,16,*Small business
+no award wording,2025-01-24,4040498,9,"HQE Systems Inc.,* Temecula, California (SP4703-25-D-0002); and C4I Engineering Services LLC,* San Diego, California (SP4703-25-D-0003), are sharing a $64,000,000 firm-fixed-price, indefinite-delivery/indefinite-quantity contract under solicitation SP4703-24-R-0004 for electronic security and electronic key control systems. This was a competitive acquisition with three responses received. These are one-year base contracts with four one-year option periods. Locations of performance are inside and outside the continental U.S. The performance completion date is April 30, 2030. Using customer is Defense Logistics Agency. Type of appropriation is fiscal 2025 through 2029 defense working capital funds. The contracting activity is the Defense Logistics Agency Contracting Services Office, Richmond, Virginia."
+no award wording,2025-01-24,4040498,21,*Small business
 no award wording,2025-01-27,4042540,15,*Small business
 no award wording,2025-01-28,4044928,11,*Small business ** Small-disadvantaged business in historically underutilized business zones
 no award wording,2025-01-29,4047048,18,*Small business ** Mandatory Source
 no award wording,2025-01-30,4048633,26,*Small business
 no award wording,2025-01-31,4049800,30,*Small business **Service-disabled veteran-owned small business
-no award wording,2025-02-03,4051668,14,*Small business
+no award wording,2025-02-03,4051668,15,*Small business
 no award wording,2025-02-04,4053575,8,*Small business
 no award wording,2025-02-05,4055241,7,*Small business
-no award wording,2025-02-06,4056671,6,Defense Logistics Agency
-no award wording,2025-02-06,4056671,10,"CORRECTION: The contract announced on Jan. 30, 2025, for Bethel Yuut LLC,* Anchorage, Alaska (SPE1C1-25-D-0036), for $33,518,731 was announced with an incorrect award date. The correct award date is Feb. 4, 2025. The contracting activity is the Defense Logistics Agency Troop Support, Philadelphia, Pennsylvania."
-no award wording,2025-02-06,4056671,11,"CORRECTION: The contract announced on Jan. 31, 2025, for Valero Marketing and Supply Co., San Antonio, Texas (SP0602-25-D-0649), for $200,015,200 was announced with an incorrect award date. The correct award date is Feb. 4, 2025. The contracting activity is the Defense Logistics Agency Energy, Fort Belvoir, Virginia."
-no award wording,2025-02-06,4056671,14,*Small business
+no award wording,2025-02-06,4056671,9,Defense Logistics Agency
+no award wording,2025-02-06,4056671,13,"CORRECTION: The contract announced on Jan. 30, 2025, for Bethel Yuut LLC,* Anchorage, Alaska (SPE1C1-25-D-0036), for $33,518,731 was announced with an incorrect award date. The correct award date is Feb. 4, 2025. The contracting activity is the Defense Logistics Agency Troop Support, Philadelphia, Pennsylvania."
+no award wording,2025-02-06,4056671,14,"CORRECTION: The contract announced on Jan. 31, 2025, for Valero Marketing and Supply Co., San Antonio, Texas (SP0602-25-D-0649), for $200,015,200 was announced with an incorrect award date. The correct award date is Feb. 4, 2025. The contracting activity is the Defense Logistics Agency Energy, Fort Belvoir, Virginia."
+no award wording,2025-02-06,4056671,17,*Small business
 no award wording,2025-02-07,4060359,12,*Small business
 no award wording,2025-02-10,4061785,8,*Small business
 no award wording,2025-02-11,4063099,7,*Small business
@@ -2735,7 +2722,7 @@ no award wording,2025-02-14,4068227,17,*Small business
 no award wording,2025-02-18,4069639,12,*Small business
 no award wording,2025-02-19,4070807,20,*Small business
 no award wording,2025-02-20,4072252,14,*Small business
-no award wording,2025-02-21,4073782,13,*Small business
+no award wording,2025-02-21,4073782,14,*Small business
 no award wording,2025-02-24,4076032,20,*Small business
 no award wording,2025-02-25,4077166,8,"CORRECTION: The contract announced on Feb. 20, 2025, for Concorde Services Inc.,** Margate, Florida, (SPE605-25-D-1254) for $9,771,059 was announced with an incorrect award date and an incorrect dollar amount. The correct award date is Feb. 24, 2025, and the correct dollar amount is $28,183,588. The contracting activity is the Defense Logistics Agency Energy, Fort Belvoir, Virginia."
 no award wording,2025-02-25,4077166,13,"CORRECTION: The Feb. 24, 2025, announcement of a $249,000,000 contract to Envision Technology LLC, Manchester, New Hampshire, included the incorrect location for the firm."
@@ -2753,22 +2740,21 @@ no award wording,2025-03-10,4114569,11,*Small business **Mandatory Source
 no award wording,2025-03-11,4116229,17,*Small business
 no award wording,2025-03-12,4117765,18,*Small business
 no award wording,2025-03-13,4119509,31,*Small business ** Mandatory Source
-no award wording,2025-03-14,4121138,33,*Small business ** Mandatory Source ***8(a) Business Development
+no award wording,2025-03-14,4121138,41,*Small business ** Mandatory Source ***8(a) Business Development
 no award wording,2025-03-17,4122425,23,"CORRECTION: The $13,347,865 contract (HS002125CE005) announced on March 14, 2025, for DNI Emerging Technologies, Oklahoma City, Oklahoma, was announced with the wrong award date. The correct award date is March 17, 2025."
 no award wording,2025-03-17,4122425,24,*Small business
 no award wording,2025-03-18,4123516,7,*Small business
-no award wording,2025-03-19,4126418,10,"Exquadrum Inc., Victorville, California, was award a $7,798,875 firm-fixed-price contract for logistics for aerospace research and development operations service contract. This contract provides for support logistics services required to sustain site research and development operations at the Air Force Research Lab. Work will be performed in Boron, California, and is expected to be completed by March 2026. This contract was a competitive small business set-aside acquisition, and four offers were received. Fiscal 2024 research, development, test and evaluation funds in the amount of $122,196 are being obligated at time of award. The Air Force Test Center, Edwards Air Force Base, California, is the contracting activity (FA9300-25-C-6004)."
 no award wording,2025-03-19,4126418,11,*Small business
 no award wording,2025-03-20,4129877,11,"UPDATE: Breeze Aviation Group Inc, Salt Lake City, Utah, (HTC71124DCC36) is the 24th awardee in a multiple award, indefinite/delivery-indefinite/quantity, fixed-price contract, with an estimated combined value of $873,000,000. This contract provides air charter transportation services for one-time domestic passenger, cargo, and combined movements at both military and commercial airfields. The U.S. Transportation Command, Directorate of Acquisition, Scott Air Force Base, Illinois, is the contracting activity."
 no award wording,2025-03-20,4129877,12,*Small business
 no award wording,2025-03-21,4131540,12,*Small business
 no award wording,2025-03-24,4133288,8,*Small business
-no award wording,2025-03-25,4134550,10,"CORRECTION: The contract announced on Feb. 27, 2025, for Easy Street JD&S LLC, Carol Stream, Illinois (SPE8EC-19-D-0004), for $255,000,000 was announced with an incorrect contract number. The correct contract number is SPE8EC-25-D-0051."
-no award wording,2025-03-25,4134550,17,*Small business * *Small-disadvantaged business
-no award wording,2025-03-26,4136115,12,*Small business
+no award wording,2025-03-25,4134550,12,"CORRECTION: The contract announced on Feb. 27, 2025, for Easy Street JD&S LLC, Carol Stream, Illinois (SPE8EC-19-D-0004), for $255,000,000 was announced with an incorrect contract number. The correct contract number is SPE8EC-25-D-0051."
+no award wording,2025-03-25,4134550,19,*Small business * *Small-disadvantaged business
+no award wording,2025-03-26,4136115,13,*Small business
 no award wording,2025-03-27,4137425,24,*Small business **Small-disadvantaged business ***Mandatory source
 no award wording,2025-03-28,4138718,26,*Small business
-no award wording,2025-03-31,4140129,28,*Small business ** Small Disadvantaged Business
+no award wording,2025-03-31,4140129,32,*Small business ** Small Disadvantaged Business
 no award wording,2025-04-01,4142257,15,"The $12,672,496 modification (P00001) announced on March 31, 2025, for Affigent LLC, Herndon, Virginia, was announced with the wrong award date. The correct date is April 1, 2025."
 no award wording,2025-04-01,4142257,16,*Small business **Small-disadvantaged veteran-owned small business
 no award wording,2025-04-02,4143747,10,*Small business **Small-disadvantaged business
@@ -2784,10 +2770,10 @@ no award wording,2025-04-15,4155389,11,*Small business
 no award wording,2025-04-16,4156753,6,*Small business
 no award wording,2025-04-17,4159050,7,*Small business
 no award wording,2025-04-18,4160470,10,*Small business
-no award wording,2025-04-21,4161573,15,*Small business **Mandatory Source
+no award wording,2025-04-21,4161573,16,*Small business **Mandatory Source
 no award wording,2025-04-22,4162922,10,*Small business
 no award wording,2025-04-23,4164204,19,*Small business
-no award wording,2025-04-24,4165685,26,*Small business **Mandatory source
+no award wording,2025-04-24,4165685,27,*Small business **Mandatory source
 no award wording,2025-04-28,4167913,18,*Small business
 no award wording,2025-04-29,4169604,22,*Small business
 no award wording,2025-04-30,4170827,30,*Small business **Women-owned small business in historically underutilized business zones
@@ -2824,8 +2810,8 @@ no award wording,2025-06-05,4207482,16,*Small business **Mandatory source
 no award wording,2025-06-06,4208884,17,*Small business
 no award wording,2025-06-09,4210784,11,*Small business
 no award wording,2025-06-10,4212303,16,*Small business
-no award wording,2025-06-11,4214052,11,"CORRECTION: The contract announced on June 10, 2025, for Cubic Defense Acquisition, Inc., San Diego, California, $399,000,000 was announced with an incorrect award date. The correct award date is June 11, 2025."
-no award wording,2025-06-11,4214052,14,*Small business **Small business in historically underutilized business zones
+no award wording,2025-06-11,4214052,12,"CORRECTION: The contract announced on June 10, 2025, for Cubic Defense Acquisition, Inc., San Diego, California, $399,000,000 was announced with an incorrect award date. The correct award date is June 11, 2025."
+no award wording,2025-06-11,4214052,15,*Small business **Small business in historically underutilized business zones
 no award wording,2025-06-12,4215471,14,*Small business
 no award wording,2025-06-13,4216846,17,*Small business **Not-for-profit University Affiliated Research Center
 no award wording,2025-06-16,4218062,2,"CORRECTION: The contract announced on Nov. 20, 2024, for Bionetics Corp., Yorktown, Virginia (FA8224-25-D-0001); Tyonek Technical Services, Madison, Alabama (FA8224-25-D-0002); SkyQuest Aviation, Glendale, Arizona (FA8224-25-D-0003); Strategic Technology Institute, Rockville, Maryland (FA8224-25-D-0004); and Kay and Associates, Buffalo Grove, Illinois (FA8224-25-D-0005), for $751,000,000 was announced with an incorrect award date. The correct date is June 16, 2025."
@@ -2870,7 +2856,7 @@ no award wording,2025-07-28,4257577,16,*Small business
 no award wording,2025-07-29,4258695,18,*Small business
 no award wording,2025-07-30,4259965,16,"CORRECTION: The contract announced on July 18, 2025, for Northrop Grumman Systems Corp., Annapolis, Maryland (SPE4A5-25-C-0040), for $14,027,974 was announced with an incorrect award date. The correct award date is July 25, 2025. The contracting activity is the Defense Logistics Agency Aviation at Richmond, Virginia."
 no award wording,2025-07-30,4259965,29,*Small business
-no award wording,2025-07-31,4261297,40,*Small business **Small-disadvantaged business ***Alaska Native Corporation
+no award wording,2025-07-31,4261297,42,*Small business **Small-disadvantaged business ***Alaska Native Corporation
 no award wording,2025-08-01,4262594,24,*Small business **Mandatory source
 no award wording,2025-08-04,4264034,16,*Small business
 no award wording,2025-08-05,4266470,10,"CORRECTION: The $199,000,000 firm-fixed-price, cost-plus-fixed fee, indefinite-delivery/indefinite-quantity contract for the sustainment and refurbishment of waterborne security barriers, moorings, and marine facilities announced on July 23, 2025, had the wrong locations listed. The correction locations are: GPA Technologies Inc., Ventura, California (N00024-25-D-4141); Oceanetics Inc., Annapolis, Maryland (N00024-25-D-4142); PCCI Inc., Alexandria, Virginia (N00024-25-D-4143); and Virtual Computing Technology Inc., Solana Beach, California (N00024-25-D-4144)."
@@ -2887,7 +2873,7 @@ no award wording,2025-08-12,4272801,12,"CORRECTION: The contract announced on Au
 no award wording,2025-08-12,4272801,13,*Small business
 no award wording,2025-08-13,4274130,15,*Small business
 no award wording,2025-08-14,4275378,16,*Small business
-no award wording,2025-08-15,4276566,18,*Small business
+no award wording,2025-08-15,4276566,20,*Small business
 no award wording,2025-08-18,4277745,14,*Small business
 no award wording,2025-08-19,4279532,11,*Small business
 no award wording,2025-08-20,4281039,16,*Small business
@@ -2938,7 +2924,7 @@ no award wording,2025-11-21,4340534,18,*Small business
 no award wording,2025-11-24,4341595,9,"CORRECTION: The $877,742,891 contract announced on Nov. 20, 2025, for The Boeing Co., Ridley Park, Pennsylvania, was announced with the wrong contract number. The correct number is W9121516G0001-H9224126FE001."
 no award wording,2025-11-24,4341595,10,*Small business
 no award wording,2025-11-25,4342931,17,*Small business
-no award wording,2025-11-28,4344447,20,*Small business
+no award wording,2025-11-28,4344447,21,*Small business
 no award wording,2025-12-01,4345564,17,Defense Logistics Agency
 no award wording,2025-12-02,4346674,10,*Small business **Small-disadvantaged business
 no award wording,2025-12-03,4347847,6,*Small business
@@ -2957,11 +2943,11 @@ no award wording,2025-12-18,4364107,1,"Following the initial tranche of 1,014 aw
 no award wording,2025-12-18,4364107,31,"CORRECTION: The contract announced on Dec. 15, 2025, for Southeastern Kentucky Rehabilitation Industries,* Corbin, Kentucky (SPE1C1-24-D-N017) for $14,312,903 was announced with an incorrect award date. The correct award date is Dec. 17, 2025."
 no award wording,2025-12-18,4364107,36,*Small business
 no award wording,2025-12-19,4365523,30,*Small business
-no award wording,2025-12-22,4366669,25,*Small business **Mandatory source
-no award wording,2025-12-23,4367503,23,*Small business **Mandatory source
+no award wording,2025-12-22,4366669,26,*Small business **Mandatory source
+no award wording,2025-12-23,4367503,25,*Small business **Mandatory source
 no award wording,2025-12-29,4368246,13,*Small business **Mandatory source
 no award wording,2025-12-30,4368891,19,*Small business
-no award wording,2025-12-31,4369702,9,*Small business
+no award wording,2025-12-31,4369702,11,*Small business
 no award wording,2026-01-02,4370290,4,*Service-disabled veteran-owned small business
 no award wording,2026-01-05,4370862,9,*Small business
 no award wording,2026-01-06,4371691,8,*Small business
@@ -2973,36 +2959,36 @@ no award wording,2026-01-13,4377421,6,*Small business
 no award wording,2026-01-14,4379809,12,*Small business **Women-owned small business
 no award wording,2026-01-15,4380949,1,"The Missile Defense Agency (MDA) has made an additional 340 awards under the Scalable Homeland Innovative Enterprise Layered Defense (SHIELD) multiple award, indefinite-delivery/indefinite-quantity contract, with a ceiling of $151,000,000,000 following the initial 1,014 awards announced Dec. 2, 2025, and the second announcement of 1,086 awards announced Dec. 18, 2025. SHIELD allows MDA and other Department of Defense entities to rapidly compete orders under one flexible enterprise vehicle. Performance will occur across the United States. This contract encompasses a broad range of work areas that allows for the rapid delivery of innovative capabilities to the warfighter with increased speed and agility, leveraging artificial intelligence and machine learning enabled applications where pertinent, and maximizing use of digital engineering, open systems architectures, model-based systems engineering, and agile processes in the acquisition, development, and sustainment of these capabilities. If all options are exercised, work will continue through December 2035. No funds will be obligated on the base award; funds will be obligated at the order level. This contract was competitively procured via the System for Award Management website, with 2,463 offers received. MDA, Redstone Arsenal, Huntsville, Alabama, is the contracting activity (HQ085925RE001)."
 no award wording,2026-01-15,4380949,24,*Small business
-no award wording,2026-01-16,4381923,26,*Small business **An other than small business
+no award wording,2026-01-16,4381923,27,*Small business **An other than small business
 no award wording,2026-01-20,4383202,2,"Ameripack Inc.,* Robbinsville, New Jersey (SPE8ED-26-D-0001); and Hardigg Industries, South Deerfield, Massachusetts (SPE8ED-26-D-0002), are sharing a maximum $9,400,000 indefinite-delivery/indefinite-quantity contract under solicitation SPE8ED-25-R-0006 for specialized shipping and storage containers. This was a competitive acquisition with two responses received. These are five-year contracts with no option periods. Locations of performance are Minnesota and California, with a Jan. 20, 2030, ordering period end date. Using customers are Army, Navy, Air Force, Marine Corps, and federal civilian agencies. Type of appropriation is fiscal 2026 through 2030 defense working capital funds. The contracting activity is Defense Logistics Agency Troop Support, Philadelphia, Pennsylvania."
 no award wording,2026-01-20,4383202,7,*Small business
-no award wording,2026-01-21,4384469,17,*Small business
+no award wording,2026-01-21,4384469,18,*Small business
 no award wording,2026-01-22,4385874,12,*Small business
 no award wording,2026-01-23,4388544,12,"CORRECTION: The contract announced on Jan. 21, 2026, for Genesis Vision Inc.,* Rochester, New York (SPE2DF-26-D-0005), for $41,250,000 was announced with an incorrect award date. The correct award date is Jan. 22, 2026."
 no award wording,2026-01-23,4388544,13,"CORRECTION: The contract announced on Jan. 12, 2026, for Linmarr Associates Inc.,* Irvine, California (SPRDL1-26-C-0007), for $13,171,234 was announced with an incorrect award date. The correct award date is Jan. 21, 2026."
-no award wording,2026-01-23,4388544,18,*Small business
-no award wording,2026-01-28,4392289,17,*Small business **Small business joint venture
-no award wording,2026-01-29,4393248,25,*Small business
-no award wording,2026-01-30,4394525,20,*Small business **8(a) direct award
-no award wording,2026-02-02,4397759,36,*Small business **Women-owned small business
+no award wording,2026-01-23,4388544,19,*Small business
+no award wording,2026-01-28,4392289,18,*Small business **Small business joint venture
+no award wording,2026-01-29,4393248,29,*Small business
+no award wording,2026-01-30,4394525,26,*Small business **8(a) direct award
+no award wording,2026-02-02,4397759,37,*Small business **Women-owned small business
 no award wording,2026-02-05,4398868,14,*Small business
 no award wording,2026-02-09,4401832,11,*Small Business
 no award wording,2026-02-10,4402822,8,*Small Business **Mandatory source
 no award wording,2026-02-11,4404316,14,*Small Business **Women-owned small business
 no award wording,2026-02-12,4405832,17,*Small Business **Mandatory source
 no award wording,2026-02-13,4406926,2,"Crowley Government Services Inc., Jacksonville, Florida (N00023-25-D-0018); and SGK Global Services LLC,* Stafford, Texas (N00023-25-D-0155), are being modified to increase their base period contract ceiling with the amount of $45,000,000,000 to support Worldwide Expeditionary Multiple Award Contract (WEXMAC) Territorial Integrity of the U.S. (TITUS). WEXMAC TITUS will provide supplies and services in support of but not limited to supporting the six phases of the continuum of military operations in support of the geographic Combatant Command’s joint operations, coalition partners, and other U.S. federal agencies in setting and sustaining the theater through the following requirements: theater opening (includes reception, staging, onward-movement, and integration support; sustainment; theater distribution; and stability operations and Defense Support of Civil Authorities support. The WEXMAC TITUS description of contractual scope provides that services and supplies provided through the performance of this contract include but are not limited to humanitarian assistance and disaster relief, contingency, exercise, lodging, logistics, water-based, and land-based support. The base period began in January 2025 and is expected to be completed by December 2029; if all options are exercised, the performance period will be completed by December 2034. The increased contract ceiling modifications will be incorporated into the contractors’ existing base performance period with one five-year option with individual requirements performed under task orders when specific dates and locations are identified. If the option period is exercised, the total estimated contract maximum for each contractor could be $65,000,000,000. Work will be performed in the U.S. and outlying territories outlined in the original contract. Since the specific requirements cannot be predicted at this time, more specific information about the percentage and where the work will be performed cannot be currently provided. Due to the minimum guarantee already being fulfilled, no funding will be obligated for these modifications. Additional funds will be obligated at the task order level with the appropriate fiscal year funding as issued by the customers for each area of responsibility. The requirement was competitively procured as full and open competition with 111 offers received. 114 incumbent offerors were found compliant and responsible and will receive modifications to their existing contracts. Naval Supply Systems Command, Mechanicsburg, Pennsylvania, is the contracting activity."
-no award wording,2026-02-13,4406926,15,"CORRECTION: The Phoenix Air Group Inc., Cartersville, Georgia (HTC71126CE121), contract announced on Feb. 12, 2026, was announced with an incorrect award date. The correct date is Feb. 13, 2026."
-no award wording,2026-02-13,4406926,16,*Small Business
+no award wording,2026-02-13,4406926,16,"CORRECTION: The Phoenix Air Group Inc., Cartersville, Georgia (HTC71126CE121), contract announced on Feb. 12, 2026, was announced with an incorrect award date. The correct date is Feb. 13, 2026."
+no award wording,2026-02-13,4406926,17,*Small Business
 no award wording,2026-02-17,4408010,9,*Small Business
-no award wording,2026-02-18,4409087,8,*Small Business **Service-disabled veteran-owned small business
+no award wording,2026-02-18,4409087,10,*Small Business **Service-disabled veteran-owned small business
 no award wording,2026-02-19,4410058,14,*Small Business
 no award wording,2026-02-20,4411029,11,*Small Business
 no award wording,2026-02-23,4412484,13,"CORRECTION: The contract announced on Feb. 11, 2026, for Metro Medical Equipment and Supply Inc.,** Saint Ann, Missouri (SPE2DH-26-D-0004), for $21,000,000 was announced with an incorrect award date. The correct award date is Feb. 18, 2026."
 no award wording,2026-02-23,4412484,14,*Small Business **Women-owned small business
-no award wording,2026-02-24,4413532,10,*Small Business **Women-owned small business
+no award wording,2026-02-24,4413532,11,*Small Business **Women-owned small business
 no award wording,2026-02-25,4414615,12,*Small Business
 no award wording,2026-02-26,4416902,22,*Small Business
-no award wording,2026-02-27,4418081,24,*Small Business
+no award wording,2026-02-27,4418081,25,*Small Business
 no award wording,2026-03-02,4419143,15,*Small business
 no award wording,2026-03-03,4420261,20,*Small business
 no award wording,2026-03-04,4421165,3,*Small business
@@ -3022,14 +3008,14 @@ no award wording,2026-03-18,4437670,17,*Small business **Mandatory source
 no award wording,2026-03-19,4438916,17,*Small business **Mandatory source
 no award wording,2026-03-20,4440056,18,*Small business
 no award wording,2026-03-23,4441319,10,*Small business
-no award wording,2026-03-24,4442927,14,*Small business
+no award wording,2026-03-24,4442927,15,*Small business
 no award wording,2026-03-25,4444449,9,*Small business * *Service-disabled veteran-owned small business
 no award wording,2026-03-26,4445165,28,*Small business
 no award wording,2026-03-27,4446442,19,*Small business **Mandatory source
 no award wording,2026-03-30,4447598,19,*Small business
 no award wording,2026-03-31,4448853,24,"CORRECTION: The contract announced on March 27, 2026, for AERO International, Alexandria, Virginia (SPRTA1-26-F-0139), for $10,757,238 was announced with an incorrect award date. The correct award date is March 30, 2026. The contracting activity is Defense Logistics Agency Weapons Support, Oklahoma City, Oklahoma."
 no award wording,2026-03-31,4448853,29,*Small business
-no award wording,2026-04-01,4449885,13,*Small business
+no award wording,2026-04-01,4449885,17,*Small business
 no award wording,2026-04-02,4450753,19,*Small business
 no award wording,2026-04-03,4451701,6,*Small business
 no award wording,2026-04-06,4452734,12,*Small business
@@ -3051,36 +3037,36 @@ no award wording,2026-04-09,4455545,26,*Small business
 no award wording,2026-04-10,4453896,8,"CORRECTION: The contract announced on April 1, 2026, for Tyto Government Solutions Inc., Reston, Virginia (FA8218-26-F-B001), for $ 51,384,801,016 was announced with an incorrect amount. The correct amount is $51,384,801. The Air Force Life Cycle Management Center, Hill Air Force Base, Utah, is the contracting activity."
 no award wording,2026-04-10,4453896,14,*Small business
 no award wording,2026-04-13,4458237,16,*Small business
-no award wording,2026-04-14,4459346,20,*Small business
+no award wording,2026-04-14,4459346,21,*Small business
 no award wording,2026-04-15,4459874,21,*Small business **Mandatory source ***Small business
-no award wording,2026-04-16,4459877,16,*Small business **Mandatory source
-no award wording,2026-04-17,4459883,8,*Small business
-no award wording,2026-04-20,4464883,15,*Small business
+no award wording,2026-04-16,4459877,18,*Small business **Mandatory source
+no award wording,2026-04-17,4459883,12,*Small business
+no award wording,2026-04-20,4464883,17,*Small business
 no award wording,2026-04-21,4466064,16,*Small business **Women-owned small business
-no award wording,2026-04-22,4467057,13,*Small business
+no award wording,2026-04-22,4467057,15,*Small business
 no award wording,2026-04-23,4468224,7,"CORRECTION: The contract announced on April 21, 2026, for Lockheed Martin Corp., Lockheed Martin Aeronautics Co., Fort Worth, Texas (N0001925C0080), for a $70,107,750 modification (P00001), was announced with an incorrect contract number. The correct contract number is N0001926C0115. The contracting activity is Naval Air Systems Command, Patuxent River, Maryland."
 no award wording,2026-04-23,4468224,13,*Small business
-no award wording,2026-04-24,4468331,15,*Small business
+no award wording,2026-04-24,4468331,18,*Small business
 no award wording,2026-04-27,4471621,14,*Small business
-no award wording,2026-04-28,4472473,11,*Small business
+no award wording,2026-04-28,4472473,14,*Small business
 no award wording,2026-04-29,4473550,14,*Small business
 no award wording,2026-04-30,4474478,32,*Small business **Women-owned small business in historically underutilized business zones
-no award wording,2026-05-01,4475846,14,*Small business
-no award wording,2026-05-04,4477039,13,"CORRECTION: The contract announced on April 28, 2026, for Hamilton Sundstrand Corp., Winsor Locks, Connecticut (SPRTA1-26-F-0028), for $30,019,609 was announced with an incorrect award date. The correct award date is April 30, 2026. The contracting activity is Defense Logistics Agency Weapons Support, Tinker Air Force Base, Oklahoma."
-no award wording,2026-05-04,4477039,14,*Small business
-no award wording,2026-05-05,4478224,11,*Small business
+no award wording,2026-05-01,4475846,15,*Small business
+no award wording,2026-05-04,4477039,16,"CORRECTION: The contract announced on April 28, 2026, for Hamilton Sundstrand Corp., Winsor Locks, Connecticut (SPRTA1-26-F-0028), for $30,019,609 was announced with an incorrect award date. The correct award date is April 30, 2026. The contracting activity is Defense Logistics Agency Weapons Support, Tinker Air Force Base, Oklahoma."
+no award wording,2026-05-04,4477039,17,*Small business
+no award wording,2026-05-05,4478224,13,*Small business
 no award wording,2026-05-06,4479042,13,*Small business
-no award wording,2026-05-07,4479459,16,*Small business
+no award wording,2026-05-07,4479459,17,*Small business
 no award wording,2026-05-11,4479470,5,*Small business
-no award wording,2026-05-12,4483936,14,*Small business
+no award wording,2026-05-12,4483936,15,*Small business
 no award wording,2026-05-13,4485064,8,*Small business
 no award wording,2026-05-14,4487224,13,"Reprographic Products Group Inc.,** Arlington, Virginia (SP7000-26-D-0007); Archive Supplies Inc.,* Irving, Texas (SP7000-26-D-0008); and Print-O-Stat Inc.,* York, Pennsylvania (SP7000-26-D-0009), are sharing a maximum of $12,782,500 firm-fixed-price, indefinite-delivery/indefinite-quantity contract under solicitation SP7000-25-R-1001 for 40-inch-wide format printers with extended warranties and accessories. This was a competitive acquisition with three responses received. These are five-year contracts with no option periods. Locations of performance are inside and outside the continental U.S., with a May 13, 2031, performance completion date. Using customer is Defense Logistics Agency. Type of appropriation is fiscal 2026 through 2031 defense working capital funds. The contracting activity is Defense Logistics Agency Contracting Services Office, New Cumberland, Pennsylvania."
 no award wording,2026-05-14,4487224,15,"CORRECTION: The contract announced on May 12, 2026, for Point Blank Enterprises, Pompano Beach, Florida (SPE1C1-26-D-0003), for $46,399,554 was announced with an incorrect award date. The correct award date is May 13, 2026."
 no award wording,2026-05-14,4487224,22,*Small business ** Woman-owned small business
 no award wording,2026-05-15,4493876,21,*Small business **Mandatory source
-no award wording,2026-05-18,4495131,11,*Small business
-no award wording,2026-05-19,4496137,12,"CORRECTION: The contract announced on April 29, 2026, for General Electric Co., Lynn, Massachusetts (SPRTA1-26-F-0175/SPE4A1-24-G-0014); for $9,114,336 was announced with incorrect contract numbers. The correct delivery order number is SPRTA1-26-F-0238 and the correct basic ordering agreement number is SPE4A1-24-G-0013. The contracting activity is Defense Logistics Agency Weapons Support, Tinker Air Force Base, Oklahoma."
-no award wording,2026-05-19,4496137,13,*Small business
+no award wording,2026-05-18,4495131,13,*Small business
+no award wording,2026-05-19,4496137,15,"CORRECTION: The contract announced on April 29, 2026, for General Electric Co., Lynn, Massachusetts (SPRTA1-26-F-0175/SPE4A1-24-G-0014); for $9,114,336 was announced with incorrect contract numbers. The correct delivery order number is SPRTA1-26-F-0238 and the correct basic ordering agreement number is SPE4A1-24-G-0013. The contracting activity is Defense Logistics Agency Weapons Support, Tinker Air Force Base, Oklahoma."
+no award wording,2026-05-19,4496137,16,*Small business
 no award wording,2026-05-20,4496900,17,"CORRECTION: The contract announced on May 18, 2026, to PlaneWave Instruments Inc., Adrian, Michigan (FA8820-25-D-B001), for $94,160,000 was announced with the wrong award date. The correct award date is May 19, 2026. The contracting agency is Space Force, Space Systems’ Command Directorate of Contracting, Peterson Space Force Base, Colorado."
 no award wording,2026-05-20,4496900,18,*Small business
 no award wording,2026-05-21,4498916,15,*Small business
@@ -3103,7 +3089,7 @@ no award wording,2026-06-09,4512718,18,*Small business
 no award wording,2026-06-09,4512718,19,**Mandatory Source
 no award wording,2026-06-10,4513990,15,*Small business
 no award wording,2026-06-11,4515064,18,*Small business **Woman-owned small business in historically underutilized business zone.
-no award wording,2026-06-12,4515999,12,*Small business
+no award wording,2026-06-12,4515999,13,*Small business
 no award wording,2026-06-15,4517534,25,*Small business **Small-disadvantaged business
 no award wording,2026-06-16,4518945,15,*Small business
 no award wording,2026-06-17,4520478,6,"CORRECTION: The contract announced on June 15, 2026, for JCB Inc., Pooler, Georgia, (SPE8EC-26-D-0014) under solicitation SPE8EC-21-R-0001 for $255,000,000 for material handling equipment was announced with an incorrect award date. The correct award date is June 16, 2026. The contracting activity is Defense Logistics Agency Troop Support, Philadelphia, Pennsylvania."
@@ -3149,7 +3135,7 @@ no award wording,2026-08-03,4562834,22,*Small business
 no award wording,2026-08-04,4563655,7,"DIRICKX Systems Ltd., United Kingdom (SPE8E6-26-D-0005); Hesco Bastion Ltd., Leeds, United Kingdom (SPE8E6-26-D-0006) and Maccaferri Inc., Hagerstown, Maryland (SPE8E6-26-D-0007), are sharing a maximum $200,000,000 fixed-price, indefinite-delivery/indefinite-quantity contract under solicitation SPE8E6-25-R-0003 for expeditionary barrier systems. This was a competitive acquisition with 11 responses received. These are two-year base contracts with three one-year option periods. Locations of performance are United Kingdom, Poland, Italy, South Carolina, and Maryland, with an Aug. 3, 2028, ordering period end date. Using military services are Army, Navy, Air Force, and Marine Corps. Type of appropriation is fiscal 2026 through 2028 defense working capital funds. The contracting activity is Defense Logistics Agency Troop Support, Philadelphia, Pennsylvania."
 no award wording,2026-08-04,4563655,8,"CORRECTION: The contracts announced on July 23, 2026, for The Coca-Cola Co., Atlanta, Georgia (SPE300-26-D-0001); and PepsiCo Beverage Sales LLC, doing business as Pepsi Bottling Group, Purchase, New York (SPE300-26-D-0002), for $9,000,000 were announced with an incorrect award date. The correct award date is July 29, 2026. The contracting activity is Defense Logistics Agency Troop Support, Philadelphia, Pennsylvania."
 no award wording,2026-08-04,4563655,14,*Small business
-no award wording,2026-08-05,4564890,18,*Small business **Veteran-owned small business ***Small business in historically underutilized business zones
+no award wording,2026-08-05,4564890,19,*Small business **Veteran-owned small business ***Small business in historically underutilized business zones
 no award wording,2026-08-06,4565715,15,*Small business
 no award wording,2026-08-07,4566629,15,*Small business
 no award wording,2026-08-10,4567805,24,"CORRECTION: The contract announced on July 31, 2026, for American Material Handling Inc.,* Watkinsville, Georgia (SPE8EC-26-D-0021), for $157,000,000 was announced with an incorrect award date. The correct award date is Aug. 6, 2026. The contracting activity is Defense Logistics Agency Troop Support, Philadelphia, Pennsylvania."
@@ -3208,13 +3194,13 @@ no award wording,2026-09-28,4613098,21,"CORRECTION: The $199,700,000 contract an
 no award wording,2026-09-28,4613098,75,*Small Business
 no award wording,2026-09-28,4614322,58,"CORRECTION: The $17,461,720 firm-fixed-price contract announced on Sept. 28, 2026, to Butt Construction Co. Inc.,* Dayton, Ohio, for design-bid-build construction of an aerospace ground equipment facility, was announced with an incorrect contract number. The correct contract number is W912QR-26-C-A046."
 no award wording,2026-09-28,4614322,59,"CORRECTION: The $67,907,646 firm-fixed-price contract (W912QR-26-C-A041) announced on Sept. 24, 2026, to Quanta Government Solutions LLC, Houston, Texas, for the construction of a microgrid and associated power generation infrastructure, was actually solicited via the internet with three bids received."
-no award wording,2026-09-28,4614322,74,*Small Business
+no award wording,2026-09-28,4614322,77,*Small Business
 no award wording,2026-09-29,4614270,58,"CORRECTION: The $17,461,720 firm-fixed-price contract announced on Sept. 28, 2026, to Butt Construction Co. Inc.,* Dayton, Ohio, for design-bid-build construction of an aerospace ground equipment facility, was announced with an incorrect contract number. The correct contract number is W912QR-26-C-A046."
 no award wording,2026-09-29,4614270,59,"CORRECTION: The $67,907,646 firm-fixed-price contract (W912QR-26-C-A041) announced on Sept. 24, 2026, to Quanta Government Solutions LLC, Houston, Texas, for the construction of a microgrid and associated power generation infrastructure, was actually solicited via the internet with three bids received."
-no award wording,2026-09-29,4614270,74,*Small Business
-no award wording,2026-09-30,4615442,56,"CORRECTION: The contract announced on Sept. 24, 2026, for 620 Pelham Inc.,* Smithville, Tennessee (SPE1C1-26-D-0088) for $87,699,684 was announced with an incorrect award date. The correct award date is Sept. 28, 2026. The contracting activity is Defense Logistics Agency Troop Support, Philadelphia, Pennsylvania."
-no award wording,2026-09-30,4615442,57,"CORRECTION: The contract announced on Sept. 24, 2026, for Bethel Yuut LLC,* Anchorage, Alaska (SPE1C1-26-C-0026) for $9,982,440 was announced with an incorrect award date and incorrect contract number. The correct award date is Sept. 25, 2026, and the correct contract number is SPE1C1-26-C-0029. The contracting activity is Defense Logistics Agency Troop Support, Philadelphia, Pennsylvania."
-no award wording,2026-09-30,4615442,58,*Small Business
+no award wording,2026-09-29,4614270,77,*Small Business
+no award wording,2026-09-30,4615442,74,"CORRECTION: The contract announced on Sept. 24, 2026, for 620 Pelham Inc.,* Smithville, Tennessee (SPE1C1-26-D-0088) for $87,699,684 was announced with an incorrect award date. The correct award date is Sept. 28, 2026. The contracting activity is Defense Logistics Agency Troop Support, Philadelphia, Pennsylvania."
+no award wording,2026-09-30,4615442,75,"CORRECTION: The contract announced on Sept. 24, 2026, for Bethel Yuut LLC,* Anchorage, Alaska (SPE1C1-26-C-0026) for $9,982,440 was announced with an incorrect award date and incorrect contract number. The correct award date is Sept. 25, 2026, and the correct contract number is SPE1C1-26-C-0029. The contracting activity is Defense Logistics Agency Troop Support, Philadelphia, Pennsylvania."
+no award wording,2026-09-30,4615442,76,*Small Business
 no award wording,2026-10-01,4616977,11,"CACI Inc.-Federal, Chantilly, Virginia, is receiving a cost-plus-fixed-fee modification (P00001) to Military Sealift Command's (MSC) Integrated Business Systems task order (N3220526F0025). The work is required to modernize MSC's IBS suite by transitioning away from end-of-life technologies. The resultant modification total period of performance will be one seven-month base period, with one one-year option period and one eight-month final period. The work will be performed worldwide and is anticipated to commence on Sept. 30, 2026, and conclude by Dec. 31, 2028. The total value of this modification is $19,989,459 with fiscal 2026 working capital funds (Navy) obligated in the amount of $6,236,478. MSC, Norfolk, Virginia, is the contracting activity."
 no award wording,2026-10-01,4616977,32,*Small business
 no award wording,2026-10-02,4618190,13,*Small business
@@ -3223,19 +3209,19 @@ no award wording,2026-10-08,4622898,9,"Sylvan Forest Products Inc.,* Portland, O
 no award wording,2026-10-08,4622898,11,"CORRECTION: The contract announced on Oct. 1, 2026, to Crowley Government Services Inc., Jacksonville, Florida (SPE605-26-D-8600), for $35,938,441 was announced with an incorrect contract number. The correct contract number is (SPE605-27-D-8600). The contracting activity is Defense Logistics Agency Energy, Fort Belvoir, Virginia."
 no award wording,2026-10-08,4622898,18,* Small Business
 no award wording,2026-10-09,4623681,6,* Small Business
-no award wording,2026-10-13,4624853,14,* Small Business
+no award wording,2026-10-13,4624853,16,* Small Business
 no award wording,2026-10-14,4625668,9,"CORRECTION: The $33,141,075 modification announced on Oct. 13, 2026, to L3Harris Technologies Inc., Colorado Springs, Colorado, for the Unified Messaging System effort was not released."
 no award wording,2026-10-14,4625668,10,* Small Business
 no award wording,2026-10-15,4626623,5,* Small Business
-no award wording,2026-10-16,4627497,10,"CORRECTION: The contract announced on Sept. 15, 2026, for Kandor Manufacturing Inc.,** Arecibo, Puerto Rico (SPE1C1‐23‐D‐0008 P00030), for $57,004,800 was announced with an incorrect award date. The correct award date is Oct. 8, 2026. The contracting activity is Defense Logistics Agency Troop Support, Philadelphia, Pennsylvania."
-no award wording,2026-10-16,4627497,11,* Small Business **Woman-owned small business in historically underutilized business zone
+no award wording,2026-10-16,4627497,11,"CORRECTION: The contract announced on Sept. 15, 2026, for Kandor Manufacturing Inc.,** Arecibo, Puerto Rico (SPE1C1‐23‐D‐0008 P00030), for $57,004,800 was announced with an incorrect award date. The correct award date is Oct. 8, 2026. The contracting activity is Defense Logistics Agency Troop Support, Philadelphia, Pennsylvania."
+no award wording,2026-10-16,4627497,12,* Small Business **Woman-owned small business in historically underutilized business zone
 no award wording,2026-10-23,4632813,12,* Small Business
 no award wording,2026-10-27,4634810,5,"CORRECTION: The $99,000,000 firm-fixed-price, indefinite-delivery/indefinite-quantity contract announced on Oct. 14, 2026, to Shift5 Inc.,* Arlington, Virginia, for commercial offerings, was announced with the incorrect contract number. The correct contract number is (W9128Z-27-D-A001)."
-no award wording,2026-10-27,4634810,13,* Small Business
+no award wording,2026-10-27,4634810,14,* Small Business
 no award wording,2026-10-29,4637206,4,"CORRECTION: The contract announced on Oct. 23, 2026, for Vitol Aviation Co., Houston, Texas (SPE602-27-D-0456), for $230,101,364 was announced with an incorrect award date. The correct award date is Oct. 26, 2026. The contracting activity is Defense Logistics Agency Energy, Fort Belvoir, Virginia."
 no award wording,2026-10-29,4637206,5,"CORRECTION: The contract announced on Oct. 20, 2026, for Maness Veteran Medical LLC,*** Piney Flats, Tennessee (SPE2DH-27-D-0003), for $41,000,000 was announced with an incorrect award date. The correct award date is Oct. 27, 2026. The contracting activity is Defense Logistics Agency Troop Support, Philadelphia, Pennsylvania."
 no award wording,2026-10-29,4637206,18,*Small Business **Women-owned small business ***Service-disabled veteran-owned small business
-no award wording,2026-10-30,4638054,21,*Small Business
+no award wording,2026-10-30,4638054,22,*Small Business
 no award wording,2026-11-02,4639373,9,*Small business
 no award wording,2026-11-03,4640667,10,*Small business
 no award wording,2026-11-04,4641708,12,*Small business
@@ -3259,21 +3245,21 @@ no award wording,2026-11-25,4660152,10,*Small business
 no award wording,2026-11-27,4660578,6,Defense Logistics Agency
 no award wording,2026-11-27,4660578,10,*Small business
 no award wording,2026-11-30,4661220,17,*Small business
-no award wording,2026-12-01,4662062,12,*Small business **Service-disabled veteran-owned small business
+no award wording,2026-12-01,4662062,13,*Small business **Service-disabled veteran-owned small business
 no award wording,2026-12-02,4662936,10,*Small business
 no award wording,2026-12-03,4668394,11,*Small business
 no award wording,2026-12-04,4669283,9,*Small business
-no award wording,2026-12-07,4670356,18,*Small business
-no award wording,2026-12-09,4672452,13,*Small business
+no award wording,2026-12-07,4670356,19,*Small business
+no award wording,2026-12-09,4672452,14,*Small business
 no award wording,2026-12-10,4673099,20,*Small business
-no award wording,2026-12-11,4674143,23,"CORRECTION: The contract announced on Dec. 7, 2026, to Gosiger Holdings Inc., Dayton, Ohio (SPE4A8-27-C-0002), for $18,933,353 was announced with an incorrect award date. The correct award date is Dec. 8, 2026. The contracting activity is Defense Logistics Agency Weapons Support, Richmond, Virginia."
-no award wording,2026-12-11,4674143,24,*Small business
+no award wording,2026-12-11,4674143,27,"CORRECTION: The contract announced on Dec. 7, 2026, to Gosiger Holdings Inc., Dayton, Ohio (SPE4A8-27-C-0002), for $18,933,353 was announced with an incorrect award date. The correct award date is Dec. 8, 2026. The contracting activity is Defense Logistics Agency Weapons Support, Richmond, Virginia."
+no award wording,2026-12-11,4674143,28,*Small business
 no award wording,2026-12-14,4677487,11,*Small business
 no award wording,2026-12-15,4678308,17,*Small business **Women-owned small business in historically underutilized business zone
 no award wording,2026-12-16,4679649,10,*Small business
 no award wording,2026-12-17,4680880,7,"Oshkosh Defense, Oshkosh, Wisconsin (SPE7LX-27-D-0007); Ace Electronics Defense Systems LLC,* Aberdeen Proving Ground, Maryland (SPE7LX-27-D-0008); Ruta Supplies Inc.,* Dover, New Jersey (SPE7LX-27-D-0009); SupplyCore Inc.,* Rockford, Illinois (SPE7LX-27-D-0010) and AM General LLC, South Bend, Indiana (SPE7LX-27-D-0011) are sharing an estimated $96,799,563 firm-fixed-price, indefinite-delivery/indefinite-quantity contract under solicitation (SPE7LX-25-R-0021) for joint light tactical vehicle parts. This was a competitive acquisition with six responses received. These are two-year base contracts with three one-year option periods. The ordering period end date is Jan. 3, 2029. Using military services are Army, Navy and Marine Corps. Type of appropriation is fiscal 2027 through 2029 defense working capital funds. The contracting activity is Defense Logistics Agency Weapons Support, Columbus, Ohio."
 no award wording,2026-12-17,4680880,19,*Small business **Women-owned small business in historically underutilized business zone ***Mandatory Source
 no award wording,2026-12-18,4681998,33,*Small business **Women-owned small business in historically underutilized business zone ***Mandatory Source
-no award wording,2026-12-21,4683322,23,"CORRECTION: The contract announced on Dec. 17, 2026, for Peckham Vocational Industries Inc.,** Lansing, Michigan (SPE1C1-27-D-N005), for $35,589,015 was announced with an incorrect contract number. The correct contract number is SPE1C1-27-D-N006. The contracting activity is Defense Logistics Agency Troop Support, Philadelphia, Pennsylvania."
-no award wording,2026-12-21,4683322,24,*Small business **Mandatory Source
+no award wording,2026-12-21,4683322,26,"CORRECTION: The contract announced on Dec. 17, 2026, for Peckham Vocational Industries Inc.,** Lansing, Michigan (SPE1C1-27-D-N005), for $35,589,015 was announced with an incorrect contract number. The correct contract number is SPE1C1-27-D-N006. The contracting activity is Defense Logistics Agency Troop Support, Philadelphia, Pennsylvania."
+no award wording,2026-12-21,4683322,27,*Small business **Mandatory Source
 no award wording,2026-12-23,4685694,16,*Small business

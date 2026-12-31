@@ -14,7 +14,10 @@ HINTS = re.compile(
 
 def normalize(name):
     """Lower case, no punctuation, no trailing Inc/Corp/etc."""
-    words = re.sub(r"[^a-z0-9&/ ]", "", name.lower().replace("-", " ")).split()
+    name = name.lower().replace("-", " ").replace("&", " and ")
+    words = re.sub(r"[^a-z0-9/ ]", "", name).split()
+    if words and words[0] == "the":
+        words = words[1:]
     while words and words[-1] in END_WORDS:
         words.pop()
     return " ".join(words)
@@ -22,18 +25,19 @@ def normalize(name):
 
 def load_mapping(path="config/subsidiaries.csv"):
     m = pd.read_csv(path, dtype=str, keep_default_na=False)
-    m["key"] = m["name"].map(normalize)
-    return m
+    mapping = {}
+    for row in m.to_dict("records"):
+        mapping.setdefault(normalize(row["name"]), []).append(row)
+    return mapping
 
 
 def lookup(mapping, name, day):
     """Return the ticker owning this name on that date, or None. Dates are inclusive."""
-    hits = mapping[(mapping.key == normalize(name))
-                   & ((mapping.start == "") | (mapping.start <= day))
-                   & ((mapping.end == "") | (day <= mapping.end))]
+    hits = [m for m in mapping.get(normalize(name), [])
+            if (not m["start"] or m["start"] <= day) and (not m["end"] or day <= m["end"])]
     if len(hits) > 1:
         raise ValueError(f"{name} on {day} matches several mapping rows")
-    return hits.iloc[0].ticker if len(hits) else None
+    return hits[0]["ticker"] if hits else None
 
 
 def is_stale(periods, ticker, day):

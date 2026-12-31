@@ -1,30 +1,77 @@
 """Turn saved announcement pages into one CSV row per award paragraph."""
 import csv
 import gzip
+import os
 import re
+from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 
 from bs4 import BeautifulSoup
 
 AWARD = re.compile(
     r"\b(?:is|are|was|were|has|have|will|being)\b[\w\s,]{0,40}?\bawarded\b"
-    r"|\bawarded\b|\bwill (?:each )?(?:share|compete)\b|\b(?:has|have) been added\b|\b(?:is|are|was|were) (?:being )?issued\b", re.I)
-MONEY = re.compile(r"\$\s?(\d[\d,]*(?:\.\d+)?)(?:\s*(million|billion))?", re.I)
+    r"|\bawarded\b|\bwas award an?\b|\bis the successful offeror\b|\bwill (?:each )?(?:share|compete)\b|\b(?:has|have) been added\b|\b(?:is|are|was|were) (?:being )?issued\b", re.I)
+# A stray space around the first comma is accepted ("$7, 099,974"); "$12,523,37" is not a number.
+NUMBER = r"\$\s?(\d{1,3}\s?,\s?\d{3}(?:,\d{3})*(?:\.\d+)?|\d+(?:\.\d+)?)(?!,?\d)"
+MONEY = re.compile(NUMBER + r"(?:\s*(million|billion))?", re.I)
+MODIFICATION = re.compile(r"\bmodifications?\b|\bbeing modified\b|\bceiling increase\b", re.I)
+CEILING = re.compile(r"indefinite.delivery|ceiling|\bmaximum\b|umbrella|not.to.exceed", re.I)
+MIN_PLAUSIBLE = 1_000_000  # announcements start at millions, so smaller amounts are typos
+# "The value of this contract modification is $500,615,405"
+STATED = re.compile(
+    r"\b(?:value|amount) of (?:this|the) (?:contract |delivery |task )?"
+    r"(?:modification|action|order|award|contract action) is " + MONEY.pattern, re.I)
 SUFFIX = re.compile(
     r"^(?:inc|llc|l\.l\.c|corp|corporation|co|company|lp|l\.p|llp|ltd|limited|incorporated|pc|plc|jv)\.?\*?$",
     re.I)
 NOTICE = re.compile(r"^\W*(correction|update|editor|note|clarification)\w*\b", re.I)
 SENTENCE_END = re.compile(r"(?<!\bInc)(?<!\bCorp)(?<!\bCo)(?<!\bNo)(?<!U\.S)\.\s+[A-Z]")
 FIELDS = ["date", "article_id", "para", "agency", "company", "place", "n_companies", "value", "own_values",
-          "is_modification", "is_shared", "is_notice", "text"]
+          "is_modification", "is_ceiling", "is_shared", "is_notice", "text"]
+
+
+def clean(text):
+    return re.sub(r"\s+", " ", text).strip()
+
+
+def starts_award(line):
+    m = AWARD.search(line)
+    return bool(m and "," in line[:m.start()] and MONEY.search(line) and not line[0].islower())
+
+
+def split_lines(lines):
+    """Split a block holding several awards. Loose lines join a neighbour, so no text is lost."""
+    lines = [t for t in map(clean, lines) if t]
+    if sum(map(starts_award, lines)) < 2:
+        headings = [t for t in lines if is_heading(t)]
+        rest = [t for t in lines if not is_heading(t)]
+        return headings + ([" ".join(rest)] if rest else [])
+    out, pending = [], ""
+    for line in lines:
+        if is_heading(line):
+            out.append(line)
+        elif line.endswith((";", ",", "; and")):
+            pending = f"{pending} {line}".strip()
+        elif starts_award(line) or pending or not out or is_heading(out[-1]):
+            out.append(f"{pending} {line}".strip())
+            pending = ""
+        else:
+            out[-1] += " " + line
+    return out + ([pending] if pending else [])
 
 
 def paragraphs(page):
     body = BeautifulSoup(page, "lxml").select_one("div.body")
     if body is None:
         return []
-    texts = (re.sub(r"\s+", " ", p.get_text(" ")).strip() for p in body.find_all("p"))
-    return [t for t in texts if t]
+    for br in body.find_all("br"):
+        br.replace_with("\x00")
+    blocks = [p.get_text(" ") for p in body.find_all("p")]
+    if sum(map(len, blocks)) < 0.5 * len(body.get_text(" ")):
+        for tag in body.find_all(["p", "div"]):
+            tag.append("\x00")
+        blocks = [body.get_text(" ")]
+    return [t for block in blocks for t in split_lines(block.split("\x00"))]
 
 
 def is_heading(text):
@@ -47,20 +94,30 @@ def split_name(chunk):
     return ", ".join(parts[:n]).strip(" *"), ", ".join(p for p in parts[n:] if p)
 
 
-def parse_value(after_verb):
-    """First dollar amount in the award sentence. None if missing or a running total."""
+def amount(match):
+    scale = {"million": 1e6, "billion": 1e9}.get((match[2] or "").lower(), 1)
+    value = round(float(re.sub(r"[,\s]", "", match[1])) * scale)
+    return value if value == 0 or value >= MIN_PLAUSIBLE else None
+
+
+def parse_value(after_verb, is_modification=False):
+    """Dollar value of this action. None if it is missing or only a running total is given."""
     sentence = first_sentence(after_verb)
     m = MONEY.search(sentence)
-    if not m or re.search(r"cumulative|total (?:contract )?value|from\s*$", sentence[:m.start()], re.I):
-        return None
-    scale = {"million": 1e6, "billion": 1e9}.get((m[2] or "").lower(), 1)
-    return round(float(m[1].replace(",", "")) * scale)
+    if m:
+        before = sentence[:m.start()]
+        total = re.search(r"cumulative|total (?:contract )?value|\bfrom\s*$", before, re.I)
+        new_total = re.search(r"with a total value of\s*$", before, re.I) and not is_modification
+        if not total or new_total:
+            return amount(m)
+    stated = STATED.search(after_verb)
+    return amount(MONEY.search(stated[0])) if stated else None
 
 
 def own_value(chunk):
     """Amount given for one awardee inside its brackets, else ''."""
-    m = re.search(r"\([^)]*\$\s?(\d[\d,]*)[^)]*\)", chunk)
-    return m[1].replace(",", "") if m else ""
+    m = re.search(r"\([^)]*" + NUMBER + r"[^)]*\)", chunk)
+    return re.sub(r"[,\s]", "", m[1]) if m else ""
 
 
 def parse_award(text):
@@ -75,13 +132,15 @@ def parse_award(text):
     if not names:
         return None
     after = text[m.end():]
+    is_modification = bool(MODIFICATION.search(first_sentence(after)))
     return {
         "company": " | ".join(n[0] for n in names),
         "place": " | ".join(n[1] for n in names),
         "n_companies": len(names),
-        "value": parse_value(after),
+        "value": parse_value(after, is_modification),
         "own_values": " | ".join(own_value(c) for c in chunks),
-        "is_modification": bool(re.search(r"\bmodif", first_sentence(after), re.I)),
+        "is_modification": is_modification,
+        "is_ceiling": bool(CEILING.search(first_sentence(after))),
         "is_shared": len(names) > 1 or bool(re.search(r"joint venture", text, re.I)),
         "is_notice": notice,
         "text": text,
@@ -103,15 +162,21 @@ def parse_page(page):
     return rows, rejected
 
 
+def read_page(article_id):
+    path = Path("data/raw") / f"{article_id}.html.gz"
+    return parse_page(gzip.decompress(path.read_bytes())) if path.exists() else None
+
+
 def main():
     index = list(csv.DictReader(open("data/index.csv")))
     rows, rejected, no_page = [], [], []
-    for item in index:
-        path = Path("data/raw") / f"{item['article_id']}.html.gz"
-        if not path.exists():
+    with ProcessPoolExecutor(max_workers=max(1, (os.cpu_count() or 2) // 2)) as pool:
+        pages = list(pool.map(read_page, [i["article_id"] for i in index], chunksize=50))
+    for item, page in zip(index, pages):
+        if page is None:
             no_page.append(("not downloaded", item["date"], item["article_id"], "", ""))
             continue
-        found, bad = parse_page(gzip.decompress(path.read_bytes()))
+        found, bad = page
         key = {"date": item["date"], "article_id": item["article_id"]}
         rows += [{**key, **r} for r in found]
         rejected += [("no award wording", item["date"], item["article_id"], i, t) for i, t in bad]

@@ -1,4 +1,4 @@
-from contract_surprise.parse import parse_award, parse_page, split_name
+from contract_surprise.parse import paragraphs, parse_award, parse_page, split_name
 
 
 def test_simple_award():
@@ -58,3 +58,62 @@ def test_will_share():
     r = parse_award("A JV,* Marion, Illinois (W1); B Firm P.A.,* Greenwood, Mississippi (W2), will "
                     "share in a $49,000,000 contract.")
     assert r["company"] == "A JV | B Firm P.A." and r["value"] == 49_000_000
+
+
+A = "Acme LLC, Reston, Virginia, is awarded a $9,000,000 contract. Work ends in 2020."
+B = "Bolt Inc., Dallas, Texas, was awarded an $8,000,000 contract. Work ends in 2021."
+
+
+def test_awards_merged_in_one_paragraph_are_split():
+    page = f"<div class='body'><p>{A}<br/>Navy is the contracting activity.<br/><br/>{B}</p></div>"
+    assert paragraphs(page) == [A + " Navy is the contracting activity.", B]
+
+
+def test_line_break_inside_one_award_does_not_split_it():
+    page = "<div class='body'><p>Acme LLC, Reston,<br/>Virginia, is awarded a $9,000,000 contract.</p></div>"
+    assert paragraphs(page) == ["Acme LLC, Reston, Virginia, is awarded a $9,000,000 contract."]
+
+
+def test_pages_without_p_tags():
+    for page in (f"<div class='body'>NAVY<br/><br/>{A}<br/><br/>ARMY<br/>{B}</div>",
+                 f"<div class='body'><div>NAVY</div><div>{A}</div><div>ARMY</div><div>{B}</div></div>"):
+        rows, rejected = parse_page(page)
+        assert [(r["agency"], r["company"]) for r in rows] == [("NAVY", "Acme LLC"), ("ARMY", "Bolt Inc.")]
+        assert not rejected
+
+
+def test_value_stated_in_next_sentence():
+    r = parse_award("Raytheon Co., Woburn, Massachusetts, is being awarded a modification to contract "
+                    "HQ0147. The value of this contract modification is $500,615,405, which increases "
+                    "the total ceiling value from $461,492,695 to $962,108,100.")
+    assert r["value"] == 500615405 and r["is_modification"]
+
+
+def test_total_including_options_stays_blank():
+    r = parse_award("Raytheon Co., Tewksbury, Massachusetts, is awarded a contract for radar. The total "
+                    "cumulative value of this contract, including options, is $42,998,434.")
+    assert r["value"] is None
+
+
+def test_typos_in_amounts():
+    def value(amount):
+        return parse_award(f"Acme LLC, Reston, Virginia, is awarded a {amount} contract.")["value"]
+    assert value("$7, 099,974") == 7099974
+    assert value("$15 ,651,710") == 15651710
+    assert value("$4.3 billion") == 4_300_000_000
+    assert value("$12,523,37") is None
+    assert value("$15,510.980") is None
+    assert value("$0") == 0
+
+
+def test_ceiling_flag():
+    assert parse_award("Acme LLC, Reston, Virginia, has been awarded a $62,000,000,000 ten-year, "
+                       "indefinite-delivery/indefinite-quantity contract.")["is_ceiling"]
+
+
+def test_modification_flag_from_hand_check():
+    order = parse_award("Northrop Grumman Corp., Melbourne, Florida, is being awarded $8,891,877 for delivery "
+                        "order 0047 to develop mounting hardware and modify software for the aircraft.")
+    increase = parse_award("Raytheon Missiles & Defense, Tucson, Arizona, has been awarded a $75,000,000 "
+                           "ceiling increase to previously awarded contract FA8672-19-D-0001.")
+    assert not order["is_modification"] and increase["is_modification"]

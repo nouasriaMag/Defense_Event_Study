@@ -1,17 +1,462 @@
 name,ticker,start,end,note
+AeroVironment Inc.,AVAV,,,
+Alion - IPS Corp.,NONE,,2021-08-18,independent
+Alion - IPS Corp.,HII,2021-08-19,,bought by HII 2021-08-19
+Alion Science and Technology Corp.,NONE,,2021-08-18,independent
+Alion Science and Technology Corp.,HII,2021-08-19,,bought by HII 2021-08-19
+Alliant Tech System Inc.,NONE,,2018-06-05,independent
+Alliant Tech System Inc.,NOC,2018-06-06,,bought by Northrop Grumman 2018-06-06
+Alliant Tech Systems Operations LLC,NONE,,2018-06-05,independent
+Alliant Tech Systems Operations LLC,NOC,2018-06-06,,bought by Northrop Grumman 2018-06-06
+Alliant Techsystems Inc.,NONE,,2018-06-05,independent
+Alliant Techsystems Inc.,NOC,2018-06-06,,bought by Northrop Grumman 2018-06-06
+Alliant Techsystems Operations LLC,NONE,,2018-06-05,independent
+Alliant Techsystems Operations LLC,NOC,2018-06-06,,bought by Northrop Grumman 2018-06-06
+Alliant Techsystems Operations LLC - ATK Tactical Propulsion and Control,NONE,,2018-06-05,independent
+Alliant Techsystems Operations LLC - ATK Tactical Propulsion and Control,NOC,2018-06-06,,bought by Northrop Grumman 2018-06-06
+Alliant Techsystsems Operations LLC,NONE,,2018-06-05,independent
+Alliant Techsystsems Operations LLC,NOC,2018-06-06,,bought by Northrop Grumman 2018-06-06
+Arcturus UAV,NONE,,2021-02-18,before AeroVironment bought it; date not verified
+Bath Iron Works,GD,,,
+Blue Halo LLC,NONE,,2025-04-30,independent
+Blue Halo LLC,AVAV,2025-05-01,,bought by AeroVironment 2025-05-01
+BlueHalo LLC,NONE,,2025-04-30,independent
+BlueHalo LLC,AVAV,2025-05-01,,bought by AeroVironment 2025-05-01
+BlueHalo Labs LLC.,NONE,,2025-04-30,independent
+BlueHalo Labs LLC.,AVAV,2025-05-01,,bought by AeroVironment 2025-05-01
+Boeing Sikorsky Aircraft Support LLC,NONE,,,"joint venture of two companies, not assigned"
+Collins Aerospace,RTX,,,
+Collins Aerospace Government Systems,RTX,,,
+Collins Elbit Vision Systems LLC,NONE,,,"joint venture of two companies, not assigned"
+Collins Engine Nozzles Inc.,RTX,,,
+Computer Sciences Raytheon,NONE,,,"joint venture of two companies, not assigned"
+CSRA LLC,NONE,,2018-04-02,independent
+CSRA LLC,GD,2018-04-03,,bought by General Dynamics; sources say April 2 or 3
+CSRA LLC Washington,NONE,,2018-04-02,independent
+CSRA LLC Washington,GD,2018-04-03,,bought by General Dynamics; sources say April 2 or 3
+Electric Boat Corp.,GD,,,
+General Dynamic Electric Boat,GD,,,
+General Dynamics,GD,,,
+General Dynamics Advanced Information System,GD,,,
+General Dynamics Advanced Information Systems,GD,,,
+General Dynamics Applied Physical Sciences Corp.,GD,,,
+General Dynamics Bath Iron Works,GD,,,
+General Dynamics C4 System Inc.,GD,,,
+General Dynamics C4 Systems,GD,,,
+General Dynamics C4S,GD,,,
+General Dynamics Electric Boat Corp.,GD,,,
+General Dynamics Electric Boat Corp. Groton,GD,,,
+General Dynamics European Land Systems-Bridge Systems,GD,,,
+General Dynamics Global Force LLC,GD,,,
+General Dynamics Information Technology Inc.,GD,,,
+General Dynamics Information Technology Inc. Fairfax,GD,,,
+General Dynamics Land System Inc.,GD,,,
+General Dynamics Land Systems,GD,,,
+General Dynamics Land Systems Customer Service and Support,GD,,,
+General Dynamics Land Systems - Force Protection Inc.,GD,,,
+General Dynamics Lands System,GD,,,
+General Dynamics Lands Systems Inc.,GD,,,
+General Dynamics Mission System Inc.,GD,,,
+General Dynamics Mission Systems,GD,,,
+General Dynamics Mission Systems Maritime and Strategic Systems,GD,,,
+General Dynamics Mission Systems Scottsdale,GD,,,
+General Dynamics Missions Systems Inc.,GD,,,
+General Dynamics NASSCO,GD,,,
+General Dynamics NASSCO-Bremerton,GD,,,
+General Dynamics NASSCO-Mayport,GD,,,
+General Dynamics NASSCO-Norfolk,GD,,,
+General Dynamics NASSCO – San Diego,GD,,,
+General Dynamics NASSCO–Norfolk,GD,,,
+General Dynamics National Steel and Shipbuilding Co.,GD,,,
+General Dynamics National Steel and Shipbuilding Co.-Bremerton,GD,,,
+General Dynamics National Steel and Shipbuilding Co.-Norfolk,GD,,,
+General Dynamics National Steel and Shipbuilding Co.  - Norfolk Ship Repair,GD,,,
+General Dynamics National Steel and Shipbuilding Co. San Diego,GD,,,
+General Dynamics Norfolk,GD,,,
+General Dynamics Once Source LLC,GD,,,
+General Dynamics One Source LLC,GD,,,
+General Dynamics Ordinance and Tactical Systems,GD,,,
+General Dynamics Ordinance Tactical Systems,GD,,,
+General Dynamics Ordnance and Tactical Systems,GD,,,
+General Dynamics Ordnance and Tactical Systems Aerospace,GD,,,
+General Dynamics Ordnance and Tactical Systems Canada Inc.,GD,,,
+General Dynamics Ordnance and Tactical Systems Defense Research Institute Inc.,GD,,,
+General Dynamics Ordnance and Tactical Systems-Munition,GD,,,
+General Dynamics Ordnance Tactical Systems,GD,,,
+General Dynamics-OTS Inc.,GD,,,
+General Dynamics Wilkes Barre,GD,,,
+General Dynamics/Electric Boat,GD,,,
+Goodrich Corp.,RTX,,,
+Goodrich Corp. – Collins Aerospace,RTX,,,
+Goodrich Corp. Engineering Polymer Products,RTX,,,
+Goodrich Corp. - IRS Systems,RTX,,,
+Goodrich Corps.,RTX,,,
+Gulfstream Aerospace Corp.,GD,,,
+Hamilton Sundstrand Corp.,RTX,,,
+Hamilton Sundstrand Corp. doing business as Collins Aerospace,RTX,,,
+Hamilton Sundstrand Customer Support Center Maastricht B.V.,RTX,,,
+Hamilton Sundstrand Space Systems International Inc.,RTX,,,
+Huntington Ingalls Inc.,HII,,,
+Huntington Ingalls Inc. - Ingalls Shipbuilding,HII,,,
+Huntington Ingalls Inc. Newport News,HII,,,
+Huntington Ingalls Inc. – Newport News Shipbuilding,HII,,,
+Huntington Ingalls Industries,HII,,,
+Huntington Ingalls Industries Fleet Support Group LLC,HII,,,
+Huntington-Ingalls Industries - Ingalls Shipbuilding,HII,,,
+Huntington Ingalls Industries Mission Technologies Corp.,HII,,,
+Huntington Ingalls Industries Newport News,HII,,,
+Huntington-Ingalls Industries - Newport News Shipbuilding,HII,,,
+Huntington Ingalls Industries’ Newport News Shipbuilding division,HII,,,
+Huntington Ingalls Industries San Diego Shipyard Inc.,HII,,,
+Huntington Ingalls Industries Unmanned Systems,HII,,,
+Huntington Ingalls Industry,HII,,,
+Huntington Ingalls/Newport News Shipbuilding,HII,,,
+Kratos Defense & Rocket Support Services Inc.,KTOS,,,
+Kratos-Digital Fusion Solutions Inc.,KTOS,,,
+Kratos Federal Solutions Group,KTOS,,,
+Kratos-MSI,KTOS,,,
+Kratos RT Logic,KTOS,,,
+Kratos S1 Inc.,KTOS,,,
+Kratos Southern Research Engineering Division,KTOS,,,
+Kratos Space and Missile Defense Systems Inc .,KTOS,,,
+Kratos SRE Inc.,KTOS,,,
+Kratos Technology & Training Solutions Inc.,KTOS,,,
+Kratos Unmanned Aerial System Inc.,KTOS,,,
+Kratos Unmanned Aerial Systems Inc.,KTOS,,,
+Kratos Unmanned Systems Division,KTOS,,,
 Lockheed Martin Corp.,LMT,,,
+Lockheed Martin Aculight Corp.,LMT,,,
+Lockheed Martin Aculight Corporation Systems,LMT,,,
+Lockheed Martin Advanced Technology Laboratories,LMT,,,
+Lockheed Martin Aeronautics Co.,LMT,,,
+Lockheed Martin Aeronautics Co. - Lockheed Martin Corp.,LMT,,,
+Lockheed Martin Aerospace,LMT,,,
+Lockheed Martin and Fire Control,LMT,,,
+Lockheed Martin and Missiles and Fire Control,LMT,,,
+Lockheed Martin Canada,LMT,,,
+Lockheed Martin Coherent Technologies,LMT,,,
+Lockheed Martin Corp. a Lockheed Martin Aeronautics Co.,LMT,,,
+Lockheed Martin Corp. Aeronautics Co.,LMT,,,
+Lockheed Martin Corp. and Lockheed Martin Aeronautics Co.,LMT,,,
+Lockheed Martin Corp. Fort Worth,LMT,,,
+Lockheed Martin Corp. Gaithersburg,LMT,,,
+Lockheed Martin Corp. Information Systems and Global Solutions,LMT,,,
+Lockheed Martin Corp. - Lockheed Martin Aeronautics Co.,LMT,,,
+Lockheed Martin Corp. - Lockheed Martin Space Systems Co.,LMT,,,
+Lockheed Martin Corp. Missile and Fire Control,LMT,,,
+Lockheed Martin Corp. Missiles and Fire Control,LMT,,,
+Lockheed Martin Corp. Mission Systems and Training,LMT,,,
+Lockheed Martin Corp. MS2 Radar Systems,LMT,,,
+Lockheed Martin Corp. Orlando,LMT,,,
+Lockheed Martin Corp. Rotary & Mission Services,LMT,,,
+Lockheed Martin Corp. Rotary and Mission Systems,LMT,,,
+Lockheed Martin Corp. Rotary & Mission Systems Div.,LMT,,,
+Lockheed Martin Corp. Rotary and Missions Systems,LMT,,,
+Lockheed Martin Corp. Rotary & Systems IWSS,LMT,,,
+Lockheed Martin Corp. Rotary Mission System,LMT,,,
+Lockheed Martin Corp. - Space Systems Co.,LMT,,,
+Lockheed Martin Corporation Missile and Fire Control,LMT,,,
+Lockheed Martin Corporation Missiles and Fire Control,LMT,,,
+Lockheed Martin Corporation Rotary and Mission Systems,LMT,,,
+Lockheed Martin Corporation - Space Systems Company,LMT,,,
+Lockheed Martin Global Inc.,LMT,,,
+Lockheed Martin Global Missiles and Fire Control,LMT,,,
+Lockheed Martin Gyrocam Systems LLC,LMT,,,
+Lockheed Martin Information Systems & Global Services,LMT,,,
+Lockheed Martin Information Systems & Global Solutions,LMT,,,
+Lockheed Martin Integrated Systems Inc.,LMT,,,
+Lockheed Martin Logistic Services Inc.,LMT,,,
+Lockheed Martin MFC,LMT,,,
+Lockheed Martin Missile and Fire Control,LMT,,,
+Lockheed Martin Missile Fire Control,LMT,,,
+Lockheed Martin Missile Fire Controls,LMT,,,
+Lockheed Martin Missiles and Fire Control,LMT,,,
+Lockheed Martin Missiles and Fire Control Global Logistics Support Services,LMT,,,
+Lockheed Martin Missiles Fire Control,LMT,,,
+Lockheed Martin Mission System and Training,LMT,,,
+Lockheed Martin Mission Systems & Sensors,LMT,,,
+Lockheed Martin Mission Systems and Training,LMT,,,
+Lockheed Martin Mission Systems Sensors,LMT,,,
+Lockheed Martin Missions Systems and Training,LMT,,,
+Lockheed Martin MS2,LMT,,,
+Lockheed Martin MST,LMT,,,
+Lockheed Martin Overseas LLC,LMT,,,
+Lockheed Martin Procerus Technologies,LMT,,,
+Lockheed Martin RMS,LMT,,,
 Lockheed Martin Rotary and Mission Systems,LMT,,,
+Lockheed Martin Rotary and Mission Systems Division,LMT,,,
+Lockheed Martin Rotary and Mission Systems Moorestown,LMT,,,
+Lockheed Martin Rotary and Missions System,LMT,,,
+Lockheed Martin Rotary and Missions Systems,LMT,,,
+Lockheed Martin Rotary and Missions Systems Owego,LMT,,,
+Lockheed Martin Rotary Mission Systems,LMT,,,
+Lockheed Martin Rotary Missions Systems,LMT,,,
+Lockheed Martin Services Inc.,LMT,,,
+Lockheed Martin Sippican Inc.,LMT,,,
 Lockheed Martin Space,LMT,,,
+Lockheed Martin Space Mission Systems,LMT,,,
+Lockheed Martin Space of Littleton,LMT,,,
+Lockheed Martin Space of Titusville,LMT,,,
+Lockheed Martin Space System Co.,LMT,,,
+Lockheed Martin Space Systems Co.,LMT,,,
+Lockheed Martin Systems-Lockheed Martin Aeronautics Corp.,LMT,,,
+Lockheed Missile and Fire Control,LMT,,,
+Madison Research Corp.-Kratos,KTOS,,,
+Metro Machine Corp General Dynamics NASSCO,GD,,,
+MODIFICATION: Lockheed Martin Missiles and Fire Control,LMT,,,
+Northop Grumman,NOC,,,
+Northrop Grumann Mission Systems,NOC,,,
+Northrop Grumman,NOC,,,
+Northrop Grumman Aeronautic Systems,NOC,,,
+Northrop Grumman Aeronautics Systems,NOC,,,
+Northrop Grumman Aerospace Systems,NOC,,,
+Northrop Grumman Aerospace Systems of Redondo Beach,NOC,,,
+Northrop Grumman Amherst Systems,NOC,,,
+Northrop Grumman Corp. Aerospace Systems,NOC,,,
+Northrop Grumman Corp. Electronic Systems,NOC,,,
+Northrop Grumman Corp. Marine System,NOC,,,
+Northrop Grumman Corporation Electronic Systems,NOC,,,
+Northrop Grumman Defense Services,NOC,,,
+Northrop Grumman Defense System Sector,NOC,,,
+Northrop Grumman Defense Systems,NOC,,,
+Northrop Grumman Defense Systems Sector,NOC,,,
+Northrop Grumman Electric Systems,NOC,,,
+Northrop Grumman Electronic Systems,NOC,,,
+Northrop Grumman Enterprise Management Services,NOC,,,
+Northrop Grumman Global Mission Readiness & Operations,NOC,,,
+Northrop Grumman Guidance and Electronics Co.,NOC,,,
+"Northrop Grumman Information and Technology, Inc.",NOC,,,
+Northrop Grumman Information Systems,NOC,,,
+Northrop Grumman Information Technology Inc. Defense Group,NOC,,,
+Northrop Grumman Innovation Systems,NOC,,,
+Northrop Grumman Launch Vehicles,NOC,,,
+Northrop Grumman Marine Systems,NOC,,,
+Northrop Grumman Mission Systems,NOC,,,
+Northrop Grumman Services Corp.,NOC,,,
+Northrop Grumman Space & Missile Systems Corp.,NOC,,,
+Northrop Grumman Space & Mission Systems Corp.,NOC,,,
+Northrop Grumman Space Mission Systems Corp.,NOC,,,
+Northrop Grumman Space Systems,NOC,,,
+Northrop Grumman System Corp.,NOC,,,
+Northrop Grumman Systems Corp.,NOC,,,
+Northrop Grumman Systems Corp. acting through Missile Defense and Protective Systems Division,NOC,,,
+Northrop Grumman Systems Corp. Aeronautics Systems,NOC,,,
+Northrop Grumman Systems Corp. Aerospace Systems,NOC,,,
+Northrop Grumman Systems Corp.-Amherst Systems Inc.,NOC,,,
+Northrop Grumman Systems Corp. Information Systems,NOC,,,
+Northrop Grumman Systems Corp. Linthicum Heights,NOC,,,
+Northrop Grumman Systems Corp. - Marine Systems,NOC,,,
+Northrop Grumman Systems Corp. - Marine Systems of Sunnyvale,NOC,,,
+Northrop Grumman Systems Corp. Maritime Systems,NOC,,,
+Northrop Grumman Systems Corp. Melbourne,NOC,,,
+Northrop Grumman Systems Corp. Mission Systems,NOC,,,
+Northrop Grumman Systems Corp. - Northrop Grumman Aerospace Systems,NOC,,,
+Northrop Grumman Systems Corp. - Northrop Grumman Information Systems,NOC,,,
+Northrop Grumman Systems Corp. – Space Systems Division,NOC,,,
+Northrop Grumman Systems Corp. Sperry Marine,NOC,,,
+Northrop Grumman Systems Corporation Defense Systems Sector,NOC,,,
+Northrop Grumman Systems Corporation - Marine Systems,NOC,,,
+Northrop Grumman Systems Corporations Aerospace Systems,NOC,,,
+Northrop Grumman Systems Information Sector,NOC,,,
+Northrop Grumman Technical Services,NOC,,,
+Northrop Grumman Technology Services,NOC,,,
+Northrop Grumman Undersea Systems,NOC,,,
+Northrop Grumman Xetron,NOC,,,
+Northrop Grunman Systems Corp.,NOC,,,
+Northrup Grumman,NOC,,,
+Northrup Grumman Aeronautics Systems,NOC,,,
+Northrup Grumman Aerospace Systems,NOC,,,
+Northrup Grumman Information Technology Inc.,NOC,,,
+Northrup Grumman Innovation Systems,NOC,,,
+Northrup Grumman System Corp.,NOC,,,
+Northrup Grumman Systems Corp.,NOC,,,
+Northrup Grumman Systems Corp. Aerospace Systems,NOC,,,
+Northrup Grumman Systems Corp. - Amherst Systems Inc.,NOC,,,
+Northrup Grumman Technical Services,NOC,,,
+Northup Grumman,NOC,,,
+Orbital Alliant Techsystems Inc.,NONE,,2018-06-05,independent
+Orbital Alliant Techsystems Inc.,NOC,2018-06-06,,bought by Northrop Grumman 2018-06-06
+Orbital Alliant Techsystems Operations LLC,NONE,,2018-06-05,independent
+Orbital Alliant Techsystems Operations LLC,NOC,2018-06-06,,bought by Northrop Grumman 2018-06-06
+Orbital ATK Inc.,NONE,,2018-06-05,independent
+Orbital ATK Inc.,NOC,2018-06-06,,bought by Northrop Grumman 2018-06-06
+Orbital Sciences Corp.,NONE,,2018-06-05,independent
+Orbital Sciences Corp.,NOC,2018-06-06,,bought by Northrop Grumman 2018-06-06
+Orbital Sciences Corp. Chandler,NONE,,2018-06-05,independent
+Orbital Sciences Corp. Chandler,NOC,2018-06-06,,bought by Northrop Grumman 2018-06-06
+OrbitalATK Inc.,NONE,,2018-06-05,independent
+OrbitalATK Inc.,NOC,2018-06-06,,bought by Northrop Grumman 2018-06-06
+Pratt & Whitney,RTX,,,
+Pratt and Whitney Military Aftermarket Services,RTX,,,
+Pratt & Whitney Military Engines,RTX,,,
+Pratt and Whitney - United Technologies Corp.,RTX,,,
+Raytheon Co.,NONE,,2020-04-02,separate company (RTN)
+Raytheon Co.,RTX,2020-04-03,,merged into RTX 2020-04-03
+Raytheon BBN Technologies Corp.,NONE,,2020-04-02,separate company (RTN)
+Raytheon BBN Technologies Corp.,RTX,2020-04-03,,merged into RTX 2020-04-03
+Raytheon Blackbird Technologies Inc.,NONE,,2020-04-02,separate company (RTN)
+Raytheon Blackbird Technologies Inc.,RTX,2020-04-03,,merged into RTX 2020-04-03
+Raytheon Co.-IDS,NONE,,2020-04-02,separate company (RTN)
+Raytheon Co.-IDS,RTX,2020-04-03,,merged into RTX 2020-04-03
+Raytheon Co. - Integrated Defense System,NONE,,2020-04-02,separate company (RTN)
+Raytheon Co. - Integrated Defense System,RTX,2020-04-03,,merged into RTX 2020-04-03
+Raytheon Co. Integrated Defense Systems,NONE,,2020-04-02,separate company (RTN)
+Raytheon Co. Integrated Defense Systems,RTX,2020-04-03,,merged into RTX 2020-04-03
+Raytheon Co. Intelligence,NONE,,2020-04-02,separate company (RTN)
+Raytheon Co. Intelligence,RTX,2020-04-03,,merged into RTX 2020-04-03
+Raytheon Co. Intelligence and Information Systems,NONE,,2020-04-02,separate company (RTN)
+Raytheon Co. Intelligence and Information Systems,RTX,2020-04-03,,merged into RTX 2020-04-03
+Raytheon Co. Missile Systems,NONE,,2020-04-02,separate company (RTN)
+Raytheon Co. Missile Systems,RTX,2020-04-03,,merged into RTX 2020-04-03
+Raytheon Co. - Missile Systems Div.,NONE,,2020-04-02,separate company (RTN)
+Raytheon Co. - Missile Systems Div.,RTX,2020-04-03,,merged into RTX 2020-04-03
+Raytheon Co. Missile Systems Division,NONE,,2020-04-02,separate company (RTN)
+Raytheon Co. Missile Systems Division,RTX,2020-04-03,,merged into RTX 2020-04-03
+Raytheon Co. - Missiles System,NONE,,2020-04-02,separate company (RTN)
+Raytheon Co. - Missiles System,RTX,2020-04-03,,merged into RTX 2020-04-03
+Raytheon Co. – Raytheon Intelligence & Space,NONE,,2020-04-02,separate company (RTN)
+Raytheon Co. – Raytheon Intelligence & Space,RTX,2020-04-03,,merged into RTX 2020-04-03
+Raytheon Co. Raytheon Missile Systems,NONE,,2020-04-02,separate company (RTN)
+Raytheon Co. Raytheon Missile Systems,RTX,2020-04-03,,merged into RTX 2020-04-03
+Raytheon Co. Space and Airborne Systems,NONE,,2020-04-02,separate company (RTN)
+Raytheon Co. Space and Airborne Systems,RTX,2020-04-03,,merged into RTX 2020-04-03
+The Raytheon Co. - Space and Airborne Systems Div.,NONE,,2020-04-02,separate company (RTN)
+The Raytheon Co. - Space and Airborne Systems Div.,RTX,2020-04-03,,merged into RTX 2020-04-03
+Raytheon Company Integrated Defense Systems,NONE,,2020-04-02,separate company (RTN)
+Raytheon Company Integrated Defense Systems,RTX,2020-04-03,,merged into RTX 2020-04-03
+Raytheon Company Missile Systems,NONE,,2020-04-02,separate company (RTN)
+Raytheon Company Missile Systems,RTX,2020-04-03,,merged into RTX 2020-04-03
+Raytheon Company Space and Airborne Systems,NONE,,2020-04-02,separate company (RTN)
+Raytheon Company Space and Airborne Systems,RTX,2020-04-03,,merged into RTX 2020-04-03
+Raytheon Cyber Solutions Inc.,NONE,,2020-04-02,separate company (RTN)
+Raytheon Cyber Solutions Inc.,RTX,2020-04-03,,merged into RTX 2020-04-03
+Raytheon IDS,NONE,,2020-04-02,separate company (RTN)
+Raytheon IDS,RTX,2020-04-03,,merged into RTX 2020-04-03
+Raytheon IIS Group,NONE,,2020-04-02,separate company (RTN)
+Raytheon IIS Group,RTX,2020-04-03,,merged into RTX 2020-04-03
+Raytheon Integrated Air and Missile Defense,NONE,,2020-04-02,separate company (RTN)
+Raytheon Integrated Air and Missile Defense,RTX,2020-04-03,,merged into RTX 2020-04-03
+Raytheon Integrated Air Defense Center,NONE,,2020-04-02,separate company (RTN)
+Raytheon Integrated Air Defense Center,RTX,2020-04-03,,merged into RTX 2020-04-03
+Raytheon Integrated Defense Solutions,NONE,,2020-04-02,separate company (RTN)
+Raytheon Integrated Defense Solutions,RTX,2020-04-03,,merged into RTX 2020-04-03
+Raytheon Integrated Defense System,NONE,,2020-04-02,separate company (RTN)
+Raytheon Integrated Defense System,RTX,2020-04-03,,merged into RTX 2020-04-03
+Raytheon Integrated Defense Systems,NONE,,2020-04-02,separate company (RTN)
+Raytheon Integrated Defense Systems,RTX,2020-04-03,,merged into RTX 2020-04-03
+Raytheon Integrated Defense Systems Advanced Technology Programs,NONE,,2020-04-02,separate company (RTN)
+Raytheon Integrated Defense Systems Advanced Technology Programs,RTX,2020-04-03,,merged into RTX 2020-04-03
+Raytheon Integrated Defense Systems of Woburn,NONE,,2020-04-02,separate company (RTN)
+Raytheon Integrated Defense Systems of Woburn,RTX,2020-04-03,,merged into RTX 2020-04-03
+Raytheon Integrated Systems Co.,NONE,,2020-04-02,separate company (RTN)
+Raytheon Integrated Systems Co.,RTX,2020-04-03,,merged into RTX 2020-04-03
+Raytheon Intelligence,NONE,,2020-04-02,separate company (RTN)
+Raytheon Intelligence,RTX,2020-04-03,,merged into RTX 2020-04-03
+Raytheon Intelligence and Space,NONE,,2020-04-02,separate company (RTN)
+Raytheon Intelligence and Space,RTX,2020-04-03,,merged into RTX 2020-04-03
+Raytheon Land & Air Defense Systems,NONE,,2020-04-02,separate company (RTN)
+Raytheon Land & Air Defense Systems,RTX,2020-04-03,,merged into RTX 2020-04-03
+Raytheon Lockheed Martin Javelin JV,NONE,,,"joint venture of two companies, not assigned"
+Raytheon Missile Co.,NONE,,2020-04-02,separate company (RTN)
+Raytheon Missile Co.,RTX,2020-04-03,,merged into RTX 2020-04-03
+Raytheon Missile and Defense,NONE,,2020-04-02,separate company (RTN)
+Raytheon Missile and Defense,RTX,2020-04-03,,merged into RTX 2020-04-03
+Raytheon Missile Defense,NONE,,2020-04-02,separate company (RTN)
+Raytheon Missile Defense,RTX,2020-04-03,,merged into RTX 2020-04-03
+Raytheon Missile Services,NONE,,2020-04-02,separate company (RTN)
+Raytheon Missile Services,RTX,2020-04-03,,merged into RTX 2020-04-03
+Raytheon Missile System,NONE,,2020-04-02,separate company (RTN)
+Raytheon Missile System,RTX,2020-04-03,,merged into RTX 2020-04-03
+Raytheon Missile Systems,NONE,,2020-04-02,separate company (RTN)
+Raytheon Missile Systems,RTX,2020-04-03,,merged into RTX 2020-04-03
+Raytheon Missiles and Defense,NONE,,2020-04-02,separate company (RTN)
+Raytheon Missiles and Defense,RTX,2020-04-03,,merged into RTX 2020-04-03
+Raytheon Missiles & Defense Naval Surface & Undersea Systems,NONE,,2020-04-02,separate company (RTN)
+Raytheon Missiles & Defense Naval Surface & Undersea Systems,RTX,2020-04-03,,merged into RTX 2020-04-03
+Raytheon Missiles and Defense System,NONE,,2020-04-02,separate company (RTN)
+Raytheon Missiles and Defense System,RTX,2020-04-03,,merged into RTX 2020-04-03
+Raytheon Missiles and Defense Systems,NONE,,2020-04-02,separate company (RTN)
+Raytheon Missiles and Defense Systems,RTX,2020-04-03,,merged into RTX 2020-04-03
+Raytheon Missiles Defense,NONE,,2020-04-02,separate company (RTN)
+Raytheon Missiles Defense,RTX,2020-04-03,,merged into RTX 2020-04-03
+Raytheon Missiles Systems,NONE,,2020-04-02,separate company (RTN)
+Raytheon Missiles Systems,RTX,2020-04-03,,merged into RTX 2020-04-03
+Raytheon RTX,NONE,,2020-04-02,separate company (RTN)
+Raytheon RTX,RTX,2020-04-03,,merged into RTX 2020-04-03
+Raytheon Secure Information Systems,NONE,,2020-04-02,separate company (RTN)
+Raytheon Secure Information Systems,RTX,2020-04-03,,merged into RTX 2020-04-03
+Raytheon Self Protect Systems,NONE,,2020-04-02,separate company (RTN)
+Raytheon Self Protect Systems,RTX,2020-04-03,,merged into RTX 2020-04-03
+Raytheon Solipsys Corp.,NONE,,2020-04-02,separate company (RTN)
+Raytheon Solipsys Corp.,RTX,2020-04-03,,merged into RTX 2020-04-03
+Raytheon South East Asia,NONE,,2020-04-02,separate company (RTN)
+Raytheon South East Asia,RTX,2020-04-03,,merged into RTX 2020-04-03
+Raytheon Southeast Asia Systems Co.,NONE,,2020-04-02,separate company (RTN)
+Raytheon Southeast Asia Systems Co.,RTX,2020-04-03,,merged into RTX 2020-04-03
+Raytheon Southwest Asia System Co.,NONE,,2020-04-02,separate company (RTN)
+Raytheon Southwest Asia System Co.,RTX,2020-04-03,,merged into RTX 2020-04-03
+Raytheon Southwest Asia Systems Co.,NONE,,2020-04-02,separate company (RTN)
+Raytheon Southwest Asia Systems Co.,RTX,2020-04-03,,merged into RTX 2020-04-03
+Raytheon Space and Airborne Systems,NONE,,2020-04-02,separate company (RTN)
+Raytheon Space and Airborne Systems,RTX,2020-04-03,,merged into RTX 2020-04-03
+Raytheon Technical Services Co. LLC,NONE,,2020-04-02,separate company (RTN)
+Raytheon Technical Services Co. LLC,RTX,2020-04-03,,merged into RTX 2020-04-03
+Raytheon Technologies Corp.,NONE,,2020-04-02,separate company (RTN)
+Raytheon Technologies Corp.,RTX,2020-04-03,,merged into RTX 2020-04-03
+Raytheon Technologies Missiles and Defense,NONE,,2020-04-02,separate company (RTN)
+Raytheon Technologies Missiles and Defense,RTX,2020-04-03,,merged into RTX 2020-04-03
+Raytheon Vision System,NONE,,2020-04-02,separate company (RTN)
+Raytheon Vision System,RTX,2020-04-03,,merged into RTX 2020-04-03
+Raytheon/Lockheed Martin Javelin,NONE,,,"joint venture of two companies, not assigned"
+Raytheon/Lockheed Martin Javelin J/V,NONE,,,"joint venture of two companies, not assigned"
+Raytheon/Lockheed Martin Javelin Joint Venture,NONE,,,"joint venture of two companies, not assigned"
+Raytheon/Lockheed Martin Javelin JV,NONE,,,"joint venture of two companies, not assigned"
+Raytheon/Lockheed Martin/Javelin JV,NONE,,,"joint venture of two companies, not assigned"
+Rockwell Collins Inc.,NONE,,2018-11-25,independent (COL)
+Rockwell Collins Inc.,RTX,2018-11-26,,bought by United Technologies 2018-11-26
+Rockwell Collins-ESA Vision Systems,NONE,,,"joint venture of two companies, not assigned"
+Rockwell Collins Government Systems,NONE,,2018-11-25,independent (COL)
+Rockwell Collins Government Systems,RTX,2018-11-26,,bought by United Technologies 2018-11-26
+Rockwell Collins Inc. Government Systems,NONE,,2018-11-25,independent (COL)
+Rockwell Collins Inc. Government Systems,RTX,2018-11-26,,bought by United Technologies 2018-11-26
+Rockwell Collins Inc. Government Systems Division,NONE,,2018-11-25,independent (COL)
+Rockwell Collins Inc. Government Systems Division,RTX,2018-11-26,,bought by United Technologies 2018-11-26
+Rockwell Collins Simulation and Solutions,NONE,,2018-11-25,independent (COL)
+Rockwell Collins Simulation and Solutions,RTX,2018-11-26,,bought by United Technologies 2018-11-26
+Rockwell Collins Simulation and Training Solutions,NONE,,2018-11-25,independent (COL)
+Rockwell Collins Simulation and Training Solutions,RTX,2018-11-26,,bought by United Technologies 2018-11-26
+Rockwell Collins Simulation and Training Systems,NONE,,2018-11-25,independent (COL)
+Rockwell Collins Simulation and Training Systems,RTX,2018-11-26,,bought by United Technologies 2018-11-26
+Rockwell Collins Systems Inc.,NONE,,2018-11-25,independent (COL)
+Rockwell Collins Systems Inc.,RTX,2018-11-26,,bought by United Technologies 2018-11-26
+RTX Corp.,NONE,,2020-04-02,separate company (RTN)
+RTX Corp.,RTX,2020-04-03,,merged into RTX 2020-04-03
+RTX BBN Technologies Inc.,NONE,,2020-04-02,separate company (RTN)
+RTX BBN Technologies Inc.,RTX,2020-04-03,,merged into RTX 2020-04-03
 Sikorsky,RTX,,2015-11-05,owned by United Technologies (now RTX)
 Sikorsky,LMT,2015-11-06,,bought by Lockheed Martin 2015-11-06
+Sikorsky Aerospace Maintenance,RTX,,2015-11-05,owned by United Technologies (now RTX)
+Sikorsky Aerospace Maintenance,LMT,2015-11-06,,bought by Lockheed Martin 2015-11-06
+Sikorsky Aerospace Services,RTX,,2015-11-05,owned by United Technologies (now RTX)
+Sikorsky Aerospace Services,LMT,2015-11-06,,bought by Lockheed Martin 2015-11-06
 Sikorsky Aircraft Corp.,RTX,,2015-11-05,owned by United Technologies (now RTX)
 Sikorsky Aircraft Corp.,LMT,2015-11-06,,bought by Lockheed Martin 2015-11-06
-Raytheon Co.,NONE,,2020-04-02,separate company (RTN) before the merger
-Raytheon Co.,RTX,2020-04-03,,merged with United Technologies 2020-04-03
-Raytheon Missile Systems,NONE,,2020-04-02,separate company (RTN) before the merger
-Raytheon Missile Systems,RTX,2020-04-03,,
-Orbital ATK,NOC,2018-06-06,,bought by Northrop Grumman 2018-06-06
-CSRA LLC,GD,2018-04-03,,bought by General Dynamics; sources say April 2 or 3
-Rockwell Collins Inc.,RTX,2018-11-26,,bought by United Technologies 2018-11-26
-Alion Science and Technology Corp.,HII,2021-08-19,,bought by HII 2021-08-19
-BlueHalo LLC,AVAV,2025-05-01,,bought by AeroVironment 2025-05-01
+Sikorsky Aircraft Cor.,RTX,,2015-11-05,owned by United Technologies (now RTX)
+Sikorsky Aircraft Cor.,LMT,2015-11-06,,bought by Lockheed Martin 2015-11-06
+Sikorsky Aircraft Corp. a Lockheed Martin Co.,RTX,,2015-11-05,owned by United Technologies (now RTX)
+Sikorsky Aircraft Corp. a Lockheed Martin Co.,LMT,2015-11-06,,bought by Lockheed Martin 2015-11-06
+Sikorsky Aircraft CorporationCorp.,RTX,,2015-11-05,owned by United Technologies (now RTX)
+Sikorsky Aircraft CorporationCorp.,LMT,2015-11-06,,bought by Lockheed Martin 2015-11-06
+Sikorsky Support Services Inc.,RTX,,2015-11-05,owned by United Technologies (now RTX)
+Sikorsky Support Services Inc.,LMT,2015-11-06,,bought by Lockheed Martin 2015-11-06
+Thales Raytheon Systems Co.,NONE,,,"joint venture of two companies, not assigned"
+United Technologies Corp.,RTX,,,
+United Technologies Aerospace Systems,RTX,,,
+The United Technologies Corp.  contract,RTX,,,
+United Technologies Corp. doing business as Pratt & Whitney,RTX,,,
+United Technologies Corp. doing business as Pratt & Whitney Military Engines,RTX,,,
+United Technologies Corp. - Pratt and Whitney,RTX,,,
+United Technologies Corp. Pratt & Whitney Military Engines,RTX,,,
+United Technologies Corp. - UTC Aerospace Systems,RTX,,,
+UTAS - a division of Goodrich,RTX,,,
+UTC Aerospace Systems,RTX,,,
