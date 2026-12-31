@@ -128,7 +128,7 @@
 - **value:** 13483882
 - **own_value:** (blank)
 - **is_modification:** True
-- **is_ceiling:** True
+- **is_ceiling:** False
 - **is_shared:** False
 - **is_notice:** False
 - **stale_revenue:** False
@@ -145,7 +145,7 @@
 - **value:** 9691384
 - **own_value:** (blank)
 - **is_modification:** True
-- **is_ceiling:** True
+- **is_ceiling:** False
 - **is_shared:** False
 - **is_notice:** False
 - **stale_revenue:** False
@@ -247,7 +247,7 @@
 - **value:** 35288184
 - **own_value:** (blank)
 - **is_modification:** False
-- **is_ceiling:** True
+- **is_ceiling:** False
 - **is_shared:** False
 - **is_notice:** False
 - **stale_revenue:** False
@@ -400,7 +400,7 @@
 - **value:** 30833156
 - **own_value:** (blank)
 - **is_modification:** False
-- **is_ceiling:** True
+- **is_ceiling:** False
 - **is_shared:** False
 - **is_notice:** False
 - **stale_revenue:** False
@@ -434,7 +434,7 @@
 - **value:** 15166056
 - **own_value:** (blank)
 - **is_modification:** True
-- **is_ceiling:** True
+- **is_ceiling:** False
 - **is_shared:** False
 - **is_notice:** False
 - **stale_revenue:** False

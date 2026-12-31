@@ -1,4 +1,4 @@
-# Hand-check: 30 random rows
+# Hand-check, round 1: 30 random rows
 
 ## 1. 2014-07-29 NOC
 
@@ -43,7 +43,7 @@
 - **value:** 19144382
 - **own_value:** (blank)
 - **is_modification:** True
-- **is_ceiling:** True
+- **is_ceiling:** False
 - **is_shared:** False
 - **is_notice:** False
 - **stale_revenue:** False
@@ -230,7 +230,7 @@
 - **value:** 12437030
 - **own_value:** (blank)
 - **is_modification:** False
-- **is_ceiling:** True
+- **is_ceiling:** False
 - **is_shared:** False
 - **is_notice:** False
 - **stale_revenue:** False
