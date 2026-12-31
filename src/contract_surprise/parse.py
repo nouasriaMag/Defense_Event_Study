@@ -4,6 +4,7 @@ import gzip
 import os
 import re
 from concurrent.futures import ProcessPoolExecutor
+from datetime import date
 from pathlib import Path
 
 from bs4 import BeautifulSoup
@@ -17,6 +18,22 @@ MONEY = re.compile(NUMBER + r"(?:\s*(million|billion))?", re.I)
 MODIFICATION = re.compile(r"\bmodifications?\b|\bbeing modified\b|\bceiling increase\b", re.I)
 CEILING = re.compile(r"\bceiling\b|\bmaximum\b|\bumbrella\b", re.I)
 OPEN_ENDED = re.compile(r"indefinite.delivery", re.I)
+NOT_TO_EXCEED = re.compile(r"\bnot.to.exceed\b", re.I)
+# "in order to", "each order" and "task order contract" do not describe an order being placed.
+EXISTING = re.compile(
+    r"\bpreviously.(?:awarded|issued|announced|existing|competed)\b|\bexisting\b[^.]{0,60}\b(?:contract|agreement)\b"
+    r"|\b(?:under|against)\b(?:\s[^\s.;]+){0,8}?\s(?:contract|agreement)\b"
+    r"|(?<!\bin )(?<!\beach )(?<!\bitem )\border\b(?!.dependent)(?! contract)(?! to (?:provide|support|ensure)\b)"
+    r"|\bexercis\w+\b[^.]{0,40}\boption|\bdefinitiz\w+(?! line item)\b", re.I)
+THIS_ORDER = re.compile(r"\bThis (?:delivery |task )?order\b|\bThis \w+ exercises\b")
+THIS_MODIFICATION = re.compile(r"\bThis (?:contract )?modification\b")
+STATED_CEILING = re.compile(
+    r"\b(?:ceiling|maximum)(?: (?:dollar|contract|ordering|program|potential))?(?: (?:value|amount|ceiling))?"
+    r"(?: for [^$.]{0,60})?(?: of| is|:)?(?: up to| approximately)? " + MONEY.pattern, re.I)
+MONTHS = "jan feb mar apr may jun jul aug sep oct nov dec".split()
+AWARDED_ON = re.compile(
+    r"(?:\(|\.\)? |activity |\) |\bcontracts? (?:was |were )?)awarded(?: on)? "
+    r"((?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*)\.? (\d{1,2})[,.] (\d{4})", re.I)
 ORDER = re.compile(r"\b(?:delivery|task) order\b", re.I)
 MIN_PLAUSIBLE = 1_000_000  # announcements start at millions, so smaller amounts are typos
 # "The value of this contract modification is $500,615,405"
@@ -29,7 +46,8 @@ SUFFIX = re.compile(
 NOTICE = re.compile(r"^\W*(correction|update|editor|note|clarification)\w*\b", re.I)
 SENTENCE_END = re.compile(r"(?<!\bInc)(?<!\bCorp)(?<!\bCo)(?<!\bNo)(?<!U\.S)\.\s+[A-Z]")
 FIELDS = ["date", "article_id", "para", "agency", "company", "place", "n_companies", "value", "own_values",
-          "is_modification", "is_ceiling", "is_shared", "is_notice", "text"]
+          "ceiling_value", "awarded_date",
+          "is_modification", "is_existing_contract", "is_ceiling", "not_to_exceed", "is_shared", "is_notice", "text"]
 
 
 def clean(text):
@@ -125,6 +143,31 @@ def is_ceiling(sentence):
     return bool(CEILING.search(sentence) or new_open_ended)
 
 
+def is_existing_contract(text, sentence):
+    """True for orders and actions under an earlier contract."""
+    this_order = THIS_ORDER.search(text) and not OPEN_ENDED.search(sentence)
+    return bool(EXISTING.search(sentence) or this_order)
+
+
+def ceiling_value(after_verb, value):
+    """The upper limit of a ceiling award: its headline amount, or a maximum stated in the text."""
+    if value is not None:
+        return value
+    stated = STATED_CEILING.search(after_verb)
+    return amount(MONEY.search(stated[0])) if stated else None
+
+
+def awarded_date(text):
+    """Award date when the text states one, as YYYY-MM-DD, else ''."""
+    m = AWARDED_ON.search(text)
+    if not m:
+        return ""
+    try:
+        return date(int(m[3]), MONTHS.index(m[1][:3].lower()) + 1, int(m[2])).isoformat()
+    except ValueError:
+        return ""
+
+
 def own_value(chunk):
     """Amount given for one awardee inside its brackets, else ''."""
     m = re.search(r"\([^)]*" + NUMBER + r"[^)]*\)", chunk)
@@ -143,15 +186,22 @@ def parse_award(text):
     if not names:
         return None
     after = text[m.end():]
-    is_modification = bool(MODIFICATION.search(first_sentence(after)))
+    sentence = first_sentence(after)
+    is_modification = bool(MODIFICATION.search(text[:m.start()] + sentence)
+                           or THIS_MODIFICATION.search(text))
+    value, ceiling = parse_value(after, is_modification), is_ceiling(sentence)
     return {
         "company": " | ".join(n[0] for n in names),
         "place": " | ".join(n[1] for n in names),
         "n_companies": len(names),
-        "value": parse_value(after, is_modification),
+        "value": value,
+        "ceiling_value": ceiling_value(after, value) if ceiling else None,
+        "awarded_date": "" if notice else awarded_date(text),
         "own_values": " | ".join(own_value(c) for c in chunks),
         "is_modification": is_modification,
-        "is_ceiling": is_ceiling(first_sentence(after)),
+        "is_existing_contract": not is_modification and is_existing_contract(text, sentence),
+        "is_ceiling": ceiling,
+        "not_to_exceed": bool(NOT_TO_EXCEED.search(sentence)),
         "is_shared": len(names) > 1 or bool(re.search(r"joint venture", text, re.I)),
         "is_notice": notice,
         "text": text,

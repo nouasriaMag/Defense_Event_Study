@@ -66,6 +66,11 @@ def main():
     known = df[df.ticker.notna()]
     known[known.ticker != "NONE"].drop(columns="own_values").to_csv("data/matched.csv", index=False)
 
+    lag = (pd.to_datetime(known.date) - pd.to_datetime(known.awarded_date.replace("", None))).dt.days
+    odd = known[(lag < 0) | (lag > 120)]
+    odd[["date", "awarded_date", "ticker", "article_id", "text"]].to_csv(
+        "data/logs/awarded_date_odd.csv", index=False)
+
     rest = df[df.ticker.isna()].copy()
     rest["key"] = rest.company.map(normalize)
     names = rest.groupby("key").agg(example=("company", "first"), awards=("key", "size"),
