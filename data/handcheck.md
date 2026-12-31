@@ -8,8 +8,12 @@
 - **agency:** AIR FORCE
 - **value:** 11343138
 - **own_value:** (blank)
+- **ceiling_value:** 11343138
+- **awarded_date:** (blank)
 - **is_modification:** False
+- **is_existing_contract:** False
 - **is_ceiling:** True
+- **not_to_exceed:** False
 - **is_shared:** False
 - **is_notice:** False
 - **stale_revenue:** False
@@ -25,8 +29,12 @@
 - **agency:** MISSILE DEFENSE AGENCY
 - **value:** 193610317
 - **own_value:** (blank)
+- **ceiling_value:** (blank)
+- **awarded_date:** (blank)
 - **is_modification:** True
+- **is_existing_contract:** False
 - **is_ceiling:** False
+- **not_to_exceed:** False
 - **is_shared:** False
 - **is_notice:** False
 - **stale_revenue:** False
@@ -42,8 +50,12 @@
 - **agency:** NAVY
 - **value:** 19144382
 - **own_value:** (blank)
+- **ceiling_value:** (blank)
+- **awarded_date:** (blank)
 - **is_modification:** True
+- **is_existing_contract:** False
 - **is_ceiling:** False
+- **not_to_exceed:** False
 - **is_shared:** False
 - **is_notice:** False
 - **stale_revenue:** False
@@ -59,8 +71,12 @@
 - **agency:** NAVY
 - **value:** 6861233
 - **own_value:** (blank)
+- **ceiling_value:** (blank)
+- **awarded_date:** (blank)
 - **is_modification:** False
+- **is_existing_contract:** True
 - **is_ceiling:** False
+- **not_to_exceed:** False
 - **is_shared:** False
 - **is_notice:** False
 - **stale_revenue:** False
@@ -76,8 +92,12 @@
 - **agency:** NAVY
 - **value:** 14375411
 - **own_value:** (blank)
+- **ceiling_value:** (blank)
+- **awarded_date:** (blank)
 - **is_modification:** True
+- **is_existing_contract:** False
 - **is_ceiling:** False
+- **not_to_exceed:** False
 - **is_shared:** False
 - **is_notice:** False
 - **stale_revenue:** False
@@ -93,8 +113,12 @@
 - **agency:** AIR FORCE
 - **value:** 15000000
 - **own_value:** (blank)
+- **ceiling_value:** (blank)
+- **awarded_date:** (blank)
 - **is_modification:** True
+- **is_existing_contract:** False
 - **is_ceiling:** False
+- **not_to_exceed:** False
 - **is_shared:** False
 - **is_notice:** False
 - **stale_revenue:** False
@@ -110,8 +134,12 @@
 - **agency:** NAVY
 - **value:** 8891877
 - **own_value:** (blank)
+- **ceiling_value:** (blank)
+- **awarded_date:** (blank)
 - **is_modification:** False
+- **is_existing_contract:** True
 - **is_ceiling:** False
+- **not_to_exceed:** False
 - **is_shared:** False
 - **is_notice:** False
 - **stale_revenue:** False
@@ -127,8 +155,12 @@
 - **agency:** MISSILE DEFENSE AGENCY
 - **value:** 8457694
 - **own_value:** (blank)
+- **ceiling_value:** (blank)
+- **awarded_date:** (blank)
 - **is_modification:** True
+- **is_existing_contract:** False
 - **is_ceiling:** False
+- **not_to_exceed:** False
 - **is_shared:** False
 - **is_notice:** False
 - **stale_revenue:** False
@@ -144,8 +176,12 @@
 - **agency:** AIR FORCE
 - **value:** 13920004
 - **own_value:** (blank)
+- **ceiling_value:** (blank)
+- **awarded_date:** (blank)
 - **is_modification:** True
+- **is_existing_contract:** False
 - **is_ceiling:** False
+- **not_to_exceed:** False
 - **is_shared:** False
 - **is_notice:** False
 - **stale_revenue:** False
@@ -161,8 +197,12 @@
 - **agency:** ARMY
 - **value:** 14158360
 - **own_value:** (blank)
+- **ceiling_value:** (blank)
+- **awarded_date:** (blank)
 - **is_modification:** True
+- **is_existing_contract:** False
 - **is_ceiling:** False
+- **not_to_exceed:** False
 - **is_shared:** False
 - **is_notice:** False
 - **stale_revenue:** False
@@ -178,8 +218,12 @@
 - **agency:** AIR FORCE
 - **value:** 44395362
 - **own_value:** (blank)
+- **ceiling_value:** (blank)
+- **awarded_date:** (blank)
 - **is_modification:** True
+- **is_existing_contract:** False
 - **is_ceiling:** False
+- **not_to_exceed:** False
 - **is_shared:** False
 - **is_notice:** False
 - **stale_revenue:** False
@@ -195,8 +239,12 @@
 - **agency:** AIR FORCE
 - **value:** 7085068
 - **own_value:** (blank)
+- **ceiling_value:** (blank)
+- **awarded_date:** (blank)
 - **is_modification:** True
+- **is_existing_contract:** False
 - **is_ceiling:** False
+- **not_to_exceed:** False
 - **is_shared:** False
 - **is_notice:** False
 - **stale_revenue:** False
@@ -212,8 +260,12 @@
 - **agency:** NAVY
 - **value:** 80011579
 - **own_value:** (blank)
+- **ceiling_value:** (blank)
+- **awarded_date:** (blank)
 - **is_modification:** True
+- **is_existing_contract:** False
 - **is_ceiling:** False
+- **not_to_exceed:** False
 - **is_shared:** False
 - **is_notice:** False
 - **stale_revenue:** False
@@ -229,8 +281,12 @@
 - **agency:** AIR FORCE
 - **value:** 12437030
 - **own_value:** (blank)
+- **ceiling_value:** (blank)
+- **awarded_date:** (blank)
 - **is_modification:** False
+- **is_existing_contract:** False
 - **is_ceiling:** False
+- **not_to_exceed:** True
 - **is_shared:** False
 - **is_notice:** False
 - **stale_revenue:** False
@@ -246,8 +302,12 @@
 - **agency:** NAVY
 - **value:** 11548231
 - **own_value:** (blank)
+- **ceiling_value:** (blank)
+- **awarded_date:** (blank)
 - **is_modification:** True
+- **is_existing_contract:** False
 - **is_ceiling:** False
+- **not_to_exceed:** False
 - **is_shared:** False
 - **is_notice:** False
 - **stale_revenue:** False
@@ -263,8 +323,12 @@
 - **agency:** NAVY
 - **value:** 141655639
 - **own_value:** (blank)
+- **ceiling_value:** (blank)
+- **awarded_date:** (blank)
 - **is_modification:** True
+- **is_existing_contract:** False
 - **is_ceiling:** False
+- **not_to_exceed:** False
 - **is_shared:** False
 - **is_notice:** False
 - **stale_revenue:** False
@@ -280,8 +344,12 @@
 - **agency:** NAVY
 - **value:** 11467560
 - **own_value:** (blank)
+- **ceiling_value:** (blank)
+- **awarded_date:** (blank)
 - **is_modification:** True
+- **is_existing_contract:** False
 - **is_ceiling:** False
+- **not_to_exceed:** False
 - **is_shared:** False
 - **is_notice:** False
 - **stale_revenue:** False
@@ -297,8 +365,12 @@
 - **agency:** NAVY
 - **value:** 7307480
 - **own_value:** (blank)
+- **ceiling_value:** (blank)
+- **awarded_date:** (blank)
 - **is_modification:** True
+- **is_existing_contract:** False
 - **is_ceiling:** False
+- **not_to_exceed:** False
 - **is_shared:** False
 - **is_notice:** False
 - **stale_revenue:** False
@@ -314,8 +386,12 @@
 - **agency:** NAVY
 - **value:** 29940372
 - **own_value:** (blank)
+- **ceiling_value:** (blank)
+- **awarded_date:** (blank)
 - **is_modification:** True
+- **is_existing_contract:** False
 - **is_ceiling:** False
+- **not_to_exceed:** False
 - **is_shared:** False
 - **is_notice:** False
 - **stale_revenue:** False
@@ -331,8 +407,12 @@
 - **agency:** AIR FORCE
 - **value:** 950000000
 - **own_value:** (blank)
+- **ceiling_value:** 950000000
+- **awarded_date:** (blank)
 - **is_modification:** False
+- **is_existing_contract:** False
 - **is_ceiling:** True
+- **not_to_exceed:** False
 - **is_shared:** True
 - **is_notice:** False
 - **stale_revenue:** True
@@ -348,8 +428,12 @@
 - **agency:** NAVY
 - **value:** 36947659
 - **own_value:** (blank)
+- **ceiling_value:** (blank)
+- **awarded_date:** (blank)
 - **is_modification:** False
+- **is_existing_contract:** False
 - **is_ceiling:** False
+- **not_to_exceed:** False
 - **is_shared:** False
 - **is_notice:** False
 - **stale_revenue:** False
@@ -365,8 +449,12 @@
 - **agency:** NAVY
 - **value:** 66610781
 - **own_value:** (blank)
+- **ceiling_value:** (blank)
+- **awarded_date:** 2021-08-02
 - **is_modification:** True
+- **is_existing_contract:** False
 - **is_ceiling:** False
+- **not_to_exceed:** False
 - **is_shared:** False
 - **is_notice:** False
 - **stale_revenue:** False
@@ -382,8 +470,12 @@
 - **agency:** NAVY
 - **value:** 56893635
 - **own_value:** (blank)
+- **ceiling_value:** (blank)
+- **awarded_date:** (blank)
 - **is_modification:** True
+- **is_existing_contract:** False
 - **is_ceiling:** False
+- **not_to_exceed:** False
 - **is_shared:** False
 - **is_notice:** False
 - **stale_revenue:** False
@@ -399,8 +491,12 @@
 - **agency:** AIR FORCE
 - **value:** 75000000
 - **own_value:** (blank)
+- **ceiling_value:** 75000000
+- **awarded_date:** (blank)
 - **is_modification:** True
+- **is_existing_contract:** False
 - **is_ceiling:** True
+- **not_to_exceed:** False
 - **is_shared:** False
 - **is_notice:** False
 - **stale_revenue:** False
@@ -416,8 +512,12 @@
 - **agency:** NAVY
 - **value:** 152329105
 - **own_value:** (blank)
+- **ceiling_value:** 152329105
+- **awarded_date:** (blank)
 - **is_modification:** False
+- **is_existing_contract:** False
 - **is_ceiling:** True
+- **not_to_exceed:** True
 - **is_shared:** False
 - **is_notice:** False
 - **stale_revenue:** False
@@ -433,8 +533,12 @@
 - **agency:** ARMY
 - **value:** 44576288
 - **own_value:** (blank)
+- **ceiling_value:** (blank)
+- **awarded_date:** (blank)
 - **is_modification:** True
+- **is_existing_contract:** False
 - **is_ceiling:** False
+- **not_to_exceed:** False
 - **is_shared:** False
 - **is_notice:** False
 - **stale_revenue:** False
@@ -450,8 +554,12 @@
 - **agency:** NAVY
 - **value:** 29844630
 - **own_value:** (blank)
+- **ceiling_value:** (blank)
+- **awarded_date:** (blank)
 - **is_modification:** True
+- **is_existing_contract:** False
 - **is_ceiling:** False
+- **not_to_exceed:** False
 - **is_shared:** False
 - **is_notice:** False
 - **stale_revenue:** False
@@ -467,8 +575,12 @@
 - **agency:** AIR FORCE
 - **value:** 59978362
 - **own_value:** (blank)
+- **ceiling_value:** (blank)
+- **awarded_date:** (blank)
 - **is_modification:** False
+- **is_existing_contract:** False
 - **is_ceiling:** False
+- **not_to_exceed:** False
 - **is_shared:** False
 - **is_notice:** False
 - **stale_revenue:** False
@@ -484,8 +596,12 @@
 - **agency:** NAVY
 - **value:** 22985844
 - **own_value:** (blank)
+- **ceiling_value:** (blank)
+- **awarded_date:** (blank)
 - **is_modification:** False
+- **is_existing_contract:** False
 - **is_ceiling:** False
+- **not_to_exceed:** False
 - **is_shared:** False
 - **is_notice:** False
 - **stale_revenue:** False
@@ -501,8 +617,12 @@
 - **agency:** NAVY
 - **value:** 879098832
 - **own_value:** (blank)
+- **ceiling_value:** (blank)
+- **awarded_date:** (blank)
 - **is_modification:** False
+- **is_existing_contract:** True
 - **is_ceiling:** False
+- **not_to_exceed:** False
 - **is_shared:** False
 - **is_notice:** False
 - **stale_revenue:** False
