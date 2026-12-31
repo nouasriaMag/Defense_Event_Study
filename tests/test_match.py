@@ -27,7 +27,7 @@ def test_similar_name_is_not_guessed(mapping):
 
 
 def test_explode_keeps_own_values():
-    df = pd.DataFrame([{"company": "A | B", "own_values": "5 | 7", "value": ""}])
+    df = pd.DataFrame([{"company": "A | B", "contract_number": "N1 | N2", "own_values": "5 | 7", "value": ""}])
     assert one_row_per_company(df)[["company", "own_value"]].values.tolist() == [["A", "5"], ["B", "7"]]
 
 
