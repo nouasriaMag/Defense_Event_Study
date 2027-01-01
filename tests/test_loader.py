@@ -39,5 +39,6 @@ def test_no_other_module_reads_prices_or_unlocks():
     for path in Path("src/contract_surprise").glob("*.py"):
         text = path.read_text()
         if path.name not in ("loader.py", "prices.py"):  # prices.py downloads
-            assert "adjClose" not in text and "adjOpen" not in text and "unlock_holdout" not in text, path
+            assert "adjClose" not in text and "adjOpen" not in text, path
+            assert ("unlock_holdout" in text) == (path.name == "final.py"), path  # the single Phase 5 run
             assert text.count("data/prices") == (path.name == "events.py"), path  # dates only, tested there

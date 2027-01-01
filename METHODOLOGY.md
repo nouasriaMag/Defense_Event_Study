@@ -156,6 +156,20 @@ Fixed on 2027-01-01, before any backtest result, but after the Phase 3 results w
   is above zero.
 - This cannot change the Phase 3 verdicts.
 
+### Details fixed before the final run on the holdout
+
+Fixed on 2027-01-01, after the results before the holdout, but before any holdout return was read.
+
+- The event study and the backtest are run on the holdout events only, with the same code and rules. The
+  verdicts for the holdout stand on their own. They do not replace or change the Phase 3 verdicts.
+- Random dates stay in the holdout, in the same calendar year as the real events. A before window may use the
+  last sessions before the holdout.
+- The backtest starts with no stock held.
+- Usable events of the large companies: 21 before, 21 reaction, 18 after. KTOS has one big event and AVAV none,
+  so they get no test of their own.
+- With so few events, only a large effect can be detected. A "no" will say little.
+- The program refuses to run again once its results are saved.
+
 ## Limitations
 
 - **Award dates before the announcement.** 500 of our 8,239 rows state an award date,
@@ -215,3 +229,4 @@ holdout, large companies / KTOS and AVAV, after each step.
 | 2027-01-01 | The two rules above also apply to the secondary check with D contracts. Made before any returns. | Same rules everywhere. | 310 / 49 in that check |
 | 2027-01-01 | Wrote down the details the rules left open, and the test on fake prices. Made before any returns. | So they could not be chosen after seeing results. | no change |
 | 2027-01-01 | Wrote down the backtest details the rules left open. Made before any backtest result, after Phase 3. | So they could not be chosen after seeing results. | no change |
+| 2027-01-01 | Wrote down the details of the final run. Made before any holdout return was read, after the earlier results. | So they could not be chosen after seeing the holdout. | no change |
