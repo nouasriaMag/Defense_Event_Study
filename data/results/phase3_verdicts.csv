@@ -1,0 +1,4 @@
+window,p,p_holm,direction,spy_same_sign,verdict
+before,0.13008699130086993,0.3902609739026098,up,True,no
+reaction,0.7083291670832916,1.0,up,True,no
+after,0.9453054694530547,1.0,down,True,no

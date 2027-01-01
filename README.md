@@ -6,7 +6,7 @@
 Do US defense contract announcements move defense stocks? And if so, do prices move
 before the announcement, right after it, or slowly over the following days?
 
-**Status:** Phase 2 of 5, rules written. There are no results yet.
+**Status:** Phase 3 of 5, baseline done. No effect was detected in any of the three windows. See [RESULTS.md](RESULTS.md).
 
 ## Data
 
@@ -50,6 +50,8 @@ uv run python -m contract_surprise.revenue
 uv run python -m contract_surprise.surprise   # surprise scores and event counts, no prices
 uv run python -m contract_surprise.prices
 uv run python -m contract_surprise.events     # event list and overlap counts, no prices
+uv run python -m contract_surprise.validate   # test the method on fake prices
+uv run python -m contract_surprise.study      # the event study, before the holdout only
 uv run pytest
 ```
 
