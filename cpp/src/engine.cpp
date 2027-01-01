@@ -27,24 +27,33 @@ std::vector<double> window_sums(std::span<const double> daily, Window window) {
     return out;
 }
 
-void random_days(std::mt19937_64& rng, std::span<const YearRange> years, [[maybe_unused]] int gap, std::span<int> out) {
-    std::size_t at = 0;  // where this year's days start in `out`
+void random_days(std::mt19937_64& rng, std::span<const YearRange> years, int gap, std::span<int> out) {
+    bool ok;
+    do {
+        ok = true;
+        std::size_t at = 0; 
 
-    for (const YearRange& year : years) {
+        for (const YearRange& year : years) {
 
-        std::uniform_int_distribution<int> pick(0, year.sessions - 1);
+            const int free = year.sessions - (year.events - 1) * (gap - 1);
+            std::uniform_int_distribution<int> pick(0, free - 1);
 
-        std::span<int> part = out.subspan(at, static_cast<std::size_t>(year.events));
+            std::span<int> part = out.subspan(at, static_cast<std::size_t>(year.events));
 
-        do {
-            for (int& day : part) day = pick(rng);
-            std::sort(part.begin(), part.end());
-        } while (std::adjacent_find(part.begin(), part.end()) != part.end());
+            do {
+                for (int& day : part) day = pick(rng);
+                std::sort(part.begin(), part.end());
+            } while (std::adjacent_find(part.begin(), part.end()) != part.end());
 
-        for (int& day : part) day += year.first;
+            for (int i = 0; i < year.events; ++i) {
+                part[i] += year.first + i * (gap - 1);
+            }
 
-        at += part.size();
-    }
+            if (at > 0 && part[0] - out[at - 1] < gap) ok = false;
+
+            at += part.size();
+        }
+    } while (!ok);
 }
 
 double real_average(std::span<const Stock> stocks) {
