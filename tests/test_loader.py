@@ -28,9 +28,16 @@ def test_only_an_explicit_unlock_opens_it(folder):
     assert len(load_prices("LMT", end="2024-12-31", unlock_holdout=True, folder=folder)) == 3
 
 
+def test_opening_prices_are_locked_too(tmp_path):
+    pd.DataFrame({"date": ["2024-12-30", "2024-12-31"], "adjOpen": [5.0, 6.0]}).to_csv(tmp_path / "GD.csv", index=False)
+    assert load_prices("GD", folder=tmp_path, price="open").tolist() == [5.0]
+    with pytest.raises(HoldoutLocked):
+        load_prices("GD", end="2024-12-31", folder=tmp_path, price="open")
+
+
 def test_no_other_module_reads_prices_or_unlocks():
     for path in Path("src/contract_surprise").glob("*.py"):
         text = path.read_text()
         if path.name not in ("loader.py", "prices.py"):  # prices.py downloads
-            assert "adjClose" not in text and "unlock_holdout" not in text, path
+            assert "adjClose" not in text and "adjOpen" not in text and "unlock_holdout" not in text, path
             assert text.count("data/prices") == (path.name == "events.py"), path  # dates only, tested there
