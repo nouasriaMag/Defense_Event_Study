@@ -7,3 +7,4 @@ data/raw/
 data/prices/
 data/cpp_input/
 cpp/build*/
+data/results/phase5_trades.csv

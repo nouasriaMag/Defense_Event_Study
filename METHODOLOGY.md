@@ -139,6 +139,23 @@ None of these can change a verdict, and all are reported whatever they show:
 - A new event for a stock already held does not add to the position.
 - Compared with buying ITA for the same days.
 
+### Details fixed before the backtest
+
+Fixed on 2027-01-01, before any backtest result, but after the Phase 3 results were known.
+
+- Every big surprise counts, for all seven companies. Results are shown together, for each group and for each
+  company.
+- Prices are adjusted for splits and dividends, at the open and at the close.
+- A stock is held from the day 0 open to the day +20 close. An event with its day 0 in that time is skipped.
+- A trade that would end in the holdout is left out.
+- Net return = close x (1 - cost) / (open x (1 + cost)) - 1. Each trade uses the same amount of money, and
+  nothing is reinvested.
+- ITA is bought at the same open and sold at the same close, without costs. This is the harder comparison.
+- The main number is the average net return minus the ITA return, over all trades, with a 95% bootstrap
+  interval that resamples trades (10,000 times, seed 20261231). There is an edge only if the whole interval
+  is above zero.
+- This cannot change the Phase 3 verdicts.
+
 ## Limitations
 
 - **Award dates before the announcement.** 500 of our 8,239 rows state an award date,
@@ -197,3 +214,4 @@ holdout, large companies / KTOS and AVAV, after each step.
 | 2027-01-01 | Added a secondary check that keeps later announcements when the amount differs. Made before any returns. | Shows whether leaving them out matters. It cannot change a verdict. | 181 / 32 in that check |
 | 2027-01-01 | The two rules above also apply to the secondary check with D contracts. Made before any returns. | Same rules everywhere. | 310 / 49 in that check |
 | 2027-01-01 | Wrote down the details the rules left open, and the test on fake prices. Made before any returns. | So they could not be chosen after seeing results. | no change |
+| 2027-01-01 | Wrote down the backtest details the rules left open. Made before any backtest result, after Phase 3. | So they could not be chosen after seeing results. | no change |
