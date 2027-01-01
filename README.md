@@ -6,7 +6,8 @@
 Do US defense contract announcements move defense stocks? And if so, do prices move
 before the announcement, right after it, or slowly over the following days?
 
-**Status:** Phase 3 of 5, baseline done. No effect was detected in any of the three windows. See [RESULTS.md](RESULTS.md).
+**Status:** Phase 4 of 5, C++ engine done and checked against Python. No effect was detected in any of the
+three windows. See [RESULTS.md](RESULTS.md).
 
 ## Data
 
@@ -57,8 +58,8 @@ uv run pytest
 
 ## C++ engine (Phase 4)
 
-Needs CMake 3.20+ and a C++20 compiler. The functions to write are in `cpp/src/engine.cpp`, described in
-`cpp/include/engine.hpp`. Tests of functions not written yet are skipped.
+Runs the main test again in C++20, to check the Python results. The core is in `cpp/src/engine.cpp`, described
+in `cpp/include/engine.hpp`. Needs CMake 3.20+ and a C++20 compiler.
 
 ```
 uv run python -m contract_surprise.export    # inputs and Python answers, needs the prices
@@ -69,6 +70,20 @@ cpp/build/study data/cpp_input               # C++ beside Python, with timings
 ```
 
 Add `-DSANITIZE=ON` to the first `cmake` command to catch memory errors while developing.
+
+Large companies, big surprises, 10,000 random repetitions:
+
+| Window | Benchmark | Average, C++ | Average, Python | p, C++ | p, Python |
+|---|---|---|---|---|---|
+| Before | ITA | +0.321% | +0.321% | 0.136 | 0.130 |
+| Before | SPY | +0.447% | +0.447% | 0.066 | 0.058 |
+| Reaction | ITA | +0.034% | +0.034% | 0.736 | 0.708 |
+| Reaction | SPY | +0.039% | +0.039% | 0.739 | 0.715 |
+| After | ITA | +0.076% | +0.076% | 0.958 | 0.945 |
+| After | SPY | -0.259% | -0.259% | 0.582 | 0.577 |
+
+The averages are the same. The p-values differ slightly because the two programs draw different random dates.
+The published results are the Python ones. Each row takes about 20 ms on one core of the author's computer.
 
 ## Files you can edit
 
