@@ -55,6 +55,21 @@ uv run python -m contract_surprise.study      # the event study, before the hold
 uv run pytest
 ```
 
+## C++ engine (Phase 4)
+
+Needs CMake 3.20+ and a C++20 compiler. The functions to write are in `cpp/src/engine.cpp`, described in
+`cpp/include/engine.hpp`. Tests of functions not written yet are skipped.
+
+```
+uv run python -m contract_surprise.export    # inputs and Python answers, needs the prices
+cmake -S cpp -B cpp/build
+cmake --build cpp/build
+ctest --test-dir cpp/build --output-on-failure
+cpp/build/study data/cpp_input               # C++ beside Python, with timings
+```
+
+Add `-DSANITIZE=ON` to the first `cmake` command to catch memory errors while developing.
+
 ## Files you can edit
 
 - `config/subsidiaries.csv`: which company names belong to which ticker, and from what date.

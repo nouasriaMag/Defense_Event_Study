@@ -5,3 +5,5 @@ __pycache__/
 data/raw/
 .env
 data/prices/
+data/cpp_input/
+cpp/build*/
