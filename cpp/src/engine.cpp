@@ -1,3 +1,4 @@
+#include <algorithm>
 #include <limits>
 #include "engine.hpp"
 
@@ -26,9 +27,24 @@ std::vector<double> window_sums(std::span<const double> daily, Window window) {
     return out;
 }
 
-void random_days([[maybe_unused]] std::mt19937_64& rng, [[maybe_unused]] std::span<const YearRange> years,
-                 [[maybe_unused]] int gap, [[maybe_unused]] std::span<int> out) {
-    throw NotWritten("random_days");
+void random_days(std::mt19937_64& rng, std::span<const YearRange> years, [[maybe_unused]] int gap, std::span<int> out) {
+    std::size_t at = 0;  // where this year's days start in `out`
+
+    for (const YearRange& year : years) {
+
+        std::uniform_int_distribution<int> pick(0, year.sessions - 1);
+
+        std::span<int> part = out.subspan(at, static_cast<std::size_t>(year.events));
+
+        do {
+            for (int& day : part) day = pick(rng);
+            std::sort(part.begin(), part.end());
+        } while (std::adjacent_find(part.begin(), part.end()) != part.end());
+
+        for (int& day : part) day += year.first;
+
+        at += part.size();
+    }
 }
 
 double real_average(std::span<const Stock> stocks) {
