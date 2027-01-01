@@ -1,4 +1,4 @@
-<img width="3200" height="840" alt="results-banner-light" src="https://github.com/user-attachments/assets/f7ebf3f4-6398-490e-a5c3-20ebf546cfb8" />
+<img width="3200" height="840" alt="results-banner" src="https://github.com/user-attachments/assets/9622a436-9fe4-4829-a1b7-f6099ba72cdd" />
 
 
 # contract-surprise
