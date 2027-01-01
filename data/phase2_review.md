@@ -10,15 +10,15 @@ Made before any returns.
                   all  big  all  big     all big  all big
 ticker                                                   
 AVAV               18   18   16   16       3   3    0   0
-GD                267   47  202   18      23   4   17   2
-HII                53   32   53   32       7   3    7   3
+GD                267   47  181   18      23   4   17   2
+HII                53   32   45   25       7   3    7   3
 KTOS               23   23   16   16       1   1    1   1
-LMT               428   91  363   78      57  10   46   3
-NOC               251   34  198   27      28   6   23   4
-RTX               199   29  149   27      56  16   39  10
-ALL              1239  274  997  214     175  43  133  23
+LMT               428   91  331   76      57  10   42   3
+NOC               251   34  182   27      28   6   22   4
+RTX               199   29  144   27      56  16   36   9
+ALL              1239  274  915  205     175  43  125  22
 
-big dropped 60 added 0
+big dropped 69 added 0
 same event, value changed
               announced       value_o         value
 ticker day0                                        
@@ -26,10 +26,15 @@ GD     1446  2018-09-27  4.369736e+09  3.904736e+09
 KTOS   886   2016-07-08  4.084884e+07  7.322399e+06
 LMT    1448  2018-10-01  6.442579e+08  6.317579e+08
        1505  2018-12-21  3.470834e+09  3.378834e+09
+       1762  2019-12-31  2.099022e+09  1.926812e+09
        1783  2020-01-31  2.811833e+09  4.738330e+08
        2076  2021-03-31  7.029156e+08  6.104655e+08
-       2954  2024-09-26  5.332410e+08  4.848945e+08
-RTX    2914  2024-07-31  2.222092e+09  2.089200e+09
+       2892  2024-06-28  5.400753e+09  5.278303e+09
+       2954  2024-09-26  5.332410e+08  4.222445e+08
+       2995  2024-11-22  8.792729e+08  8.699471e+08
+RTX    2139  2021-06-30  4.207293e+08  3.930350e+08
+       2634  2023-06-20  1.215154e+09  1.151111e+09
+       2914  2024-07-31  2.222092e+09  2.089200e+09
               announced         value  surprise
 ticker day0                                    
 AVAV   2933  2024-08-27  9.900000e+08  1.381293
@@ -52,15 +57,18 @@ GD     2574  2023-03-23  1.796323e+09  0.045584
 KTOS   775   2016-01-29  3.700000e+07  0.042627
 LMT    2073  2021-03-26  2.774144e+09  0.042419
 NOC    2262  2021-12-23  1.382320e+09  0.037564
-LMT    1069  2017-03-30  1.588571e+09  0.033622
+LMT    1619  2019-06-07  1.808546e+09  0.033640
+       1069  2017-03-30  1.588571e+09  0.033622
 GD     1951  2020-09-30  1.293535e+09  0.032873
 AVAV   1442  2018-09-21  8.868341e+06  0.032718
+LMT    2139  2021-06-30  1.815429e+09  0.027760
 NOC    2097  2021-04-30  9.591042e+08  0.026063
 GD     1782  2020-01-30  8.830000e+08  0.024397
        2240  2021-11-22  8.292358e+08  0.021865
 NOC    1248  2017-12-13  4.446000e+08  0.018141
 GD     813   2016-03-24  5.498741e+08  0.017474
-       950   2016-10-07  5.087097e+08  0.016165
+HII    1878  2020-06-17  1.455987e+08  0.016361
+GD     950   2016-10-07  5.087097e+08  0.016165
 NOC    1656  2019-07-31  4.815767e+08  0.016002
 LMT    1050  2017-03-03  7.500000e+08  0.015874
 GD     2033  2021-01-28  6.120000e+08  0.015553
@@ -69,22 +77,28 @@ LMT    1465  2018-10-24  7.174108e+08  0.014054
 GD     528   2015-02-05  4.150000e+08  0.013294
        1531  2019-01-31  4.021638e+08  0.012984
 LMT    2857  2024-05-08  8.613332e+08  0.012747
+HII    2053  2021-02-26  1.171931e+08  0.012519
 GD     2538  2023-01-31  4.815789e+08  0.012519
        2613  2023-05-18  4.899598e+08  0.012433
        2834  2024-04-05  5.188284e+08  0.012274
-       691   2015-09-29  3.580000e+08  0.011604
-       1915  2020-08-10  4.282300e+08  0.010883
+HII    2239  2021-11-19  1.136943e+08  0.012146
+GD     691   2015-09-29  3.580000e+08  0.011604
+HII    2088  2021-04-19  1.071940e+08  0.011451
+GD     1915  2020-08-10  4.282300e+08  0.010883
        1494  2018-12-06  3.228557e+08  0.010424
        524   2015-01-30  3.016400e+08  0.009662
 LMT    1089  2017-04-28  3.968183e+08  0.008399
 GD     1640  2019-07-09  2.961000e+08  0.008181
        1122  2017-06-15  2.500000e+08  0.007974
-       2395  2022-07-07  2.801127e+08  0.007282
+HII    2254  2021-12-13  7.086633e+07  0.007570
+GD     2395  2022-07-07  2.801127e+08  0.007282
+HII    1841  2020-04-24  6.407642e+07  0.007200
 LMT    2470  2022-10-21  4.768140e+08  0.007112
 GD     2840  2024-04-15  2.968620e+08  0.007023
 LMT    1420  2018-08-21  3.563000e+08  0.006980
        1070  2017-03-31  3.069519e+08  0.006497
-       2390  2022-06-29  4.291743e+08  0.006401
+HII    2252  2021-12-09  6.042546e+07  0.006455
+LMT    2390  2022-06-29  4.291743e+08  0.006401
 GD     1897  2020-07-15  2.490000e+08  0.006328
        2201  2021-09-28  2.300000e+08  0.006065
 RTX    2146  2021-07-12  3.430373e+08  0.006062
@@ -94,80 +108,80 @@ NOC    2003  2020-12-14  1.771152e+08  0.005234
 LMT    746   2015-12-16  2.293810e+08  0.005030
 ```
 
-## Same contract, different amount (still counted, decision pending)
+## Same contract, different amount (only the first is in the main test)
 
 ```
 16 contracts 38 rows
 
 ### GD SPRDL1-18-C-0101
-  2017-12-27 $      9,806,330 0.03% MAIN | awarded a $9,806,330 firm-fixed-price contract for observation windows. This is a one-year contract with a one-year option period that was exercised at time of award. This was a sole-source acquisition using justification 10 U.S. Code 2304 (c)(1). Locations of performance are Michigan and Florida, with a Sept. 30, 2020, performa
-  2018-05-04 $     13,073,396 0.04% MAIN | awarded a $13,073,396 firm-fixed-price contract for display optoelectronics. This is a 20-month supply contract with one option period that was exercised at time of award. This was a sole-source acquisition using justification 10 U.S. Code. 2304 (c)(1), as stated in Federal Acquisition Regulation 6.302-1. Locations of performanc
+  2017-12-27 $      9,806,330 0.03% first | awarded a $9,806,330 firm-fixed-price contract for observation windows. This is a one-year contract with a one-year option period that was exercised at time of award. This was a sole-source acquisition using justification 10 U.S. Code 2304 (c)(1). Locations of performance are Michigan and Florida, with a Sept. 30, 2020, performa
+  2018-05-04 $     13,073,396 0.04% later | awarded a $13,073,396 firm-fixed-price contract for display optoelectronics. This is a 20-month supply contract with one option period that was exercised at time of award. This was a sole-source acquisition using justification 10 U.S. Code. 2304 (c)(1), as stated in Federal Acquisition Regulation 6.302-1. Locations of performanc
 
 ### GD W52P1J-17-C-0024
-  2017-03-29 $     63,675,285 0.20% MAIN | awarded a $63,675,285 firm-fixed-price contract for 120mm M1002 new production cartridges, 120mm M865 recapitalized cartridges, and 120mm M1002 recapitalized cartridges for 120mm tank training ammunition. Bids were solicited via the Internet with two received. Work will be performed in St. Petersburg, Florida, with an estimated 
-  2021-03-30 $     65,312,044 0.17% MAIN | awarded a $65,312,044 firm-fixed-price contract to procure 120 mm M1002 new production cartridges and 120 mm M865A1 new production cartridges for the 120 mm Tank Training Ammunition program. Bids were solicited via the internet with two received. Work will be performed in St. Petersburg, Florida, with an estimated completion dat
+  2017-03-29 $     63,675,285 0.20% first | awarded a $63,675,285 firm-fixed-price contract for 120mm M1002 new production cartridges, 120mm M865 recapitalized cartridges, and 120mm M1002 recapitalized cartridges for 120mm tank training ammunition. Bids were solicited via the Internet with two received. Work will be performed in St. Petersburg, Florida, with an estimated 
+  2021-03-30 $     65,312,044 0.17% later | awarded a $65,312,044 firm-fixed-price contract to procure 120 mm M1002 new production cartridges and 120 mm M865A1 new production cartridges for the 120 mm Tank Training Ammunition program. Bids were solicited via the internet with two received. Work will be performed in St. Petersburg, Florida, with an estimated completion dat
 
 ### HII N00024-16-C-2427
-  2016-06-30 $    272,467,161 3.88% MAIN | awarded a $272,467,161 fixed-price-incentive contract for the planning, advanced engineering, and procurement of long lead time material in support of one amphibious assault ship (LHA 8). This contract includes options, which, if exercised, would bring the cumulative value to $3,133,852,637. Work will be performed in Pascagoula,
-  2021-12-09 $     60,425,462 0.65% MAIN | awarded a $60,425,462 not-to-exceed undefinitized contract action for integration of four Joint Strike Fighter engineering change proposals in support of one amphibious assault ship (General Purpose) replacement (LHA(R)) Flight 1 Ship (LHA 8). Work will be performed in Pascagoula, Mississippi (72%); Chesapeake, Virginia (25%); a
+  2016-06-30 $    272,467,161 3.88% first | awarded a $272,467,161 fixed-price-incentive contract for the planning, advanced engineering, and procurement of long lead time material in support of one amphibious assault ship (LHA 8). This contract includes options, which, if exercised, would bring the cumulative value to $3,133,852,637. Work will be performed in Pascagoula,
+  2021-12-09 $     60,425,462 0.65% later | awarded a $60,425,462 not-to-exceed undefinitized contract action for integration of four Joint Strike Fighter engineering change proposals in support of one amphibious assault ship (General Purpose) replacement (LHA(R)) Flight 1 Ship (LHA 8). Work will be performed in Pascagoula, Mississippi (72%); Chesapeake, Virginia (25%); a
 
 ### HII N00024-20-C-2437
-  2020-04-30 $    187,469,732 2.11% MAIN | awarded an $187,469,732 not-to-exceed undefinitized contract action for long lead time material and associated engineering and design activities in support of one Amphibious Assault Ship Replacement (LHA(R)) Flight 1 Ship and LHA 9. Work will be performed in Pascagoula, Mississippi (33%); Beloit, Wisconsin (23%); Brunswick, Geor
-  2020-05-15 $     16,931,540 0.19% MAIN | awarded $16,931,540 for a not-to-exceed, undefinitized contract action for long-lead-time material in support of one Amphibious Assault Ship (General Purpose) Replacement (LHA(R)) Flight 1 ship (LHA 9). Work will be performed in Erie, Pennsylvania (47%); Tacoma, Washington (22%), Pascagoula, Mississippi (17%); Sheffield, United 
-  2020-06-17 $    145,598,728 1.64% MAIN | awarded $145,598,728 for a not-to-exceed, undefinitized contract action for long lead time material in support of one Amphibious Assault Ship (General Purpose) Replacement (LHA(R)) and Flight 1 Ship (LHA 9). Work will be performed in Milwaukee, Wisconsin (42%); Baltimore, Maryland (24%); Pascagoula, Mississippi (17%); Cranberry 
-  2021-02-26 $     80,245,393 0.86% MAIN | awarded an $80,245,393 not-to-exceed undefinitized contract action for long lead time material (LLTM) in support of one Amphibious Assault Ship (General Purpose) Replacement (LHA(R)) Flight 1 Ship (LHA 9). This action will be the fourth increment of LLTM awarded to Huntington Ingalls Industries under contract N00024-20-C-2437. W
-  2021-04-19 $    107,194,022 1.15% MAIN | awarded a $107,194,022 not-to-exceed, undefinitized contract action for long lead-time material (LLTM) in support of one Amphibious Assault Ship Replacement (LHA(R)) Flight 1 Ship (LHA 9). This action will be the fifth increment of LLTM awarded to Huntington Ingalls Industries under contract N00024-20-C-2437. Work will be perfor
-  2021-11-19 $    113,694,258 1.21% MAIN | awarded an $113,694,258 not-to-exceed undefinitized contract action for long lead time material (LLTM) in support of one amphibious assault ship (general purpose) replacement (LHA(R)) Flight 1 Ship (LHA 9). This action will be the sixth increment of LLTM awarded to HII under contract N00024-20-C-2437 executed on April 30, 2020. 
-  2021-12-13 $     70,866,327 0.76% MAIN | awarded a $70,866,327 not-to-exceed, undefinitized contract action for long lead time material (LLTM) in support of one amphibious assault ship (general purpose) replacement (LHA(R)) Flight 1 Ship (LHA 9). This action will be the seventh increment of LLTM awarded to HII under contract (N00024-20-C-2437) executed on April 30, 202
+  2020-04-30 $    187,469,732 2.11% first | awarded an $187,469,732 not-to-exceed undefinitized contract action for long lead time material and associated engineering and design activities in support of one Amphibious Assault Ship Replacement (LHA(R)) Flight 1 Ship and LHA 9. Work will be performed in Pascagoula, Mississippi (33%); Beloit, Wisconsin (23%); Brunswick, Geor
+  2020-05-15 $     16,931,540 0.19% later | awarded $16,931,540 for a not-to-exceed, undefinitized contract action for long-lead-time material in support of one Amphibious Assault Ship (General Purpose) Replacement (LHA(R)) Flight 1 ship (LHA 9). Work will be performed in Erie, Pennsylvania (47%); Tacoma, Washington (22%), Pascagoula, Mississippi (17%); Sheffield, United 
+  2020-06-17 $    145,598,728 1.64% later | awarded $145,598,728 for a not-to-exceed, undefinitized contract action for long lead time material in support of one Amphibious Assault Ship (General Purpose) Replacement (LHA(R)) and Flight 1 Ship (LHA 9). Work will be performed in Milwaukee, Wisconsin (42%); Baltimore, Maryland (24%); Pascagoula, Mississippi (17%); Cranberry 
+  2021-02-26 $     80,245,393 0.86% later | awarded an $80,245,393 not-to-exceed undefinitized contract action for long lead time material (LLTM) in support of one Amphibious Assault Ship (General Purpose) Replacement (LHA(R)) Flight 1 Ship (LHA 9). This action will be the fourth increment of LLTM awarded to Huntington Ingalls Industries under contract N00024-20-C-2437. W
+  2021-04-19 $    107,194,022 1.15% later | awarded a $107,194,022 not-to-exceed, undefinitized contract action for long lead-time material (LLTM) in support of one Amphibious Assault Ship Replacement (LHA(R)) Flight 1 Ship (LHA 9). This action will be the fifth increment of LLTM awarded to Huntington Ingalls Industries under contract N00024-20-C-2437. Work will be perfor
+  2021-11-19 $    113,694,258 1.21% later | awarded an $113,694,258 not-to-exceed undefinitized contract action for long lead time material (LLTM) in support of one amphibious assault ship (general purpose) replacement (LHA(R)) Flight 1 Ship (LHA 9). This action will be the sixth increment of LLTM awarded to HII under contract N00024-20-C-2437 executed on April 30, 2020. 
+  2021-12-13 $     70,866,327 0.76% later | awarded a $70,866,327 not-to-exceed, undefinitized contract action for long lead time material (LLTM) in support of one amphibious assault ship (general purpose) replacement (LHA(R)) Flight 1 Ship (LHA 9). This action will be the seventh increment of LLTM awarded to HII under contract (N00024-20-C-2437) executed on April 30, 202
 
 ### LMT FA8553-20-C-0001
-  2019-10-24 $     12,437,030 0.02% MAIN | awarded a not-to-exceed $12,437,030 undefinitized contractual action contract for C-130-J support. The contract will provide long term sustainment (LTS) for France's C-130-J aircraft. Critical components of LTS support include program management support; spares, supply support services; support equipment; diminishing manufacturi
-  2021-05-05 $     51,000,000 0.08% MAIN | awarded a $51,000,000 firm-fixed-price, cost-plus-fixed-fee contract in support of the French Air Force for long-term sustainment of C-130 aircraft. This contract provides for the program management, field service representatives, travel and per diem, data, replenishment of spares and other sustainment tasks. Work will be perfor
+  2019-10-24 $     12,437,030 0.02% first | awarded a not-to-exceed $12,437,030 undefinitized contractual action contract for C-130-J support. The contract will provide long term sustainment (LTS) for France's C-130-J aircraft. Critical components of LTS support include program management support; spares, supply support services; support equipment; diminishing manufacturi
+  2021-05-05 $     51,000,000 0.08% later | awarded a $51,000,000 firm-fixed-price, cost-plus-fixed-fee contract in support of the French Air Force for long-term sustainment of C-130 aircraft. This contract provides for the program management, field service representatives, travel and per diem, data, replenishment of spares and other sustainment tasks. Work will be perfor
 
 ### LMT HQ0147-16-C-0011
-  2015-10-21 $    784,289,883 1.72% MAIN | awarded a $784,289,883 fixed-price incentive contract with options to develop, deploy, test, and operate a Long Range Discrimination Radar (LRDR). The LRDR will provide persistent discrimination capability to the Ballistic Missile Defense system to support the defense of the homeland. Work will be performed in Moorestown, New Je
-  2024-06-28 $    122,449,643 0.18% MAIN | awarded a noncompetitive, cost-plus-incentive-fee, and cost-plus-fixed-fee contract with a total value of $122,449,643. Under this contract extension, Lockheed Martin will continue systems development, sustainment, and test support of the Long-Range Discrimination Radar. The work will be performed in Moorestown, New Jersey; and 
-  2024-11-22 $      9,325,795 0.01% MAIN | awarded a noncompetitive, firm-fixed-price contract with a total value of $9,325,795. Under this contract, Lockheed Martin will provide sustainment spares in support of the Long-Range Discrimination Radar. The work will be performed in Moorestown, New Jersey; Clearwater Florida; and Clear, Alaska. The performance period is Nov. 
+  2015-10-21 $    784,289,883 1.72% first | awarded a $784,289,883 fixed-price incentive contract with options to develop, deploy, test, and operate a Long Range Discrimination Radar (LRDR). The LRDR will provide persistent discrimination capability to the Ballistic Missile Defense system to support the defense of the homeland. Work will be performed in Moorestown, New Je
+  2024-06-28 $    122,449,643 0.18% later | awarded a noncompetitive, cost-plus-incentive-fee, and cost-plus-fixed-fee contract with a total value of $122,449,643. Under this contract extension, Lockheed Martin will continue systems development, sustainment, and test support of the Long-Range Discrimination Radar. The work will be performed in Moorestown, New Jersey; and 
+  2024-11-22 $      9,325,795 0.01% later | awarded a noncompetitive, firm-fixed-price contract with a total value of $9,325,795. Under this contract, Lockheed Martin will provide sustainment spares in support of the Long-Range Discrimination Radar. The work will be performed in Moorestown, New Jersey; Clearwater Florida; and Clear, Alaska. The performance period is Nov. 
 
 ### LMT N00019-18-C-1004
-  2017-11-09 $     34,622,661 0.07% MAIN | awarded a $34,622,661 cost-plus-fixed-fee contract for weapons capabilities technology maturation and risk reduction pre-engineering, manufacturing and development activities for dual-capability F-35 Lightning II joint strike fighter aircraft and small-diameter bomb 2 (SDB-II) in support of the Marine Corps and Air Force. Work w
-  2018-04-02 $    211,295,230 0.41% MAIN | awarded a $211,295,230 cost-plus-fixed-fee contract for Block 4.1 common capabilities pre-modernization efforts in support of the F-35 Lightning II preliminary design review in support of the Air Force and international partners. Work will be performed in Fort Worth, Texas, and is expected to be completed in July 2019. Fiscal 20
+  2017-11-09 $     34,622,661 0.07% first | awarded a $34,622,661 cost-plus-fixed-fee contract for weapons capabilities technology maturation and risk reduction pre-engineering, manufacturing and development activities for dual-capability F-35 Lightning II joint strike fighter aircraft and small-diameter bomb 2 (SDB-II) in support of the Marine Corps and Air Force. Work w
+  2018-04-02 $    211,295,230 0.41% later | awarded a $211,295,230 cost-plus-fixed-fee contract for Block 4.1 common capabilities pre-modernization efforts in support of the F-35 Lightning II preliminary design review in support of the Air Force and international partners. Work will be performed in Fort Worth, Texas, and is expected to be completed in July 2019. Fiscal 20
 
 ### LMT N00019-19-C-0010
-  2018-11-15 $     83,100,000 0.16% MAIN | awarded a not-to-exceed value $83,100,000 undefinitized contract action. This contract provides for the development, integration, certification, and testing of dual capable aircraft capability to include hardware and software into the Air Force F-35A. Work will be performed in Fort Worth, Texas (70 percent); Edwards Air Force Ba
-  2019-06-07 $  1,808,545,655 3.36% MAIN | awarded a $1,808,545,655 cost-plus-incentive-fee, cost-plus-award-fee, cost-plus-fixed-fee contract for continued design maturation and development of Block 4 capabilities in support of the F-35 Lightning II Phase 2.3 Pre-Modernization for the Air Force, Navy, Marine Corps; and non-U.S. Department of Defense (DoD) participants. 
+  2018-11-15 $     83,100,000 0.16% first | awarded a not-to-exceed value $83,100,000 undefinitized contract action. This contract provides for the development, integration, certification, and testing of dual capable aircraft capability to include hardware and software into the Air Force F-35A. Work will be performed in Fort Worth, Texas (70 percent); Edwards Air Force Ba
+  2019-06-07 $  1,808,545,655 3.36% later | awarded a $1,808,545,655 cost-plus-incentive-fee, cost-plus-award-fee, cost-plus-fixed-fee contract for continued design maturation and development of Block 4 capabilities in support of the F-35 Lightning II Phase 2.3 Pre-Modernization for the Air Force, Navy, Marine Corps; and non-U.S. Department of Defense (DoD) participants. 
 
 ### LMT N00019-20-C-0009
-  2019-11-26 $    327,950,000 0.61% MAIN | awarded a $327,950,000 fixed-price-incentive-firm-target advance acquisition contract to procure long lead material, parts and components in support of the Lot 15 production and delivery of 48 F-35A Lightning II aircraft for the Air Force. Work will be performed in Fort Worth, Texas (35%); El Segundo, California (25%); Warton, U
-  2019-12-31 $    172,210,000 0.32% MAIN | awarded a not-to-exceed $172,210,000 fixed-price-incentive-firm target, advance acquisition contract. This contract procures long lead materials, parts components and effort for the production of 28 lot 15 F-35 aircraft for the Navy and Marine Corps. Work will be performed at Fort Worth, Texas (35%), El Segundo, California (25%)
+  2019-11-26 $    327,950,000 0.61% first | awarded a $327,950,000 fixed-price-incentive-firm-target advance acquisition contract to procure long lead material, parts and components in support of the Lot 15 production and delivery of 48 F-35A Lightning II aircraft for the Air Force. Work will be performed in Fort Worth, Texas (35%); El Segundo, California (25%); Warton, U
+  2019-12-31 $    172,210,000 0.32% later | awarded a not-to-exceed $172,210,000 fixed-price-incentive-firm target, advance acquisition contract. This contract procures long lead materials, parts components and effort for the production of 28 lot 15 F-35 aircraft for the Navy and Marine Corps. Work will be performed at Fort Worth, Texas (35%), El Segundo, California (25%)
 
 ### LMT N00019-21-C-0020
-  2020-12-28 $  1,287,572,649 2.15% MAIN | awarded a $1,287,572,649 cost-plus-fixed-fee, cost-plus-incentive-fee, fixed-price-incentive-firm undefinitized contract. This contract procures recurring logistics services, including ground maintenance activities, action request resolution, depot activation activities, automatic logistics information system operations and main
-  2021-06-30 $  1,803,683,878 2.76% MAIN | awarded a not-to-exceed $1,803,683,878 cost-plus-fixed-fee, cost-plus-incentive-fee, and fixed-price-incentive-firm undefinitized contract action. This contract provides for the procurement of recurring logistics services for delivered F-35 Lightning II Joint Strike Fighter air systems in support of the Air Force, Marine Corps, 
+  2020-12-28 $  1,287,572,649 2.15% first | awarded a $1,287,572,649 cost-plus-fixed-fee, cost-plus-incentive-fee, fixed-price-incentive-firm undefinitized contract. This contract procures recurring logistics services, including ground maintenance activities, action request resolution, depot activation activities, automatic logistics information system operations and main
+  2021-06-30 $  1,803,683,878 2.76% later | awarded a not-to-exceed $1,803,683,878 cost-plus-fixed-fee, cost-plus-incentive-fee, and fixed-price-incentive-firm undefinitized contract action. This contract provides for the procurement of recurring logistics services for delivered F-35 Lightning II Joint Strike Fighter air systems in support of the Air Force, Marine Corps, 
 
 ### LMT N00030-16-C-0100
-  2016-07-14 $     21,750,000 0.05% MAIN | awarded a $21,750,000 unpriced-letter contract for long lead material and the labor, planning and scheduling necessary to support the fiscal 2017 Trident II D5 missile production schedule. Work will be performed at Sunnyvale, California, with an expected completion date of Sept. 30, 2021. Fiscal 2016 weapons procurement (Navy) c
-  2017-08-09 $     22,150,000 0.05% MAIN | awarded a $22,150,000 unpriced-letter contract for long lead material and the labor, planning and scheduling necessary to support the fiscal 2018 Trident II D5 missile production schedule. Work will be performed at Sunnyvale, California, with an expected completion date of Sept. 30, 2022. Fiscal 2017 weapons procurement (Navy) f
+  2016-07-14 $     21,750,000 0.05% first | awarded a $21,750,000 unpriced-letter contract for long lead material and the labor, planning and scheduling necessary to support the fiscal 2017 Trident II D5 missile production schedule. Work will be performed at Sunnyvale, California, with an expected completion date of Sept. 30, 2021. Fiscal 2016 weapons procurement (Navy) c
+  2017-08-09 $     22,150,000 0.05% later | awarded a $22,150,000 unpriced-letter contract for long lead material and the labor, planning and scheduling necessary to support the fiscal 2018 Trident II D5 missile production schedule. Work will be performed at Sunnyvale, California, with an expected completion date of Sept. 30, 2022. Fiscal 2017 weapons procurement (Navy) f
 
 ### NOC FA8726-17-C-0011
-  2017-07-12 $     41,295,387 0.17% MAIN | awarded a $41,295,387 firm-fixed-price, cost-reimbursable contract in support of the Battlefield Airborne Communications Node E-11A platform maintenance requirement. This contract provides for logistics product support for four E-11A modified Bombardier BD-700 Global aircraft, as well as subsystems and support equipment in suppo
-  2019-01-22 $     44,428,104 0.17% MAIN | awarded a $44,428,104 service firm-fixed-price, cost-reimbursable contract in support of the Battlefield Airborne Communications Node E-11A platform maintenance requirement. This contract provides for logistics product support for four E-11A modified Bombardier BD-700 Global aircraft, as well as subsystems and support equipment 
+  2017-07-12 $     41,295,387 0.17% first | awarded a $41,295,387 firm-fixed-price, cost-reimbursable contract in support of the Battlefield Airborne Communications Node E-11A platform maintenance requirement. This contract provides for logistics product support for four E-11A modified Bombardier BD-700 Global aircraft, as well as subsystems and support equipment in suppo
+  2019-01-22 $     44,428,104 0.17% later | awarded a $44,428,104 service firm-fixed-price, cost-reimbursable contract in support of the Battlefield Airborne Communications Node E-11A platform maintenance requirement. This contract provides for logistics product support for four E-11A modified Bombardier BD-700 Global aircraft, as well as subsystems and support equipment 
 
 ### NOC HQ0857-20-9-0003
-  2019-10-29 $     20,000,000 0.07% MAIN | awarded a firm-fixed-price prototype award with a total value of $20,000,000 through the Missile Defense Agency's authority under 10 U.S. Code § 2371b. This prototype award was competitively solicited via publication through the Space Enterprise Consortium Other Transaction Agreement between Space and Missile Systems Center and 
-  2021-01-22 $    155,030,206 0.46% MAIN | awarded a firm-fixed-price prototype award with a total value of $155,030,206 through the Missile Defense Agency’s authority under 10 U.S. Code § 2371b. This prototype award was competitively solicited among awardees of the Hypersonic and Ballistic Tracking Space Sensor Phase IIA effort, which was competitively awarded as a prot
+  2019-10-29 $     20,000,000 0.07% first | awarded a firm-fixed-price prototype award with a total value of $20,000,000 through the Missile Defense Agency's authority under 10 U.S. Code § 2371b. This prototype award was competitively solicited via publication through the Space Enterprise Consortium Other Transaction Agreement between Space and Missile Systems Center and 
+  2021-01-22 $    155,030,206 0.46% later | awarded a firm-fixed-price prototype award with a total value of $155,030,206 through the Missile Defense Agency’s authority under 10 U.S. Code § 2371b. This prototype award was competitively solicited among awardees of the Hypersonic and Ballistic Tracking Space Sensor Phase IIA effort, which was competitively awarded as a prot
 
 ### NOC N32253-25-C-0003
-  2024-11-26 $      7,949,426 0.02% MAIN | awarded a $7,949,426 firm-fixed-price contract for maintenance repair and of a Virginia class submarine. Work will be performed at Joint Base Pearl Harbor-Hickam, Hawaii, and is expected to be completed by July 2026. Fiscal 2025 operations and maintenance (Navy) funds in the amount of $7,949,426 will be obligated at the time of 
-  2024-12-02 $      7,929,826 0.02% MAIN | awarded a $7,929,826 firm-fixed-price contract for maintenance repair and of a Virginia class submarine. Work will be performed at Joint Base Pearl Harbor-Hickam, Hawaii, and is expected to be completed by July 2026. Fiscal 2025 operations and maintenance (Navy) funds in the amount of $7,949,426 will be obligated at the time of 
+  2024-11-26 $      7,949,426 0.02% first | awarded a $7,949,426 firm-fixed-price contract for maintenance repair and of a Virginia class submarine. Work will be performed at Joint Base Pearl Harbor-Hickam, Hawaii, and is expected to be completed by July 2026. Fiscal 2025 operations and maintenance (Navy) funds in the amount of $7,949,426 will be obligated at the time of 
+  2024-12-02 $      7,929,826 0.02% later | awarded a $7,929,826 firm-fixed-price contract for maintenance repair and of a Virginia class submarine. Work will be performed at Joint Base Pearl Harbor-Hickam, Hawaii, and is expected to be completed by July 2026. Fiscal 2025 operations and maintenance (Navy) funds in the amount of $7,949,426 will be obligated at the time of 
 
 ### RTX N00019-26-C-0112
-  2025-11-28 $  1,606,190,091 1.99% MAIN | awarded a not-to-exceed $1,606,190,091 cost, cost-plus-fixed-fee, cost-plus-incentive-fee, and fixed-price-incentive-fee undefinitized contract for recurring sustainment support, program management, financial and administrative activities, propulsion integration, replenishment spare part buys, engineering support, material manag
-  2026-11-25 $  2,525,033,340 2.85% MAIN | awarded a $2,525,033,340 undefinitized contract action with cost-plus-fixed-fee, cost-plus-incentive-fee, cost, and fixed-price-incentive-fee contract line items for F135 propulsion-system sustainment supporting F-35 Lightning II aircraft (N0001926C0112). The effort provides global unit- and depot-level maintenance, repair, engi
+  2025-11-28 $  1,606,190,091 1.99% first | awarded a not-to-exceed $1,606,190,091 cost, cost-plus-fixed-fee, cost-plus-incentive-fee, and fixed-price-incentive-fee undefinitized contract for recurring sustainment support, program management, financial and administrative activities, propulsion integration, replenishment spare part buys, engineering support, material manag
+  2026-11-25 $  2,525,033,340 2.85% later | awarded a $2,525,033,340 undefinitized contract action with cost-plus-fixed-fee, cost-plus-incentive-fee, cost, and fixed-price-incentive-fee contract line items for F135 propulsion-system sustainment supporting F-35 Lightning II aircraft (N0001926C0112). The effort provides global unit- and depot-level maintenance, repair, engi
 
 ### RTX W9124P-19-9-0001
-  2022-07-13 $    353,930,171 0.55% MAIN | awarded a $353,930,171 cost-plus-fixed-fee contract to procure additional lower tier air and missile defense sensor radar prototypes. Bids were solicited via the internet with two received. Work will be performed in Huntsville and Redstone Arsenal, Alabama; Tuscon, Arizona; Anaheim Hills, El Segundo and San Diego, California; Fo
-  2022-10-25 $    122,000,000 0.19% MAIN | awarded a $122,000,000 cost-plus-fixed-fee contract for the Lower Tier Air and Missile Defense Sensor pre-planned product improvement Increment III effort. Bids were solicited via the internet with two received. Work will be performed in Huntsville and Redstone Arsenal, Alabama; Tucson, Arizona; Anaheim Hills, El Segundo and San
+  2022-07-13 $    353,930,171 0.55% first | awarded a $353,930,171 cost-plus-fixed-fee contract to procure additional lower tier air and missile defense sensor radar prototypes. Bids were solicited via the internet with two received. Work will be performed in Huntsville and Redstone Arsenal, Alabama; Tuscon, Arizona; Anaheim Hills, El Segundo and San Diego, California; Fo
+  2022-10-25 $    122,000,000 0.19% later | awarded a $122,000,000 cost-plus-fixed-fee contract for the Lower Tier Air and Missile Defense Sensor pre-planned product improvement Increment III effort. Bids were solicited via the internet with two received. Work will be performed in Huntsville and Redstone Arsenal, Alabama; Tucson, Arizona; Anaheim Hills, El Segundo and San
 ```
 
 ## 30 largest events before the holdout
@@ -242,11 +256,9 @@ LMT    746   2015-12-16  2.293810e+08  0.005030
 
 > **W900KK-17-C-0040** Lockheed Martin Corp., Orlando, Florida, was awarded a $55,500,000 firm-fixed-price foreign military sales (Saudi Arabia) contract for the design, development, testing, managing, documenting, installing, and providing hardware, software, spares, and training for Saudi Arabian Ministry National Guard live fire ranges. Bids were solicited via the Internet with one received. Work will be performed in Orlando, Florida, with an estimated completion date of June 14, 2022. Fiscal 2010 other funds in the amount of $55,500,000 were obligated at the time of the award. U.S. Army Program Executive Office Simulation, Training and Instrumentation, Orlando, Florida, is the contracting activity (W900KK-17-C-0040).
 
-### 18. LMT 2024-06-28 day0 2024-07-01 $5,400,752,641 7.99% stale=False
+### 18. LMT 2024-06-28 day0 2024-07-01 $5,278,302,998 7.81% stale=False
 
 > **W31P4Q-24-C-0022** Lockheed Martin Corp., Grand Prairie, Texas, was awarded a $5,278,302,998 firm-fixed-price contract for Phased Array Tracking Radar to Intercept on Target Advanced Capability-3. Bids were solicited via the internet with one received. Work will be performed in Huntsville, Alabama; Clearwater, Florida; East Aurora, New York; Rocket Center, West Virginia; Vergennes, Vermont; Hollister, California; Wichita, Kansas; Lake Mary, Florida; Pinellas Park, Florida; Foothill Ranch, California; Ronkonkoma, New York; Camden, Arkansas; Chelmsford, Massachusetts; Lufkin, Texas; Ocala, Florida; Archibald, Pennsylvania; Lincoln, Nebraska; and Grand Prairie, Texas, with an estimated completion date of June 30, 2027. Fiscal 2024 missile procurement, Army funds and Foreign Military Sales funds in the amount of $5,278,302,998 were obligated at the time of the award. Army Contracting Command, Redstone Arsenal, Alabama, is the contracting activity (W31P4Q-24-C-0022).
-
-> **HQ0147-16-C-0011** Lockheed Martin Corp., Moorestown, New Jersey, is being awarded a noncompetitive, cost-plus-incentive-fee, and cost-plus-fixed-fee contract with a total value of $122,449,643. Under this contract extension, Lockheed Martin will continue systems development, sustainment, and test support of the Long-Range Discrimination Radar. The work will be performed in Moorestown, New Jersey; and Clear, Alaska. The performance period is July 1, 2024, to March 31, 2027. Fiscal 2024 research, development, test and evaluation funds in the amount of $122,449,643 are being obligated on this award. The Missile Defense Agency, Redstone Arsenal, Alabama, is the contracting activity (HQ0147-16-C-0011).
 
 ### 19. KTOS 2014-12-10 day0 2014-12-11 $72,367,482 7.61% stale=False
 
