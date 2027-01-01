@@ -41,6 +41,11 @@ def new_d_contracts(matched):
     return df[df.value > 0]
 
 
+def with_later_announcements(matched):
+    """Main test plus later announcements of a contract with another amount. Secondary check only."""
+    return main_test(matched.assign(is_existing_contract=matched.is_existing_contract & ~matched.is_later))
+
+
 def large_excluded(matched, revenue, calendar):
     """Day 0 of every award left out of the main test that is itself at least CUTOFF of revenue."""
     df = matched[matched[EXCLUDED_AWARDS].any(axis=1) & ~matched.is_notice & ~matched.is_repeat].copy()
@@ -98,7 +103,9 @@ def main():
     calendar, main_contracts = trading_days(), main_test(matched)
     with_d = pd.concat([main_contracts, new_d_contracts(matched)])
     for title, chosen, path in (("MAIN TEST", main_contracts, "data/event_list.csv"),
-                                ("SECONDARY: D CONTRACTS INCLUDED", with_d, "data/event_list_with_d.csv")):
+                                ("SECONDARY: D CONTRACTS INCLUDED", with_d, "data/event_list_with_d.csv"),
+                                ("SECONDARY: LATER ANNOUNCEMENTS INCLUDED", with_later_announcements(matched),
+                                 "data/event_list_with_later.csv")):
         print(f"\n{title}")
         events = event_list(chosen, matched, revenue, calendar)
         events.to_csv(path, index=False)

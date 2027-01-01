@@ -14,10 +14,10 @@ announcement, on the first trading session after it, or over the following month
   modifications, orders and actions under an existing contract, ceilings, shared awards, correction
   notices, repeats, and awards with no clear value. Not-to-exceed awards are kept.
 - **Ceilings** include every new contract whose own number has type D (such as W91CRB-24-D-0011) and every
-  award whose funding is "determined with each order". An order under a type D contract counts as an
-  action under an existing contract.
-- **Repeats:** if a company's contract number is announced again with the same amount, only the first
-  announcement counts.
+  award whose funding is "determined with each order". An award whose own number has type F is
+  an order, so it counts as an action under an existing contract, even if the parent contract is not named.
+- **Repeats:** only the first announcement of a company's contract number counts. A later one with the same
+  amount is a repeat. A later one with another amount is an action under an existing contract.
 - **Cost-share awards** count only the government's share, when the text states it.
 - **Surprise score:** contract value / latest annual revenue filed with the SEC *before* the
   announcement date. The first published figure is used, never a later restatement.
@@ -68,12 +68,14 @@ Results are shown with and without marked events. The main result keeps them.
 
 | Group | Big events | Before | Reaction | After |
 |---|---|---|---|---|
-| Large companies, main result | 182 | 156 | 182 | 114 |
-| ... without large excluded awards | | 109 | 160 | 28 |
+| Large companies, main result | 173 | 150 | 173 | 111 |
+| ... without large excluded awards | | 105 | 151 | 27 |
 | KTOS and AVAV | 32 | 30 | 32 | 29 |
 | ... without large excluded awards | | 29 | 32 | 19 |
-| Secondary check with D contracts: large companies | 321 | 266 | 321 | 170 |
+| Secondary check with D contracts: large companies | 310 | 260 | 310 | 167 |
 | Secondary check with D contracts: KTOS and AVAV | 49 | 47 | 49 | 43 |
+| Secondary check with later announcements: large companies | 181 | 156 | 181 | 114 |
+| Secondary check with later announcements: KTOS and AVAV | 32 | 30 | 32 | 29 |
 
 Two big events lose their after window because it would run into the holdout.
 
@@ -114,6 +116,7 @@ None of these can change a verdict, and all are reported whatever they show:
 - all events, including overlapping ones
 - without events marked for a large excluded award
 - with new type D contracts won by one company added, at their stated ceiling (`event_list_with_d.csv`)
+- with later announcements of the same contract kept when the amount differs (`event_list_with_later.csv`)
 - without events in the merger periods (`stale_revenue`)
 - SPY instead of ITA
 - KTOS and AVAV on their own
@@ -150,7 +153,7 @@ None of these can change a verdict, and all are reported whatever they show:
   Eight impossible or doubtful award dates are logged and never used as event dates.
 - **Parsing.** Flags come from wording rules. Two hand-checks of 30 rows found errors, which were
   fixed, but some surely remain.
-- **Few clean events.** Only 28 large-company after windows have no large excluded award, and 4 of
+- **Few clean events.** Only 27 large-company after windows have no large excluded award, and 4 of
   them are LMT. That check can only detect a large effect.
 - **Surprise is a proxy.** A large contract may be fully expected. The score measures size, not news.
 - **Busy dates.** Announcements bunch up at the end of September, when several companies have events
@@ -172,4 +175,7 @@ holdout, large companies / KTOS and AVAV, after each step.
 | 2027-01-01 | Cost-share awards use the government's share. Changes KTOS 2016-07-08 ($40.8 to $7.3 million) and LMT 2016-12-23 ($35.7 to $21.3 million). Made before any returns. | The rest is the company's own money. | 182 / 32 |
 | 2027-01-01 | Added a secondary check that includes D contracts. Made before any returns. | Shows whether leaving them out matters. It cannot change a verdict. | 321 / 49 in that check |
 | 2027-01-01 | Checked RTX adjusted prices around 2020-04-03, no change needed. Only 2020-03-31 to 2020-04-08 was read. Made before any event returns. | The $40.58 adjustment equals half an Otis share ($47.32) plus one Carrier share ($16.92) at that day's close. | no change |
-
+| 2027-01-01 | A later announcement of the same contract number with another amount is an action under an existing contract. Made before any returns. | Only the first announcement opens the contract. Example: HII N00024-20-C-2437, whose later texts say "fourth increment" and so on. | 174 / 32 |
+| 2027-01-01 | Awards whose own number has type F are actions under an existing contract, even if the parent is not named. Made before any returns. | Type F means an order. One big event leaves: HII 2020-04-24. | 173 / 32 |
+| 2027-01-01 | Added a secondary check that keeps later announcements when the amount differs. Made before any returns. | Shows whether leaving them out matters. It cannot change a verdict. | 181 / 32 in that check |
+| 2027-01-01 | The two rules above also apply to the secondary check with D contracts. Made before any returns. | Same rules everywhere. | 310 / 49 in that check |

@@ -2,9 +2,10 @@
 import pandas as pd
 import pytest
 
-from contract_surprise.events import new_d_contracts
+from contract_surprise.events import new_d_contracts, with_later_announcements
 from contract_surprise.match import mark_repeats
 from contract_surprise.parse import contract_number, number_type, parse_award
+from contract_surprise.surprise import main_test
 
 ACTIVITY = " Army Contracting Command, Redstone Arsenal, Alabama, is the contracting activity "
 EACH = " Work locations and funding will be determined with each order."
@@ -73,10 +74,28 @@ def row(date, value="10", number="W1-C", **kw):
             "is_notice": "False", **kw}
 
 
-def test_only_a_later_announcement_with_the_same_amount_is_a_repeat():
+def test_only_the_first_announcement_of_a_contract_counts():
     rows = [row("2020-01-01"), row("2020-01-02"), row("2020-01-03", value="11"), row("2020-01-04", number="W2-C"),
-            row("2020-01-05", number=""), row("2020-01-06", number=""), row("2020-01-07", is_modification="True")]
-    assert mark_repeats(pd.DataFrame(rows)).is_repeat.tolist() == [False, True] + [False] * 5
+            row("2020-01-05", number=""), row("2020-01-06", number=""), row("2020-01-07", is_modification="True"),
+            row("2020-01-08", value="11"), row("2020-01-09", ticker="HII", value="12")]
+    m = mark_repeats(pd.DataFrame(rows))
+    assert m.index[m.is_repeat].tolist() == [1, 7]
+    assert m.index[m.is_later].tolist() == [2]
+    assert m.index[m.is_existing_contract].tolist() == [2]
+
+
+def test_an_order_number_alone_is_an_existing_contract():
+    assert award("a $9,000,000 contract for training.", "FA8621-20-F-6258")["is_existing_contract"]
+    assert not award("a $9,000,000 contract for training.", "FA8621-20-C-6258")["is_existing_contract"]
+    assert not award("a $9,000,000 contract for training.")["is_existing_contract"]
+
+
+def test_later_increments_are_out_of_the_main_test_but_in_the_secondary_check():
+    m = pd.read_csv("data/matched.csv")
+    dates = lambda df: df[df.contract_number == "N00024-20-C-2437"].date.tolist()
+    assert dates(main_test(m)) == ["2020-04-30"]
+    assert dates(with_later_announcements(m)) == ["2020-04-30", "2020-05-15", "2020-06-17", "2021-02-26",
+                                                  "2021-04-19", "2021-11-19", "2021-12-13"]
 
 
 @pytest.mark.parametrize("ticker,first,second", [("GD", "2015-09-28", "2015-09-29"), ("AVAV", "2018-09-14", "2018-09-21"),

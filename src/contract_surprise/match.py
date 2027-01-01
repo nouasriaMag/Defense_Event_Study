@@ -70,11 +70,19 @@ def comparable(df):
 
 
 def mark_repeats(df):
-    """is_repeat: same company, contract number and amount as an earlier announcement."""
+    """Only the first announcement of a contract counts. Needs the same company and contract number.
+
+    is_repeat: announced earlier with the same amount.
+    is_later: announced earlier, only with other amounts. Becomes an action under an existing contract."""
     amount = df.own_value.where(df.own_value != "", df.value).where(lambda v: v != "", df.ceiling_value)
     d = df.assign(amount=amount)[comparable(df) & (amount != "")]
     first = d.groupby(["ticker", "contract_number", "amount"]).date.transform("min")
-    return df.assign(is_repeat=(d.date > first).reindex(df.index, fill_value=False))
+    repeat = (d.date > first).reindex(df.index, fill_value=False)
+    later = (d.date > d.groupby(["ticker", "contract_number"]).date.transform("min")).reindex(
+        df.index, fill_value=False)
+    existing = df.is_existing_contract.astype(str) == "True"
+    later &= ~repeat & ~existing
+    return df.assign(is_repeat=repeat, is_later=later, is_existing_contract=existing | later)
 
 
 def main():
@@ -102,6 +110,7 @@ def main():
     print(known.ticker.value_counts().to_string())
     print(f"{known.stale_revenue.sum()} rows flagged stale_revenue (kept, not dropped)")
     print(f"{known.is_repeat.sum()} rows announce a contract again with the same amount")
+    print(f"{known.is_later.sum()} rows announce a contract again with another amount")
     print(f"{len(names)} unmatched names, {names.looks_related.sum()} look related")
 
 
