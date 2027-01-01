@@ -1,4 +1,4 @@
-
+#include <limits>
 #include "engine.hpp"
 
 #include "support.hpp"
@@ -14,12 +14,12 @@ std::vector<double> window_sums(std::span<const double> daily, Window window) {
     
     for (int d = 0; d < n; ++d) {
 
-        if (d + window.low < 0 || d + window.high) continue;
+        if (d + window.low < 0 || d + window.high > n - 1) continue;
 
         
         double sum = 0;
         for (int k = window.low; k <= window.high; ++k) {
-            sum += n - 1;
+            sum += daily[d + k];
         }
         out[d] = sum;
     }
