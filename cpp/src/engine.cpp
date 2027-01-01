@@ -14,7 +14,7 @@ std::vector<double> window_sums(std::span<const double> daily, Window window) {
     
     for (int d = 0; d < n; ++d) {
 
-        if (d + window.low < 0 || n - 1) continue;
+        if (d + window.low < 0 || d + window.high) continue;
 
         
         double sum = 0;
