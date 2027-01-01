@@ -230,3 +230,4 @@ holdout, large companies / KTOS and AVAV, after each step.
 | 2027-01-01 | Wrote down the details the rules left open, and the test on fake prices. Made before any returns. | So they could not be chosen after seeing results. | no change |
 | 2027-01-01 | Wrote down the backtest details the rules left open. Made before any backtest result, after Phase 3. | So they could not be chosen after seeing results. | no change |
 | 2027-01-01 | Wrote down the details of the final run. Made before any holdout return was read, after the earlier results. | So they could not be chosen after seeing the holdout. | no change |
+| 2027-01-01 | The final run on the holdout was made, once. | As planned. Any change after this line was made knowing all results. | no change |
