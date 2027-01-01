@@ -20,10 +20,10 @@ def rng_for(name):
     return np.random.default_rng([SEED, zlib.crc32(name.encode())])
 
 
-def abnormal_returns(calendar, tickers, benchmark):
-    """Daily stock return minus benchmark return, by position in the calendar. Never covers the holdout."""
+def abnormal_returns(calendar, tickers, benchmark, load=load_prices):
+    """Daily stock return minus benchmark return, by position in the calendar. `load` decides what may be read."""
     def daily(ticker):
-        return load_prices(ticker).reindex(calendar).pct_change(fill_method=None).to_numpy()
+        return load(ticker).reindex(calendar).pct_change(fill_method=None).to_numpy()
     base = daily(benchmark)
     return {t: daily(t) - base for t in tickers}
 
@@ -54,11 +54,11 @@ def spaced_sets(rng, size, positions, k, gap):
     return rows + np.arange(k) * (gap - 1)
 
 
-def random_days(rng, days, calendar, window, gap, size):
-    """Random day 0s for one stock: as many per calendar year as the real ones, same spacing."""
+def random_days(rng, days, calendar, window, gap, size, first=0):
+    """Random day 0s for one stock: as many per calendar year as the real ones, same spacing, none before `first`."""
     low, high = WINDOWS[window]
     years = np.array([int(d[:4]) for d in calendar])
-    usable = np.arange(len(calendar))[1 - low if low < 0 else 1:len(calendar) - max(high, 0)]
+    usable = np.arange(len(calendar))[max(first, 1 - min(low, 0)):len(calendar) - max(high, 0)]
     wanted = pd.Series(years[list(days)]).value_counts().sort_index()
     ranges = [(usable[years[usable] == y], k) for y, k in wanted.items()]
     kept, n = [], 0
@@ -73,9 +73,9 @@ def random_days(rng, days, calendar, window, gap, size):
     raise RuntimeError("could not place the random dates")
 
 
-def placements(events, calendar, window, gap, name, size=REPETITIONS):
+def placements(events, calendar, window, gap, name, size=REPETITIONS, first=0):
     rng = rng_for(name)
-    return {t: random_days(rng, g.day0.to_numpy(), calendar, window, gap, size)
+    return {t: random_days(rng, g.day0.to_numpy(), calendar, window, gap, size, first)
             for t, g in events.groupby("ticker")}
 
 
@@ -114,19 +114,19 @@ def values_of(events, sums):
     return np.array([sums[t][d] for t, d in zip(events.ticker, events.day0)])
 
 
-def analyse(events, sums, calendar, window, gap, name):
+def analyse(events, sums, calendar, window, gap, name, first=0):
     """Average, interval and permutation p-value. `sums` holds window sums for one benchmark."""
     values = values_of(events, sums)
     if len(values) < 2:
         return {"n": len(values)}, None
-    random = random_averages(sums, placements(events, calendar, window, gap, name))
+    random = random_averages(sums, placements(events, calendar, window, gap, name, first=first))
     return {"n": len(values), "average": float(values.mean()), "median": float(np.median(values)),
             "interval": interval(bootstrap(values, name)), "random_centre": float(random.mean()),
             "p": p_value(values.mean(), random)}, random
 
 
-def usable(events, window, overlapping=False):
-    e = events[~events.holdout & events[f"{window}_complete"]]
+def usable(events, window, overlapping=False, holdout=False):
+    e = events[(events.holdout == holdout) & events[f"{window}_complete"]]
     return e if overlapping else e[e[f"{window}_clean"]]
 
 
@@ -145,36 +145,42 @@ def stated_earlier_award(contracts, calendar):
     return {(t, day0_index(calendar, d)) for t, d in zip(c.ticker, c.date)}
 
 
-def run(event_list, with_d, with_later, contracts, calendar, panels):
-    """Every test in METHODOLOGY.md. `panels`: benchmark -> ticker -> daily abnormal returns."""
+def run(event_list, with_d, with_later, contracts, calendar, panels, first=0):
+    """Every test in METHODOLOGY.md. `panels`: benchmark -> ticker -> daily abnormal returns.
+
+    With `first`, the first holdout session, it uses the holdout events and random days from there on."""
+    def usable_in(events, window, overlapping=False):
+        return usable(events, window, overlapping, holdout=first > 0)
     early = stated_earlier_award(contracts, trading_days())
     rows, log = [], []
     for w in WINDOWS:
         sums = {b: {t: window_sums(x, w) for t, x in p.items()} for b, p in panels.items()}
         big = event_list[event_list.big]
         large, small = big[big.group == "large"], big[big.group == "small"]
-        main = usable(large, w)
+        main = usable_in(large, w)
         sets = [("main", main, GAP[w]),
-                ("all big events, overlapping too", usable(large, w, True), 1),
+                ("all big events, overlapping too", usable_in(large, w, True), 1),
                 ("without large excluded awards", main[~main[f"{w}_mixed"]], GAP[w]),
                 ("without merger periods", main[~main.stale_revenue], GAP[w]),
-                ("with D contracts", usable(with_d[with_d.big & (with_d.group == "large")], w), GAP[w]),
-                ("with later announcements", usable(with_later[with_later.big & (with_later.group == "large")], w),
+                ("with D contracts", usable_in(with_d[with_d.big & (with_d.group == "large")], w), GAP[w]),
+                ("with later announcements", usable_in(with_later[with_later.big & (with_later.group == "large")], w),
                  GAP[w]),
-                ("KTOS and AVAV", usable(small, w), GAP[w])]
+                ("KTOS and AVAV", usable_in(small, w), GAP[w])]
         if w == "before":
             told = np.array([(t, d) in early for t, d in zip(main.ticker, main.day0)])
             sets.append(("no earlier award date in the text", main[~told], GAP[w]))
-        sets += [(t, usable(big[big.ticker == t], w), GAP[w]) for t in LARGE + SMALL]
+        sets += [(t, usable_in(big[big.ticker == t], w), GAP[w]) for t in LARGE + SMALL]
         less = event_list[~event_list.big & (event_list.group == "large")]
-        sets.append(("small surprises", usable(less, w), 1))
+        sets.append(("small surprises", usable_in(less, w), 1))
         random, chosen = {}, {}
         for label, events, gap in sets:
             events = chosen[label] = drop_missing(events, sums, f"{w}, {label}", log)
             for b in sums:
-                result, random[label, b] = analyse(events, sums[b], calendar, w, gap, f"{w} {label}")
+                result, random[label, b] = analyse(events, sums[b], calendar, w, gap, f"{w} {label}", first)
                 rows.append({"window": w, "set": label, "benchmark": b, **result})
         for b in sums:
+            if random["main", b] is None or random["small surprises", b] is None:
+                continue
             one, two = (values_of(chosen[x], sums[b]) for x in ("main", "small surprises"))
             gaps = random["main", b] - random["small surprises", b]
             boot = bootstrap(one, f"{w} gap 1") - bootstrap(two, f"{w} gap 2")
