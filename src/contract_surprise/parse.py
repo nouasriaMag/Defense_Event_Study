@@ -40,13 +40,26 @@ MIN_PLAUSIBLE = 1_000_000  # announcements start at millions, so smaller amounts
 STATED = re.compile(
     r"\b(?:value|amount) of (?:this|the) (?:contract |delivery |task )?"
     r"(?:modification|action|order|award|contract action) is " + MONEY.pattern, re.I)
+# W91CRB-24-D-0011, also without dashes, with stray spaces or other dash characters. The letter is the
+# type: D = open-ended contract, F = order, C = ordinary contract. Old orders add a number at the end.
+DASH = r"[\s\-\u2010-\u2015\u2212]{0,3}"
+CONTRACT = re.compile(rf"\b([A-Z][A-Z0-9]{{5}}){DASH}(\d{{2}}){DASH}([A-Z]){DASH}([A-Z0-9]{{4}})"
+                      rf"(?:[\-\u2010-\u2015\u2212/]([A-Z0-9]{{4}}))?\b")
+# Numbers with a typo or a digit as type (W9124P-19-9-0001), kept as printed.
+ODD_CONTRACT = re.compile(r"\b[A-Z][A-Z0-9]{0,6}-?(?=[A-Z0-9\-]*\d)[A-Z0-9]{1,6}-[A-Z0-9\-]{4,12}\b")
+SOLICITATION = set("BQRST")
+FUNDED_BY_ORDER = re.compile(r"\bfund\w*\b[^.]{0,60}\bdetermined with each (?:\w+ ){0,2}order\b", re.I)
+GOVERNMENT_SHARE = re.compile(
+    r"\bgovernment(?:'s|\u2019s)? (?:cost.)?(?:share|funding)(?: (?:for|of) the (?:agreement|contract))?"
+    r"(?: is| of)? " + MONEY.pattern, re.I)
+OTHER_SHARE = re.compile(r"\bcost.shar|\bcontractor(?:'s|\u2019s)? share\b", re.I)
 SUFFIX = re.compile(
     r"^(?:inc|llc|l\.l\.c|corp|corporation|co|company|lp|l\.p|llp|ltd|limited|incorporated|pc|plc|jv)\.?\*?$",
     re.I)
 NOTICE = re.compile(r"^\W*(correction|update|editor|note|clarification)\w*\b", re.I)
 SENTENCE_END = re.compile(r"(?<!\bInc)(?<!\bCorp)(?<!\bCo)(?<!\bNo)(?<!U\.S)\.\s+[A-Z]")
 FIELDS = ["date", "article_id", "para", "agency", "company", "place", "n_companies", "value", "own_values",
-          "ceiling_value", "awarded_date",
+          "ceiling_value", "contract_number", "awarded_date",
           "is_modification", "is_existing_contract", "is_ceiling", "not_to_exceed", "is_shared", "is_notice", "text"]
 
 
@@ -134,6 +147,53 @@ def parse_value(after_verb, is_modification=False):
     return amount(MONEY.search(stated[0])) if stated else None
 
 
+def numbers(text):
+    """Contract numbers in the text, written the standard way. Solicitation numbers are skipped."""
+    found = [m.groups() for m in CONTRACT.finditer(text) if m[3] not in SOLICITATION]
+    return ["-".join(p for p in parts if p) for parts in found]
+
+
+def number_type(number):
+    """'W91CRB-24-D-0011' -> 'D', 'W91CRB-14-D-0011-0003' -> 'F' (an order), '' if unknown."""
+    m = CONTRACT.fullmatch(number)
+    if not m:
+        m = re.search(r"-\d{2}-([A-Z])-", number)
+        return m[1] if m else ""
+    return "F" if m[3] == "D" and m[5] else m[3]
+
+
+def contract_number(text, chunk="", opens_contract=False):
+    """The award's own number, else ''. For a modification this is the contract being modified.
+
+    Looked for beside the company name, then after "contracting activity", then anywhere. If the closing
+    brackets give an order and its parent, the award is the order, unless the text opens a new contract."""
+    beside = numbers(chunk)
+    if beside:
+        return beside[0]
+    end = text.lower().rfind("contracting activity")
+    closing = numbers(text[end:]) if end >= 0 else []
+    if closing:
+        wanted = "D" if opens_contract else "F"
+        return next((n for n in closing if number_type(n) == wanted), closing[0])
+    odd = ODD_CONTRACT.findall(text[end:]) if end >= 0 else []
+    odd = [n for n in odd if number_type(n) not in SOLICITATION]
+    return (odd or numbers(text) or [""])[0]
+
+
+def is_order_under_d(text, number):
+    """True if the award is itself an order and the text names its D contract."""
+    return number_type(number) == "F" and any(CONTRACT.fullmatch(n)[3] == "D" for n in numbers(text))
+
+
+def government_share(after_verb, value):
+    """For a cost-share award, only the government's part. Unchanged if the split is not stated."""
+    m = GOVERNMENT_SHARE.search(after_verb)
+    if value is None or not m or not OTHER_SHARE.search(after_verb):
+        return value
+    share = amount(MONEY.search(m[0]))
+    return min(value, share) if share else value
+
+
 def is_ceiling(sentence):
     """True if the amount is an upper limit for future orders, not an order itself.
 
@@ -189,17 +249,25 @@ def parse_award(text):
     sentence = first_sentence(after)
     is_modification = bool(MODIFICATION.search(text[:m.start()] + sentence)
                            or THIS_MODIFICATION.search(text))
-    value, ceiling = parse_value(after, is_modification), is_ceiling(sentence)
+    value = parse_value(after, is_modification)
+    if not is_modification:  # modifications give running totals, not their own split
+        value = government_share(after, value)
+    own_numbers = [contract_number(text, c, is_ceiling(sentence)) for c in chunks]
+    order_under_d = all(is_order_under_d(text, n) for n in own_numbers)
+    existing = not is_modification and (is_existing_contract(text, sentence) or order_under_d)
+    new_d = not is_modification and not existing and any(number_type(n) == "D" for n in own_numbers)
+    ceiling = is_ceiling(sentence) or new_d or bool(FUNDED_BY_ORDER.search(text) and not order_under_d)
     return {
         "company": " | ".join(n[0] for n in names),
         "place": " | ".join(n[1] for n in names),
         "n_companies": len(names),
         "value": value,
         "ceiling_value": ceiling_value(after, value) if ceiling else None,
+        "contract_number": " | ".join(own_numbers),
         "awarded_date": "" if notice else awarded_date(text),
         "own_values": " | ".join(own_value(c) for c in chunks),
         "is_modification": is_modification,
-        "is_existing_contract": not is_modification and is_existing_contract(text, sentence),
+        "is_existing_contract": existing,
         "is_ceiling": ceiling,
         "not_to_exceed": bool(NOT_TO_EXCEED.search(sentence)),
         "is_shared": len(names) > 1 or bool(re.search(r"joint venture", text, re.I)),

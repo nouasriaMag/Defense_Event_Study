@@ -3,6 +3,8 @@ import re
 
 import pandas as pd
 
+from .parse import number_type
+
 END_WORDS = {"inc", "incorporated", "llc", "corp", "corporation", "co", "company", "lp", "llp", "ltd"}
 # Names containing these words but missing from the mapping file are listed for review.
 HINTS = re.compile(
@@ -49,11 +51,30 @@ def one_row_per_company(awards):
     rows = []
     for a in awards.to_dict("records"):
         names, values = a["company"].split(" | "), str(a["own_values"]).split(" | ")
+        numbers = a["contract_number"].split(" | ")
         if len(values) != len(names):
             values = [""] * len(names)
-        for name, own in zip(names, values):
-            rows.append({**a, "company": name, "own_value": own})
+        if len(numbers) != len(names):
+            numbers = numbers[:1] * len(names)
+        for name, own, number in zip(names, values, numbers):
+            rows.append({**a, "company": name, "own_value": own, "contract_number": number})
     return pd.DataFrame(rows)
+
+
+def comparable(df):
+    """Rows where the same contract number should appear once. Modifications and orders reuse the number of
+    their contract, so they are left out unless the order has a number of its own."""
+    is_true = {c: df[c].astype(str) == "True" for c in ("is_modification", "is_existing_contract", "is_notice")}
+    own_number = ~is_true["is_existing_contract"] | (df.contract_number.map(number_type) == "F")
+    return (df.contract_number != "") & ~is_true["is_modification"] & ~is_true["is_notice"] & own_number
+
+
+def mark_repeats(df):
+    """is_repeat: same company, contract number and amount as an earlier announcement."""
+    amount = df.own_value.where(df.own_value != "", df.value).where(lambda v: v != "", df.ceiling_value)
+    d = df.assign(amount=amount)[comparable(df) & (amount != "")]
+    first = d.groupby(["ticker", "contract_number", "amount"]).date.transform("min")
+    return df.assign(is_repeat=(d.date > first).reindex(df.index, fill_value=False))
 
 
 def main():
@@ -63,7 +84,7 @@ def main():
     df["ticker"] = [lookup(mapping, n, d) for n, d in zip(df.company, df.date)]
     periods = pd.read_csv("config/stale_revenue.csv", dtype=str)
     df["stale_revenue"] = [is_stale(periods, t, d) for t, d in zip(df.ticker, df.date)]
-    known = df[df.ticker.notna()]
+    known = mark_repeats(df[df.ticker.notna()])
     known[known.ticker != "NONE"].drop(columns="own_values").to_csv("data/matched.csv", index=False)
 
     lag = (pd.to_datetime(known.date) - pd.to_datetime(known.awarded_date.replace("", None))).dt.days
@@ -80,6 +101,7 @@ def main():
     print(f"{len(df)} company-award rows")
     print(known.ticker.value_counts().to_string())
     print(f"{known.stale_revenue.sum()} rows flagged stale_revenue (kept, not dropped)")
+    print(f"{known.is_repeat.sum()} rows announce a contract again with the same amount")
     print(f"{len(names)} unmatched names, {names.looks_related.sum()} look related")
 
 

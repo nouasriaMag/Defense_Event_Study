@@ -8,7 +8,8 @@ from .revenue import known_revenue
 
 THRESHOLDS = [0, 0.001, 0.0025, 0.005, 0.01, 0.02, 0.05]
 HOLDOUT_START = "2024-12-31"  # proposed: the latest two years, to be fixed in METHODOLOGY.md
-EXCLUDED = ["is_modification", "is_existing_contract", "is_ceiling", "is_shared", "is_notice"]
+EXCLUDED = ["is_modification", "is_existing_contract", "is_ceiling", "is_shared", "is_notice",
+            "is_repeat"]
 
 
 def main_test(df):

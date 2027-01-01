@@ -6,6 +6,7 @@ import bisect
 
 import pandas as pd
 
+from .parse import number_type
 from .surprise import HOLDOUT_START, add_surprise, main_test
 
 CUTOFF = 0.005  # fixed on 2026-12-31, before any returns were computed
@@ -31,9 +32,18 @@ def build_events(contracts, calendar):
         contracts=("value", "size"), stale_revenue=("stale_revenue", "any"))
 
 
+def new_d_contracts(matched):
+    """New open-ended (type D) contracts won by one company, at their stated ceiling. Secondary check only."""
+    other = ["is_modification", "is_existing_contract", "is_shared", "is_notice", "is_repeat"]
+    is_d = matched.contract_number.fillna("").map(number_type) == "D"
+    df = matched[is_d & ~matched[other].any(axis=1)]
+    df = df.assign(value=df.value.fillna(df.ceiling_value))
+    return df[df.value > 0]
+
+
 def large_excluded(matched, revenue, calendar):
     """Day 0 of every award left out of the main test that is itself at least CUTOFF of revenue."""
-    df = matched[matched[EXCLUDED_AWARDS].any(axis=1) & ~matched.is_notice].copy()
+    df = matched[matched[EXCLUDED_AWARDS].any(axis=1) & ~matched.is_notice & ~matched.is_repeat].copy()
     df["value"] = df.own_value.fillna(df.value).fillna(df.ceiling_value)
     df = add_surprise(df[df.value > 0], revenue)
     df = df[df.surprise >= CUTOFF]
@@ -77,12 +87,25 @@ def survivors(events):
     return pd.DataFrame(rows).T
 
 
+def event_list(chosen, matched, revenue, calendar):
+    """Events from the chosen contracts, marked against every excluded award not among them."""
+    excluded = large_excluded(matched.drop(chosen.index), revenue, calendar)
+    return mark(build_events(add_surprise(chosen, revenue), calendar), excluded, calendar)
+
+
 def main():
     matched, revenue = pd.read_csv("data/matched.csv"), pd.read_csv("data/revenue.csv")
-    calendar = trading_days()
-    contracts = add_surprise(main_test(matched), revenue)
-    events = mark(build_events(contracts, calendar), large_excluded(matched, revenue, calendar), calendar)
-    events.to_csv("data/event_list.csv", index=False)
+    calendar, main_contracts = trading_days(), main_test(matched)
+    with_d = pd.concat([main_contracts, new_d_contracts(matched)])
+    for title, chosen, path in (("MAIN TEST", main_contracts, "data/event_list.csv"),
+                                ("SECONDARY: D CONTRACTS INCLUDED", with_d, "data/event_list_with_d.csv")):
+        print(f"\n{title}")
+        events = event_list(chosen, matched, revenue, calendar)
+        events.to_csv(path, index=False)
+        report(events)
+
+
+def report(events):
     print(f"cutoff {CUTOFF:.1%}, events before {HOLDOUT_START}: "
           f"{(~events.holdout).sum()}, big: {(events.big & ~events.holdout).sum()}")
     print(survivors(events).to_string())
