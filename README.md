@@ -1,4 +1,4 @@
-<img width="3430" height="330" alt="defense-logos-banner" src="https://github.com/user-attachments/assets/40a53953-3a50-4a11-b2b6-05c957b5118d" />
+<img width="3200" height="840" alt="results-banner-light" src="https://github.com/user-attachments/assets/f7ebf3f4-6398-490e-a5c3-20ebf546cfb8" />
 
 
 # contract-surprise
