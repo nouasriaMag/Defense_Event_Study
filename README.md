@@ -1,3 +1,6 @@
+<img width="2420" height="1275" alt="defense-logos-ring" src="https://github.com/user-attachments/assets/cae1c2f5-1991-4551-93ba-55c78cf8036a" />
+
+
 <img width="3200" height="840" alt="results-banner" src="https://github.com/user-attachments/assets/9622a436-9fe4-4829-a1b7-f6099ba72cdd" />
 
 
