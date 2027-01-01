@@ -133,3 +133,25 @@ With ITA, 4 of 46 are below 0.05; about 2 would be expected by chance if the che
 | big minus small | SPY | 619 | -0.53% | +0.08% | -1.64% to +0.60% | +0.09% | 0.254 |
 
 No event was dropped for a missing price.
+
+# Phase 5 results: backtest before the holdout
+
+Run on 2027-01-01 with the rules in [METHODOLOGY.md](METHODOLOGY.md): buy at the day 0 open after each big surprise, sell at
+the close of day +20, with costs. **No edge over ITA:** the 95% interval of the net difference includes zero.
+Of 205 big events, 149 were traded. The others came while the stock was already held, or would have ended in the holdout.
+The holdout has not been read.
+
+| Set | Trades | Return before costs | Net return | ITA, same days | Net minus ITA | 95% interval | Median | Trades that beat ITA |
+|---|---|---|---|---|---|---|---|---|
+| all | 149 | +1.90% | +1.62% | +1.12% | +0.50% | -0.42% to +1.42% | +0.31% | 56% |
+| large companies | 120 | +1.64% | +1.44% | +1.16% | +0.28% | -0.37% to +0.94% | +0.30% | 56% |
+| KTOS and AVAV | 29 | +2.98% | +2.37% | +0.99% | +1.38% | -2.58% to +5.22% | +1.41% | 55% |
+| LMT | 46 | +0.85% | +0.65% | +0.71% | -0.06% | -1.04% to +0.92% | +0.07% | 52% |
+| RTX | 19 | +2.32% | +2.12% | +0.98% | +1.14% | -0.10% to +2.40% | +1.52% | 74% |
+| NOC | 19 | +1.28% | +1.07% | +1.75% | -0.68% | -2.60% to +1.29% | -0.37% | 47% |
+| GD | 16 | +3.58% | +3.37% | +2.19% | +1.18% | -0.15% to +2.49% | +1.72% | 69% |
+| HII | 20 | +1.63% | +1.43% | +0.97% | +0.46% | -1.55% to +2.60% | -0.50% | 45% |
+| KTOS | 14 | +4.96% | +4.33% | +1.01% | +3.32% | -1.86% to +8.47% | +1.96% | 64% |
+| AVAV | 15 | +1.14% | +0.54% | +0.97% | -0.44% | -6.00% to +5.26% | -1.80% | 47% |
+
+Returns are averages per trade. ITA is counted without costs.
