@@ -162,6 +162,23 @@ None of these can change a verdict, and all are reported whatever they show:
 - **Publication time.** Based on the stated 5 p.m. schedule and on 159 pages archived the same day,
   none before 5 p.m. ET. Individual pages could have come out late.
 
+## Details fixed before the Phase 3 run
+
+The rules above leave these points open. They were fixed on 2027-01-01, before any event returns.
+
+- Returns are simple daily returns (not logarithms) of adjusted closes.
+- Spacing of random dates for a stock: at least 6 sessions apart for the before window and 21 for the after
+  window, as for the real events kept. Different days only for the reaction window, and for the checks that
+  allow overlap or use small surprises. All valid sets of dates are equally likely.
+- ITA and SPY use the same random dates.
+- Intervals are the 2.5% and 97.5% percentiles of 10,000 bootstrap averages.
+- Small surprises are those of the large companies with no big event of the same company in the window.
+- p-values of secondary checks are not corrected for the number of checks.
+- Test on fake prices with the real event dates, 2,000 runs: with no effect, p was below 0.05 in 5.0% (before),
+  5.8% (reaction) and 5.5% (after) of runs. With shocks shared between stocks: 5.1%, 5.9%, 5.9%. Planted
+  effects of 2%, 1% and 4% were found in all 300 runs each. An effect planted in one window also raised
+  "yes" in the other windows to between 9% and 18%, because events of a company sit close together.
+
 ## Changes
 
 All made before any returns were computed. The 0.5% cutoff did not change. Counts are big events before the
@@ -179,3 +196,4 @@ holdout, large companies / KTOS and AVAV, after each step.
 | 2027-01-01 | Awards whose own number has type F are actions under an existing contract, even if the parent is not named. Made before any returns. | Type F means an order. One big event leaves: HII 2020-04-24. | 173 / 32 |
 | 2027-01-01 | Added a secondary check that keeps later announcements when the amount differs. Made before any returns. | Shows whether leaving them out matters. It cannot change a verdict. | 181 / 32 in that check |
 | 2027-01-01 | The two rules above also apply to the secondary check with D contracts. Made before any returns. | Same rules everywhere. | 310 / 49 in that check |
+| 2027-01-01 | Wrote down the details the rules left open, and the test on fake prices. Made before any returns. | So they could not be chosen after seeing results. | no change |
