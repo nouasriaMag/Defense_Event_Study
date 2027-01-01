@@ -56,27 +56,18 @@ void random_days(std::mt19937_64& rng, std::span<const YearRange> years, int gap
     } while (!ok);
 }
 
-std::vector<double> random_averages(std::span<const Stock> stocks, int gap, int repetitions, std::uint64_t seed) {
-    std::mt19937_64 rng(seed);
-    std::vector<double> out;    
-    std::vector<int> days;      
-    for (int r = 0; r < repetitions; ++r) {
-        double total = 0;
-        int count = 0;
+double real_average(std::span<const Stock> stocks) {
+    double total = 0;
+    int count = 0;
 
-        for (const Stock& stock : stocks) {
-           
-            days.resize(stock.days.size());
-            random_days(rng, stock.years, gap, days);
+    for (const Stock& stock : stocks) {
 
-            for (int day : days) {
-                total += stock.sums[day];
-                count += 1;
-            }
+        for (int day : stock.days) {
+            total += stock.sums[day];
+            count += 1;
         }
-        out.push_back(total / count);
     }
-    return out;
+    return total / count;
 }
 
 std::vector<double> random_averages([[maybe_unused]] std::span<const Stock> stocks, [[maybe_unused]] int gap,
