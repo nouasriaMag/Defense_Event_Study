@@ -254,7 +254,8 @@ def parse_award(text):
         value = government_share(after, value)
     own_numbers = [contract_number(text, c, is_ceiling(sentence)) for c in chunks]
     order_under_d = all(is_order_under_d(text, n) for n in own_numbers)
-    existing = not is_modification and (is_existing_contract(text, sentence) or order_under_d)
+    is_order = all(number_type(n) == "F" for n in own_numbers)  # even if the parent is not named
+    existing = not is_modification and (is_existing_contract(text, sentence) or is_order)
     new_d = not is_modification and not existing and any(number_type(n) == "D" for n in own_numbers)
     ceiling = is_ceiling(sentence) or new_d or bool(FUNDED_BY_ORDER.search(text) and not order_under_d)
     return {
