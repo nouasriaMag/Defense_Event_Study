@@ -11,7 +11,6 @@ namespace {
 
 using Row = std::vector<std::string>;
 
-// First row is the header. The exported files have no quotes.
 std::vector<Row> read_csv(const std::string& path) {
     std::ifstream file(path);
     if (!file) throw std::runtime_error("cannot read " + path + ": run contract_surprise.export first");
