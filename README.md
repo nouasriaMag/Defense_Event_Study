@@ -1,3 +1,6 @@
+<img width="3430" height="330" alt="defense-logos-banner" src="https://github.com/user-attachments/assets/40a53953-3a50-4a11-b2b6-05c957b5118d" />
+
+
 # contract-surprise
 
 Do US defense contract announcements move defense stocks? And if so, do prices move
