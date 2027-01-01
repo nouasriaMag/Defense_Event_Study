@@ -31,8 +31,18 @@ void random_days([[maybe_unused]] std::mt19937_64& rng, [[maybe_unused]] std::sp
     throw NotWritten("random_days");
 }
 
-double real_average([[maybe_unused]] std::span<const Stock> stocks) {
-    throw NotWritten("real_average");
+double real_average(std::span<const Stock> stocks) {
+    double total = 0;
+    int count = 0;
+
+    for (const Stock& stock : stocks) {
+
+        for (int day : stock.days) {
+            total += stock.sums[day];
+            count += 1;
+        }
+    }
+    return total / count;
 }
 
 std::vector<double> random_averages([[maybe_unused]] std::span<const Stock> stocks, [[maybe_unused]] int gap,
